@@ -19,6 +19,15 @@
 020.665/2023-7  1708/2025  1846/2026   # contas econômicas ambientais
 032.255/2023-3  2201/2024              # governança federal da crise climática (monitorado no 026.569/2024-8)
 
+# Planilha de processos prioritários SEAI (atualizada 01/12/2026): acórdãos
+# conexos aos processos que ainda não têm acórdão próprio.
+022.852/2025-5  1066/2026              # contas 2025, cap. 3: 9.2 determina ao MPO relatório de investimentos em andamento no PLDO
+038.365/2019-7  2527/2022              # DEA irregular; o 9.9 originou o TC 001.408/2023-2
+006.750/2026-5  2607/2026              # levantamento da fiscalização da gestão fiscal (base do 007.318/2026-0)
+019.911/2026-2  4936/2026              # 2ª Câmara: precatórios e Anvisa no piso da saúde 2026/2027, apensado ao 009.482/2026-1
+022.422/2026-9  3175/2026              # MP 1.394/2026 (apostas): cópia juntada ao 016.141/2026-1 e ao 018.918/2026-3
+010.856/2025-0  1122/2026              # emendas PIX (transferências especiais): base da auditoria 018.198/2026-0
+
 # Só referência: acórdãos citados por outros (pendências, precedentes), para a
 # leitura de risco. São baixados, mas NÃO entram na aba Deliberações.
 # Formato: REF  Nº/ANO[-PL|-1C|-2C] ...   (sem sufixo = Plenário)
@@ -26,3 +35,5 @@ REF  333/2022  929/2023  2489/2024   # DOCCs: demonstrativo, repositório, compe
 REF  1112/2020  2101/2025            # governança dos benefícios fiscais (CMAP)
 REF  749/2017                        # determinação à SOF, Anatel (modelo do 9.3 do Ac. 280/2026)
 REF  1438/2026                       # trajetória da DBGG no PLDO (STN)
+REF  1442/2026  1065/2026  941/2026    # parecer prévio das contas 2025; 5º bim. 2025; execução orçamentária 2025
+REF  4222/2026-1C  5097/2026-2C        # seguro-defeso (cita o 011.358/2026-2); emendas da saúde (cita o 016.950/2026-7)
