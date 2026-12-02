@@ -1,21 +1,21 @@
 {
  "versao": 2,
- "gerado_em": "2026-11-30T22:09:44.207353+00:00",
- "gerado_em_br": "30/11/2026 às 22:09",
+ "gerado_em": "2026-12-02T06:36:32.355450+00:00",
+ "gerado_em_br": "02/12/2026 às 06:36",
  "ancora_btcu": 23240,
  "tem_estado": true,
  "avisos": [],
  "totais": {
-  "processos": 80,
-  "movimentacoes": 263,
-  "abertos": 80,
-  "encerrados_ocultos": 703,
-  "so_interesse": 38
+  "processos": 81,
+  "movimentacoes": 264,
+  "abertos": 81,
+  "encerrados_ocultos": 877,
+  "so_interesse": 39
  },
  "garantidos": [
-  "024.216/2025-9",
-  "008.723/2023-0",
   "025.632/2024-8",
+  "008.723/2023-0",
+  "024.216/2025-9",
   "007.158/2026-2",
   "011.685/2026-3",
   "024.312/2024-0",
@@ -32,40 +32,26 @@
  ],
  "novos_processos": [
   {
-   "processo": "022.422/2026-9",
+   "processo": "025.418/2026-2",
    "orgaos": [
     "MPO"
    ],
-   "assunto": "022.422/2026-9 - Denúncia",
-   "natureza": "Denúncia",
-   "relator": "Benjamin Zymler",
+   "assunto": "Representação referente ao ato de gestão (Objeto: Destinação de recursos do superávit financeiro do Fundo de Defesa da Economia Cafeeira (Funcafé) ao Fundo Nacional sobre Mudança do Clima e ao Ministério da Fazenda, para financiamento de projetos climáticos e do Programa Move Brasil.)",
+   "natureza": "Representação",
+   "relator": "Antonio Anastasia",
    "estado": "Aberto"
   }
  ],
  "andamentos_novos": [
   {
-   "processo": "020.205/2026-0",
+   "processo": "021.575/2026-6",
    "orgaos": [
     "MPO",
-    "SE",
     "SOF"
    ],
-   "assunto": "Representação referente ao ato de gestão com Uasg 550001 (Objeto: Edição do Decreto nº 13.120/2026, que dispõe sobre a correção dos valores dos benefícios financeiros do Programa Bolsa Família.)",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Documento Elementos comprobatórios/Evidências (Nota Técnica 7/2026/Senarc/MDS) juntado ao processo por AudFiscal",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "020.205/2026-0",
-   "orgaos": [
-    "MPO",
-    "SE",
-    "SOF"
-   ],
-   "assunto": "Representação referente ao ato de gestão com Uasg 550001 (Objeto: Edição do Decreto nº 13.120/2026, que dispõe sobre a correção dos valores dos benefícios financeiros do Programa Bolsa Família.)",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Documento Elementos comprobatórios/Evidências (RARDP do 5º bimestre de 2026) juntado ao processo por AudFiscal",
+   "assunto": "Coordenação e consolidação do Relatório de Fiscalização em Políticas Públicas e Programas de Governo (RePP 2027) e Macroavaliação de Políticas Públicas Autoavaliadas",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudDigital",
    "acordao": null,
    "novo_no_radar": false
   },
@@ -78,75 +64,74 @@
     "SOF"
    ],
    "assunto": "4ª avaliação do cumprimento das regras fiscais e da consistência das projeções atualizadas de receitas e despesas primárias da União do exercício de 2026",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Documento Deliberação originária juntado ao processo por MIN-AAA",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Processo incluído na pauta da sessão Ordinária de Plenário, de 02/12/2026, às 14h30.",
    "acordao": null,
    "novo_no_radar": false
   },
   {
-   "processo": "018.918/2026-3",
+   "processo": "015.329/2026-7",
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "assunto": "Representação referente ao ato de gestão com Uasg 170500 (Objeto: Utilização de recursos oriundos da suspensão das parcelas da dívida do Estado do Rio Grande do Sul com a União no Programa de Subsídio de Juros para Investimentos em Grandes Empreendimentos Voltados ao Turismo no Estado do Rio Grande do Sul (PROGRANTUR).)",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 44536/2026-TCU/Seproc.",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "007.318/2026-0",
    "orgaos": [
     "AECI",
     "MPO",
     "SE",
     "SOF"
    ],
-   "assunto": "4ª avaliação do cumprimento das regras fiscais e da consistência das projeções atualizadas de receitas e despesas primárias da União do exercício de 2026",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por MIN-AAA",
+   "assunto": "Avaliação do cumprimento dos limites e parâmetros da Lei de Responsabilidade Fiscal e da Lei Complementar 200/2023 - 1° e 2° quadrimestre de 2026",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Documento Pedido de prorrogação de prazo juntado ao processo por Seproc",
    "acordao": null,
    "novo_no_radar": false
   },
   {
-   "processo": "018.918/2026-3",
+   "processo": "007.318/2026-0",
    "orgaos": [
     "AECI",
     "MPO",
     "SE",
     "SOF"
    ],
-   "assunto": "4ª avaliação do cumprimento das regras fiscais e da consistência das projeções atualizadas de receitas e despesas primárias da União do exercício de 2026",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Enviado para pronunciamento do Ministro Antonio Anastasia por AudFiscal",
+   "assunto": "Avaliação do cumprimento dos limites e parâmetros da Lei de Responsabilidade Fiscal e da Lei Complementar 200/2023 - 1° e 2° quadrimestre de 2026",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Processo enviado de Seproc para AudFiscal/AudFiscal-ASS. (Assessoria da AudFiscal)",
    "acordao": null,
    "novo_no_radar": false
   },
   {
-   "processo": "016.141/2026-1",
+   "processo": "007.318/2026-0",
    "orgaos": [
     "AECI",
     "MPO",
+    "SE",
     "SOF"
    ],
-   "assunto": "Avaliação do Projeto de Lei Orçamentária Anual (PLOA) da União para o exercício de 2027",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Documento Deliberação originária juntado ao processo por MIN-AAA",
+   "assunto": "Avaliação do cumprimento dos limites e parâmetros da Lei de Responsabilidade Fiscal e da Lei Complementar 200/2023 - 1° e 2° quadrimestre de 2026",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Documento Despacho de expediente juntado ao processo por Seproc",
    "acordao": null,
    "novo_no_radar": false
   },
   {
-   "processo": "016.141/2026-1",
+   "processo": "015.321/2025-8",
    "orgaos": [
-    "AECI",
     "MPO",
     "SOF"
    ],
-   "assunto": "Avaliação do Projeto de Lei Orçamentária Anual (PLOA) da União para o exercício de 2027",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por MIN-AAA",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "016.141/2026-1",
-   "orgaos": [
-    "AECI",
-    "MPO",
-    "SOF"
-   ],
-   "assunto": "Avaliação do Projeto de Lei Orçamentária Anual (PLOA) da União para o exercício de 2027",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Registrada resposta de comunicação do Ofício 43638/2026-TCU/Seproc.",
+   "assunto": "Of. nº 20/2025/CTFC, de 16/7/2025, encaminha o Requerimento nº 40/2025-CTFC, de autoria do Senador Marcos Rogério, por meio do qual solicita ao TCU a realização de \"auditoria contábil, financeira, orçamentária e operacional nos atos da União, das seguintes  agências reguladoras federais: Agência Nacional de Mineração (ANM), Agência Nacional de Telecomunicações (Anatel), Agência Nacional de Energia Elétrica (Aneel), Agência Nacional de Aviação Civil (ANAC), Agência Nacional do Petróleo, Gás Natural\r\ne Biocombustíveis (ANP), Agência Nacional de Transportes Terrestres (ANTT) e Agência Nacional de Transportes Aquaviários (ANTAQ), bem como dos ministérios aos quais essas entidades estão vinculadas\".",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Processo enviado de Seproc para AudFiscal/AudFiscal-ASS. (Assessoria da AudFiscal)",
    "acordao": null,
    "novo_no_radar": false
   },
@@ -158,8 +143,8 @@
     "SOF"
    ],
    "assunto": "Auditoria Operacional da Sustentabilidade da Saúde Suplementar (ANS)",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47427/2026 por unidade Seproc em virtude de expedição",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Processo enviado de Seproc para AudRecursos/AudRecursos-ASS. (Assessoria da AudRecursos)",
    "acordao": null,
    "novo_no_radar": false
   },
@@ -171,140 +156,21 @@
     "SOF"
    ],
    "assunto": "Auditoria Operacional da Sustentabilidade da Saúde Suplementar (ANS)",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47428/2026 por unidade Seproc em virtude de expedição",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Despacho de encerramento de ciclo de comunicação. Por Seproc - Marcelo Gonçalves da Silva",
    "acordao": null,
    "novo_no_radar": false
   },
   {
-   "processo": "022.422/2026-9",
+   "processo": "005.678/2025-0",
    "orgaos": [
-    "MPO"
-   ],
-   "assunto": "022.422/2026-9 - Denúncia",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Confidencialidade do processo alterada de Sigiloso para Público  por Seproc",
-   "acordao": null,
-   "novo_no_radar": true
-  },
-  {
-   "processo": "005.775/2026-4",
-   "orgaos": [
-    "MPO",
-    "SE"
-   ],
-   "assunto": "Auditoria Coordenada no Sistema Único de Assistência Social (SUAS)",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Ofício 45653/2026-TCU/Seproc.",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "024.216/2025-9",
-   "orgaos": [
-    "MPO"
-   ],
-   "assunto": "Representação referente ao ato de gestão (Objeto: Meios utilizados pela União para execução de programas/projetos públicos com recursos que não transitam diretamente pelo orçamento, avaliando impactos e conformidade com a legislação fiscal, orçamentária e financeira.)",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47317/2026 por unidade Seproc em virtude de expedição",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "024.216/2025-9",
-   "orgaos": [
-    "MPO"
-   ],
-   "assunto": "Representação referente ao ato de gestão (Objeto: Meios utilizados pela União para execução de programas/projetos públicos com recursos que não transitam diretamente pelo orçamento, avaliando impactos e conformidade com a legislação fiscal, orçamentária e financeira.)",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47318/2026 por unidade Seproc em virtude de expedição",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "024.216/2025-9",
-   "orgaos": [
-    "MPO"
-   ],
-   "assunto": "Representação referente ao ato de gestão (Objeto: Meios utilizados pela União para execução de programas/projetos públicos com recursos que não transitam diretamente pelo orçamento, avaliando impactos e conformidade com a legislação fiscal, orçamentária e financeira.)",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47319/2026 por unidade Seproc em virtude de expedição",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "015.520/2025-0",
-   "orgaos": [
-    "MPO"
-   ],
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47363/2026 por unidade Seproc em virtude de expedição",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "015.520/2025-0",
-   "orgaos": [
-    "MPO"
-   ],
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47533/2026 por unidade Seproc em virtude de expedição",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "008.723/2023-0",
-   "orgaos": [],
-   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47529/2026 por unidade Seproc em virtude de expedição",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "008.723/2023-0",
-   "orgaos": [],
-   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47528/2026 por unidade Seproc em virtude de expedição",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "016.950/2026-7",
-   "orgaos": [
+    "AECI",
     "MPO",
     "SOF"
    ],
-   "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
-   "data": "2026-11-28T00:00:00+00:00",
-   "descricao": "Documento Elementos comprobatórios/Evidências (Teste 12 Aderência classificação regional Painel) juntado ao processo por AudSaúde",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "016.950/2026-7",
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
-   "data": "2026-11-28T00:00:00+00:00",
-   "descricao": "Documento Elementos comprobatórios/Evidências (Relatório metodológico dos estratos E8 (obras) e E) juntado ao processo por AudSaúde",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "016.950/2026-7",
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
-   "data": "2026-11-28T00:00:00+00:00",
-   "descricao": "Documento Elementos comprobatórios/Evidências (Nota Metodológica do Painel de dados da equipe) juntado ao processo por AudSaúde",
+   "assunto": "Auditoria Operacional da Sustentabilidade da Saúde Suplementar (ANS)",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47428/2026-TCU/Seproc via CONECTA TCU por BRUNO LANFREDI PINTO DA ROCHA em nome de Agência Nacional de Saúde Suplementar",
    "acordao": null,
    "novo_no_radar": false
   },
@@ -315,8 +181,8 @@
     "SOF"
    ],
    "assunto": "Auditoria operacional sobre a estrutura e o funcionamento da Aneel, ANP, Anatel e ANM",
-   "data": "2026-11-27T00:00:00+00:00",
-   "descricao": "Documento Termo juntado ao processo por Seproc",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47246/2026-TCU/Seproc via CONECTA TCU por ELISANGELA MENDES PEREIRA em nome de Agência Nacional de Transportes Terrestres",
    "acordao": null,
    "novo_no_radar": false
   },
@@ -329,21 +195,160 @@
     "SOF"
    ],
    "assunto": "Auditoria Operacional com aspectos de conformidade sobre a execução de projetos/programas públicos custeados com recursos públicos que transitam fora do Orçamento Geral da União.",
-   "data": "2026-11-27T00:00:00+00:00",
-   "descricao": "Processo incluído na pauta da sessão Ordinária de Plenário, prevista para 02/12/2026, às 14h30.",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Documento Resposta de determinação juntado ao processo por AudFiscal",
    "acordao": null,
    "novo_no_radar": false
   },
   {
-   "processo": "023.919/2026-4",
+   "processo": "014.569/2026-4",
    "orgaos": [
     "MPO"
    ],
-   "assunto": "Representação referente ao ato de gestão com Uasg 110772 (Objeto: Acompanhamento e avaliação da política fiscal brasileira, especialmente quanto ao equilíbrio fiscal, à transparência e ao planejamento previstos na Lei de Responsabilidade Fiscal.)",
-   "data": "2026-11-27T00:00:00+00:00",
-   "descricao": "Processo incluído na pauta da sessão Ordinária de Plenário, prevista para 02/12/2026, às 14h30.",
+   "assunto": "OFÍCIO SEI Nº 33962/2026/MF",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Processo enviado de AudFiscal para MIN-AAA/não definida.",
    "acordao": null,
    "novo_no_radar": false
+  },
+  {
+   "processo": "014.569/2026-4",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "OFÍCIO SEI Nº 33962/2026/MF",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Pronunciamento da AudFiscal concluído",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "015.520/2025-0",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47359/2026-TCU/Seproc via CONECTA TCU por RENATO CESAR DE SOUZA JUNIOR em nome de Secretaria-Executiva do Ministério das Cidades",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "015.520/2025-0",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Juntada comunicação Ofício 47362/2026 por unidade Seproc em virtude de expedição",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "015.520/2025-0",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Juntada comunicação Ofício 47360/2026 por unidade Seproc em virtude de expedição",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "020.662/2023-8",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "Solicitação de Solução Consensual da Anatel, para a resolução de contendas relacionada à concessionária do Serviço Telefônico Fixo Comutado (STFC) - Oi S.A - em Recuperação Judicial.",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Processo enviado de Seproc para SecexConsenso/SecexConsenso-ASS. (Assessoria da SecexConsenso)",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "020.662/2023-8",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "Solicitação de Solução Consensual da Anatel, para a resolução de contendas relacionada à concessionária do Serviço Telefônico Fixo Comutado (STFC) - Oi S.A - em Recuperação Judicial.",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Despacho de encerramento de ciclo de comunicação. Por Seproc - Evandro Albino Simpson",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "008.723/2023-0",
+   "orgaos": [],
+   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47528/2026-TCU/Seproc via CONECTA TCU por MARCELE BOTELHO em nome de Secretaria Especial do Programa de Parcerias de Investimento",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "008.723/2023-0",
+   "orgaos": [],
+   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47525/2026-TCU/Seproc via CONECTA TCU por CLAUDIA BARBOSA DE MACEDO ESTEVES em nome de Agência Nacional de Transportes Aquaviários",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "008.723/2023-0",
+   "orgaos": [],
+   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47526/2026-TCU/Seproc via CONECTA TCU por WAGNER ROSA DA SILVA em nome de VALEC ENGENHARIA CONSTRUCOES E FERROVIAS S/A",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "015.329/2026-7",
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "assunto": "Representação referente ao ato de gestão com Uasg 170500 (Objeto: Utilização de recursos oriundos da suspensão das parcelas da dívida do Estado do Rio Grande do Sul com a União no Programa de Subsídio de Juros para Investimentos em Grandes Empreendimentos Voltados ao Turismo no Estado do Rio Grande do Sul (PROGRANTUR).)",
+   "data": "2026-11-30T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 44539/2026-TCU/Seproc.",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "022.280/2024-3",
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "assunto": "Auditoria operacional sobre a estrutura e o funcionamento da Aneel, ANP, Anatel e ANM",
+   "data": "2026-11-30T00:00:00+00:00",
+   "descricao": "Juntada comunicação Ofício 47246/2026 por unidade Seproc em virtude de expedição",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "025.418/2026-2",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "Representação referente ao ato de gestão (Objeto: Destinação de recursos do superávit financeiro do Fundo de Defesa da Economia Cafeeira (Funcafé) ao Fundo Nacional sobre Mudança do Clima e ao Ministério da Fazenda, para financiamento de projetos climáticos e do Programa Move Brasil.)",
+   "data": "2026-11-30T00:00:00+00:00",
+   "descricao": "Documento Despacho de autoridade juntado ao processo por MIN-AAA",
+   "acordao": null,
+   "novo_no_radar": true
+  },
+  {
+   "processo": "025.418/2026-2",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "Representação referente ao ato de gestão (Objeto: Destinação de recursos do superávit financeiro do Fundo de Defesa da Economia Cafeeira (Funcafé) ao Fundo Nacional sobre Mudança do Clima e ao Ministério da Fazenda, para financiamento de projetos climáticos e do Programa Move Brasil.)",
+   "data": "2026-11-30T00:00:00+00:00",
+   "descricao": "Despacho de Cautelar oficializado.",
+   "acordao": null,
+   "novo_no_radar": true
   }
  ],
  "tem_baseline": true,
@@ -351,9 +356,9 @@
   {
    "orgao": "MPO",
    "nome": "Ministério do Planejamento e Orçamento",
-   "total": 72,
+   "total": 73,
    "como_unidade": 38,
-   "como_interessado": 34
+   "como_interessado": 35
   },
   {
    "orgao": "AECI",
@@ -394,8 +399,8 @@
  "por_tipo": [
   {
    "tipo": "Representação",
-   "total": 21,
-   "abertos": 21
+   "total": 22,
+   "abertos": 22
   },
   {
    "tipo": "Relatório de Acompanhamento",
@@ -480,7 +485,7 @@
   },
   {
    "relator": "Antonio Anastasia",
-   "total": 15
+   "total": 16
   },
   {
    "relator": "Augusto Nardes",
@@ -525,6 +530,10 @@
    "total": 3
   },
   {
+   "unidade": "AudSustentabilidade",
+   "total": 2
+  },
+  {
    "unidade": "AudBancos",
    "total": 2
   },
@@ -537,11 +546,11 @@
    "total": 2
   },
   {
-   "unidade": "AudBenefícios",
+   "unidade": "AudDigital",
    "total": 1
   },
   {
-   "unidade": "AudDigital",
+   "unidade": "AudBenefícios",
    "total": 1
   },
   {
@@ -554,10 +563,6 @@
   },
   {
    "unidade": "AudElétrica",
-   "total": 1
-  },
-  {
-   "unidade": "AudSustentabilidade",
    "total": 1
   },
   {
@@ -575,11 +580,11 @@
    "total": 10
   },
   {
-   "representante": "Cristina Machado",
+   "representante": "Paulo Bugarin",
    "total": 5
   },
   {
-   "representante": "Paulo Bugarin",
+   "representante": "Cristina Machado",
    "total": 5
   },
   {
@@ -596,7 +601,7 @@
   },
   {
    "representante": "Sergio Caribé",
-   "total": 3
+   "total": 4
   },
   {
    "representante": "Sergio Caribé, Lucas Furtado",
@@ -620,6 +625,16 @@
    "movimentacoes_mes": 18
   },
   {
+   "processo": "015.329/2026-7",
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "assunto": "Representação referente ao ato de gestão com Uasg 170500 (Objeto: Utilização de recursos oriundos da suspensão das parcelas da dívida do Estado do Rio Grande do Sul com a União no Programa de Subsídio de Juros para Investimentos em Grandes Empreendimentos Voltados ao Turismo no Estado do Rio Grande do Sul (PROGRANTUR).)",
+   "relator": "Walton Alencar Rodrigues",
+   "movimentacoes_mes": 4
+  },
+  {
    "processo": "005.678/2025-0",
    "orgaos": [
     "AECI",
@@ -628,6 +643,24 @@
    ],
    "assunto": "Auditoria Operacional da Sustentabilidade da Saúde Suplementar (ANS)",
    "relator": "Walton Alencar Rodrigues",
+   "movimentacoes_mes": 4
+  },
+  {
+   "processo": "015.520/2025-0",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "relator": "Benjamin Zymler",
+   "movimentacoes_mes": 4
+  },
+  {
+   "processo": "020.662/2023-8",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "Solicitação de Solução Consensual da Anatel, para a resolução de contendas relacionada à concessionária do Serviço Telefônico Fixo Comutado (STFC) - Oi S.A - em Recuperação Judicial.",
+   "relator": "Jorge Oliveira",
    "movimentacoes_mes": 4
   },
   {
@@ -650,45 +683,728 @@
    "movimentacoes_mes": 4
   },
   {
-   "processo": "015.520/2025-0",
+   "processo": "018.918/2026-3",
    "orgaos": [
-    "MPO"
-   ],
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "relator": "Benjamin Zymler",
-   "movimentacoes_mes": 4
-  },
-  {
-   "processo": "015.321/2025-8",
-   "orgaos": [
+    "AECI",
     "MPO",
+    "SE",
     "SOF"
    ],
-   "assunto": "Of. nº 20/2025/CTFC, de 16/7/2025, encaminha o Requerimento nº 40/2025-CTFC, de autoria do Senador Marcos Rogério, por meio do qual solicita ao TCU a realização de \"auditoria contábil, financeira, orçamentária e operacional nos atos da União, das seguintes  agências reguladoras federais: Agência Nacional de Mineração (ANM), Agência Nacional de Telecomunicações (Anatel), Agência Nacional de Energia Elétrica (Aneel), Agência Nacional de Aviação Civil (ANAC), Agência Nacional do Petróleo, Gás Natural\r\ne Biocombustíveis (ANP), Agência Nacional de Transportes Terrestres (ANTT) e Agência Nacional de Transportes Aquaviários (ANTAQ), bem como dos ministérios aos quais essas entidades estão vinculadas\".",
-   "relator": "Augusto Nardes",
-   "movimentacoes_mes": 4
-  },
-  {
-   "processo": "020.662/2023-8",
-   "orgaos": [
-    "MPO"
-   ],
-   "assunto": "Solicitação de Solução Consensual da Anatel, para a resolução de contendas relacionada à concessionária do Serviço Telefônico Fixo Comutado (STFC) - Oi S.A - em Recuperação Judicial.",
-   "relator": "Jorge Oliveira",
-   "movimentacoes_mes": 4
-  },
-  {
-   "processo": "015.329/2026-7",
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "assunto": "Representação referente ao ato de gestão com Uasg 170500 (Objeto: Utilização de recursos oriundos da suspensão das parcelas da dívida do Estado do Rio Grande do Sul com a União no Programa de Subsídio de Juros para Investimentos em Grandes Empreendimentos Voltados ao Turismo no Estado do Rio Grande do Sul (PROGRANTUR).)",
-   "relator": "Walton Alencar Rodrigues",
-   "movimentacoes_mes": 4
+   "assunto": "4ª avaliação do cumprimento das regras fiscais e da consistência das projeções atualizadas de receitas e despesas primárias da União do exercício de 2026",
+   "relator": "Antonio Anastasia",
+   "movimentacoes_mes": 3
   }
  ],
  "processos": [
+  {
+   "numero": "021.575/2026-6",
+   "id": "02157520266",
+   "codigo": "81205183",
+   "estado": "Aberto",
+   "relator": "Jorge Oliveira",
+   "assunto": "Coordenação e consolidação do Relatório de Fiscalização em Políticas Públicas e Programas de Governo (RePP 2027) e Macroavaliação de Políticas Públicas Autoavaliadas",
+   "natureza": "Relatório de Acompanhamento",
+   "unidade_tecnica": "AudDigital",
+   "representante_mp": "Marinus Marsico",
+   "unidades": [
+    "SOF/MPO - Secretaria de Orçamento Federal",
+    "RFB - Secretaria Especial da Receita Federal do Brasil",
+    "SEGES - Secretaria de Gestão e Inovação"
+   ],
+   "interessados": [
+    "CONGRESSO NACIONAL (VINCULADOR)"
+   ],
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "orgaos_unidade": [
+    "MPO",
+    "SOF"
+   ],
+   "orgaos_interessado": [],
+   "vinculo": "unidade",
+   "acordao": null,
+   "movimentacoes": [
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudDigital",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-11-23T00:00:00+00:00",
+     "descricao": "Registrada resposta de comunicação do Ofício 0016/2026-TCU/AudDigital.",
+     "fase": null,
+     "acordao": null
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-12-01T00:00:00+00:00",
+    "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudDigital",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudDigital",
+   "atualizado_em": "2026-12-01T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2157520266",
+   "garantido": false
+  },
+  {
+   "numero": "018.918/2026-3",
+   "id": "01891820263",
+   "codigo": "80979647",
+   "estado": "Aberto",
+   "relator": "Antonio Anastasia",
+   "assunto": "4ª avaliação do cumprimento das regras fiscais e da consistência das projeções atualizadas de receitas e despesas primárias da União do exercício de 2026",
+   "natureza": "Relatório de Acompanhamento",
+   "unidade_tecnica": null,
+   "representante_mp": null,
+   "unidades": [
+    "SOF/MPO - Secretaria de Orçamento Federal",
+    "BCB - Banco Central do Brasil",
+    "PGFN - Procuradoria-Geral da Fazenda Nacional"
+   ],
+   "interessados": [],
+   "orgaos": [
+    "AECI",
+    "MPO",
+    "SE",
+    "SOF"
+   ],
+   "orgaos_unidade": [
+    "MPO",
+    "SOF"
+   ],
+   "orgaos_interessado": [
+    "AECI",
+    "MPO",
+    "SE"
+   ],
+   "vinculo": "unidade",
+   "acordao": null,
+   "movimentacoes": [
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Processo incluído na pauta da sessão Ordinária de Plenário, de 02/12/2026, às 14h30.",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-11-30T00:00:00+00:00",
+     "descricao": "Documento Deliberação originária juntado ao processo por MIN-AAA",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-11-30T00:00:00+00:00",
+     "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por MIN-AAA",
+     "fase": null,
+     "acordao": null
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-12-01T00:00:00+00:00",
+    "descricao": "Processo incluído na pauta da sessão Ordinária de Plenário, de 02/12/2026, às 14h30.",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Processo incluído na pauta da sessão Ordinária de Plenário, de 02/12/2026, às 14",
+   "atualizado_em": "2026-12-01T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1891820263",
+   "garantido": false
+  },
+  {
+   "numero": "015.329/2026-7",
+   "id": "01532920267",
+   "codigo": "80676327",
+   "estado": "Aberto",
+   "relator": "Walton Alencar Rodrigues",
+   "assunto": "Representação referente ao ato de gestão com Uasg 170500 (Objeto: Utilização de recursos oriundos da suspensão das parcelas da dívida do Estado do Rio Grande do Sul com a União no Programa de Subsídio de Juros para Investimentos em Grandes Empreendimentos Voltados ao Turismo no Estado do Rio Grande do Sul (PROGRANTUR).)",
+   "natureza": "Representação",
+   "unidade_tecnica": "AudFiscal",
+   "representante_mp": "Rodrigo Lima",
+   "unidades": [
+    "SOF/MPO - Secretaria de Orçamento Federal",
+    "STN - Secretaria do Tesouro Nacional"
+   ],
+   "interessados": [],
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "orgaos_unidade": [
+    "MPO",
+    "SOF"
+   ],
+   "orgaos_interessado": [],
+   "vinculo": "unidade",
+   "acordao": "5806/2026",
+   "movimentacoes": [
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Registrada ciência de comunicação do Ofício 44536/2026-TCU/Seproc.",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-11-30T00:00:00+00:00",
+     "descricao": "Registrada ciência de comunicação do Ofício 44539/2026-TCU/Seproc.",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-11-12T00:00:00+00:00",
+     "descricao": "Juntada comunicação Ofício 44536/2026 por unidade Seproc em virtude de expedição",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-11-06T00:00:00+00:00",
+     "descricao": "Acórdão 5806/2026 — Primeira Câmara",
+     "fase": "Julgado",
+     "acordao": "5806/2026"
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-12-01T00:00:00+00:00",
+    "descricao": "Registrada ciência de comunicação do Ofício 44536/2026-TCU/Seproc.",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Registrada ciência de comunicação do Ofício 44536/2026-TCU/Seproc.",
+   "atualizado_em": "2026-12-01T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1532920267",
+   "garantido": false
+  },
+  {
+   "numero": "007.318/2026-0",
+   "id": "00731820260",
+   "codigo": "80119897",
+   "estado": "Aberto",
+   "relator": "Antonio Anastasia",
+   "assunto": "Avaliação do cumprimento dos limites e parâmetros da Lei de Responsabilidade Fiscal e da Lei Complementar 200/2023 - 1° e 2° quadrimestre de 2026",
+   "natureza": "Relatório de Acompanhamento",
+   "unidade_tecnica": "AudFiscal",
+   "representante_mp": "Marinus Marsico",
+   "unidades": [
+    "SOF/MPO - Secretaria de Orçamento Federal",
+    "CC/PR - Casa Civil da Presidência da República",
+    "GM/MS - Gabinete do Ministro da Saúde"
+   ],
+   "interessados": [
+    "Secretaria-Executiva da Casa Civil da Presidência da República",
+    "Assessoria Especial de Controle Interno do Ministério da Fazenda",
+    "Secretaria-Executiva do Ministério da Fazenda",
+    "Assessoria Especial de Controle Interno do Ministério do Planejamento e Orçamento",
+    "Secretaria-Executiva do Ministério do Planejamento e Orçamento"
+   ],
+   "orgaos": [
+    "AECI",
+    "MPO",
+    "SE",
+    "SOF"
+   ],
+   "orgaos_unidade": [
+    "MPO",
+    "SOF"
+   ],
+   "orgaos_interessado": [
+    "AECI",
+    "MPO",
+    "SE"
+   ],
+   "vinculo": "unidade",
+   "acordao": null,
+   "movimentacoes": [
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Documento Pedido de prorrogação de prazo juntado ao processo por Seproc",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Processo enviado de Seproc para AudFiscal/AudFiscal-ASS. (Assessoria da AudFiscal)",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Documento Despacho de expediente juntado ao processo por Seproc",
+     "fase": null,
+     "acordao": null
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-12-01T00:00:00+00:00",
+    "descricao": "Documento Pedido de prorrogação de prazo juntado ao processo por Seproc",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Documento Pedido de prorrogação de prazo juntado ao processo por Seproc",
+   "atualizado_em": "2026-12-01T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=731820260",
+   "garantido": false
+  },
+  {
+   "numero": "015.321/2025-8",
+   "id": "01532120258",
+   "codigo": "78531966",
+   "estado": "Aberto",
+   "relator": "Augusto Nardes",
+   "assunto": "Of. nº 20/2025/CTFC, de 16/7/2025, encaminha o Requerimento nº 40/2025-CTFC, de autoria do Senador Marcos Rogério, por meio do qual solicita ao TCU a realização de \"auditoria contábil, financeira, orçamentária e operacional nos atos da União, das seguintes  agências reguladoras federais: Agência Nacional de Mineração (ANM), Agência Nacional de Telecomunicações (Anatel), Agência Nacional de Energia Elétrica (Aneel), Agência Nacional de Aviação Civil (ANAC), Agência Nacional do Petróleo, Gás Natural\r\ne Biocombustíveis (ANP), Agência Nacional de Transportes Terrestres (ANTT) e Agência Nacional de Transportes Aquaviários (ANTAQ), bem como dos ministérios aos quais essas entidades estão vinculadas\".",
+   "natureza": "Solicitação do Congresso Nacional",
+   "unidade_tecnica": null,
+   "representante_mp": null,
+   "unidades": [
+    "SOF/MPO - Secretaria de Orçamento Federal",
+    "Agência Nacional de Mineração",
+    "Anac - Agência Nacional de Aviação Civil"
+   ],
+   "interessados": [],
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "orgaos_unidade": [
+    "MPO",
+    "SOF"
+   ],
+   "orgaos_interessado": [
+    "MPO"
+   ],
+   "vinculo": "unidade",
+   "acordao": "3144/2026",
+   "movimentacoes": [
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Processo enviado de Seproc para AudFiscal/AudFiscal-ASS. (Assessoria da AudFiscal)",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-11-23T00:00:00+00:00",
+     "descricao": "Acórdão 3144/2026 — Plenário",
+     "fase": "Julgado",
+     "acordao": "3144/2026"
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-12-01T00:00:00+00:00",
+    "descricao": "Processo enviado de Seproc para AudFiscal/AudFiscal-ASS. (Assessoria da AudFiscal)",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Processo enviado de Seproc para AudFiscal/AudFiscal-ASS. (Assessoria da AudFisca",
+   "atualizado_em": "2026-12-01T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1532120258",
+   "garantido": false
+  },
+  {
+   "numero": "005.678/2025-0",
+   "id": "00567820250",
+   "codigo": "77840306",
+   "estado": "Aberto",
+   "relator": "Walton Alencar Rodrigues",
+   "assunto": "Auditoria Operacional da Sustentabilidade da Saúde Suplementar (ANS)",
+   "natureza": "Relatório de Auditoria",
+   "unidade_tecnica": "AudSaúde",
+   "representante_mp": "Sergio Caribé, Lucas Furtado",
+   "unidades": [
+    "SOF/MPO - Secretaria de Orçamento Federal",
+    "ANS - Agência Nacional de Saúde Suplementar",
+    "SE/MS - Secretaria-Executiva do Ministério da Saúde"
+   ],
+   "interessados": [
+    "Conselho Nacional de Justiça"
+   ],
+   "orgaos": [
+    "AECI",
+    "MPO",
+    "SOF"
+   ],
+   "orgaos_unidade": [
+    "MPO",
+    "SOF"
+   ],
+   "orgaos_interessado": [
+    "AECI"
+   ],
+   "vinculo": "unidade",
+   "acordao": "3174/2026",
+   "movimentacoes": [
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Processo enviado de Seproc para AudRecursos/AudRecursos-ASS. (Assessoria da AudRecursos)",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Despacho de encerramento de ciclo de comunicação. Por Seproc - Marcelo Gonçalves da Silva",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Registrada ciência de comunicação do Ofício 47428/2026-TCU/Seproc via CONECTA TCU por BRUNO LANFREDI PINTO DA ROCHA em nome de Agência Nacional de Saúde Suplementar",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-11-26T00:00:00+00:00",
+     "descricao": "Acórdão 3174/2026 — Plenário",
+     "fase": "Julgado",
+     "acordao": "3174/2026"
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-12-01T00:00:00+00:00",
+    "descricao": "Processo enviado de Seproc para AudRecursos/AudRecursos-ASS. (Assessoria da AudRecursos)",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Processo enviado de Seproc para AudRecursos/AudRecursos-ASS. (Assessoria da AudR",
+   "atualizado_em": "2026-12-01T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=567820250",
+   "garantido": false
+  },
+  {
+   "numero": "022.280/2024-3",
+   "id": "02228020243",
+   "codigo": "76786659",
+   "estado": "Aberto",
+   "relator": "Jorge Oliveira",
+   "assunto": "Auditoria operacional sobre a estrutura e o funcionamento da Aneel, ANP, Anatel e ANM",
+   "natureza": "Relatório de Auditoria",
+   "unidade_tecnica": null,
+   "representante_mp": null,
+   "unidades": [
+    "SOF/MPO - Secretaria de Orçamento Federal",
+    "Agência Nacional de Mineração",
+    "ANATEL - Agência Nacional de Telecomunicações"
+   ],
+   "interessados": [],
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "orgaos_unidade": [
+    "MPO",
+    "SOF"
+   ],
+   "orgaos_interessado": [
+    "MPO"
+   ],
+   "vinculo": "unidade",
+   "acordao": null,
+   "movimentacoes": [
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Registrada ciência de comunicação do Ofício 47246/2026-TCU/Seproc via CONECTA TCU por ELISANGELA MENDES PEREIRA em nome de Agência Nacional de Transportes Terrestres",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-11-30T00:00:00+00:00",
+     "descricao": "Juntada comunicação Ofício 47246/2026 por unidade Seproc em virtude de expedição",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-11-27T00:00:00+00:00",
+     "descricao": "Documento Termo juntado ao processo por Seproc",
+     "fase": null,
+     "acordao": null
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-12-01T00:00:00+00:00",
+    "descricao": "Registrada ciência de comunicação do Ofício 47246/2026-TCU/Seproc via CONECTA TCU por ELISANGELA MENDES PEREIRA em nome de Agência Nacional de Transportes Terrestres",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Registrada ciência de comunicação do Ofício 47246/2026-TCU/Seproc via CONECTA TC",
+   "atualizado_em": "2026-12-01T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2228020243",
+   "garantido": false
+  },
+  {
+   "numero": "025.632/2024-8",
+   "id": "02563220248",
+   "codigo": "77080640",
+   "estado": "Aberto",
+   "relator": "Rodrigo Pacheco",
+   "assunto": "Auditoria Operacional com aspectos de conformidade sobre a execução de projetos/programas públicos custeados com recursos públicos que transitam fora do Orçamento Geral da União.",
+   "natureza": "Relatório de Auditoria",
+   "unidade_tecnica": null,
+   "representante_mp": null,
+   "unidades": [
+    "BB - Banco do Brasil S.A.",
+    "BCB - Banco Central do Brasil",
+    "BNDES - Banco Nacional de Desenvolvimento Econômico e Social"
+   ],
+   "interessados": [],
+   "orgaos": [
+    "AECI",
+    "MPO",
+    "SE",
+    "SOF"
+   ],
+   "orgaos_unidade": [],
+   "orgaos_interessado": [
+    "AECI",
+    "MPO",
+    "SE",
+    "SOF"
+   ],
+   "vinculo": "interessado",
+   "acordao": null,
+   "movimentacoes": [
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Documento Resposta de determinação juntado ao processo por AudFiscal",
+     "fase": null,
+     "acordao": null
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-12-01T00:00:00+00:00",
+    "descricao": "Documento Resposta de determinação juntado ao processo por AudFiscal",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Documento Resposta de determinação juntado ao processo por AudFiscal",
+   "atualizado_em": "2026-12-01T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2563220248",
+   "garantido": true
+  },
+  {
+   "numero": "014.569/2026-4",
+   "id": "01456920264",
+   "codigo": "80602699",
+   "estado": "Aberto",
+   "relator": "Antonio Anastasia",
+   "assunto": "OFÍCIO SEI Nº 33962/2026/MF",
+   "natureza": "Solicitação",
+   "unidade_tecnica": "AudFiscal",
+   "representante_mp": "Paulo Bugarin",
+   "unidades": [],
+   "interessados": [],
+   "orgaos": [
+    "MPO"
+   ],
+   "orgaos_unidade": [],
+   "orgaos_interessado": [
+    "MPO"
+   ],
+   "vinculo": "interessado",
+   "acordao": null,
+   "movimentacoes": [
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Processo enviado de AudFiscal para MIN-AAA/não definida.",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Pronunciamento da AudFiscal concluído",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-11-25T00:00:00+00:00",
+     "descricao": "Processo enviado de Seproc para AudFiscal/AudFiscal-ASS. (Assessoria da AudFiscal)",
+     "fase": null,
+     "acordao": null
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-12-01T00:00:00+00:00",
+    "descricao": "Processo enviado de AudFiscal para MIN-AAA/não definida.",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Processo enviado de AudFiscal para MIN-AAA/não definida.",
+   "atualizado_em": "2026-12-01T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1456920264",
+   "garantido": false
+  },
+  {
+   "numero": "015.520/2025-0",
+   "id": "01552020250",
+   "codigo": "78554683",
+   "estado": "Aberto",
+   "relator": "Benjamin Zymler",
+   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "natureza": "Acompanhamento",
+   "unidade_tecnica": null,
+   "representante_mp": null,
+   "unidades": [
+    "CEF - Caixa Econômica Federal",
+    "SRI/PR - Secretaria de Relações Institucionais da Presidência da República"
+   ],
+   "interessados": [],
+   "orgaos": [
+    "MPO"
+   ],
+   "orgaos_unidade": [],
+   "orgaos_interessado": [
+    "MPO"
+   ],
+   "vinculo": "interessado",
+   "acordao": "3210/2026",
+   "movimentacoes": [
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Registrada ciência de comunicação do Ofício 47359/2026-TCU/Seproc via CONECTA TCU por RENATO CESAR DE SOUZA JUNIOR em nome de Secretaria-Executiva do Ministério das Cidades",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Juntada comunicação Ofício 47362/2026 por unidade Seproc em virtude de expedição",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Juntada comunicação Ofício 47360/2026 por unidade Seproc em virtude de expedição",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-11-26T00:00:00+00:00",
+     "descricao": "Acórdão 3210/2026 — Plenário",
+     "fase": "Julgado",
+     "acordao": "3210/2026"
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-12-01T00:00:00+00:00",
+    "descricao": "Registrada ciência de comunicação do Ofício 47359/2026-TCU/Seproc via CONECTA TCU por RENATO CESAR DE SOUZA JUNIOR em nome de Secretaria-Executiva do Ministério das Cidades",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Registrada ciência de comunicação do Ofício 47359/2026-TCU/Seproc via CONECTA TC",
+   "atualizado_em": "2026-12-01T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1552020250",
+   "garantido": false
+  },
+  {
+   "numero": "020.662/2023-8",
+   "id": "02066220238",
+   "codigo": "74018032",
+   "estado": "Aberto",
+   "relator": "Jorge Oliveira",
+   "assunto": "Solicitação de Solução Consensual da Anatel, para a resolução de contendas relacionada à concessionária do Serviço Telefônico Fixo Comutado (STFC) - Oi S.A - em Recuperação Judicial.",
+   "natureza": "Solicitação de Solução Consensual",
+   "unidade_tecnica": null,
+   "representante_mp": null,
+   "unidades": [
+    "ANATEL - Agência Nacional de Telecomunicações"
+   ],
+   "interessados": [],
+   "orgaos": [
+    "MPO"
+   ],
+   "orgaos_unidade": [],
+   "orgaos_interessado": [
+    "MPO"
+   ],
+   "vinculo": "interessado",
+   "acordao": "2992/2026",
+   "movimentacoes": [
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Processo enviado de Seproc para SecexConsenso/SecexConsenso-ASS. (Assessoria da SecexConsenso)",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Despacho de encerramento de ciclo de comunicação. Por Seproc - Evandro Albino Simpson",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-11-13T00:00:00+00:00",
+     "descricao": "Documento Extrato de publicação no Diário Eletrônico do TCU juntado ao processo por SecexConsenso",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-11-05T00:00:00+00:00",
+     "descricao": "Acórdão 2992/2026 — Plenário",
+     "fase": "Julgado",
+     "acordao": "2992/2026"
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-12-01T00:00:00+00:00",
+    "descricao": "Processo enviado de Seproc para SecexConsenso/SecexConsenso-ASS. (Assessoria da SecexConsenso)",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Processo enviado de Seproc para SecexConsenso/SecexConsenso-ASS. (Assessoria da ",
+   "atualizado_em": "2026-12-01T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2066220238",
+   "garantido": false
+  },
+  {
+   "numero": "008.723/2023-0",
+   "id": "00872320230",
+   "codigo": "73545490",
+   "estado": "Aberto",
+   "relator": "Benjamin Zymler",
+   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
+   "natureza": "Representação",
+   "unidade_tecnica": null,
+   "representante_mp": null,
+   "unidades": [
+    "AGU - Advocacia-Geral da União",
+    "Antaq - Agência Nacional de Transportes Aquaviários",
+    "ANTT - Agência Nacional de Transportes Terrestres"
+   ],
+   "interessados": [],
+   "orgaos": [],
+   "orgaos_unidade": [],
+   "orgaos_interessado": [],
+   "vinculo": null,
+   "acordao": null,
+   "movimentacoes": [
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Registrada ciência de comunicação do Ofício 47528/2026-TCU/Seproc via CONECTA TCU por MARCELE BOTELHO em nome de Secretaria Especial do Programa de Parcerias de Investimento",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Registrada ciência de comunicação do Ofício 47525/2026-TCU/Seproc via CONECTA TCU por CLAUDIA BARBOSA DE MACEDO ESTEVES em nome de Agência Nacional de Transportes Aquaviários",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Registrada ciência de comunicação do Ofício 47526/2026-TCU/Seproc via CONECTA TCU por WAGNER ROSA DA SILVA em nome de VALEC ENGENHARIA CONSTRUCOES E FERROVIAS S/A",
+     "fase": null,
+     "acordao": null
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-12-01T00:00:00+00:00",
+    "descricao": "Registrada ciência de comunicação do Ofício 47528/2026-TCU/Seproc via CONECTA TCU por MARCELE BOTELHO em nome de Secretaria Especial do Programa de Parcerias de Investimento",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Registrada ciência de comunicação do Ofício 47528/2026-TCU/Seproc via CONECTA TC",
+   "atualizado_em": "2026-12-01T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=872320230",
+   "garantido": true
+  },
   {
    "numero": "020.205/2026-0",
    "id": "02020520260",
@@ -741,70 +1457,6 @@
    "fase_atual": "Documento Elementos comprobatórios/Evidências (Nota Técnica 7/2026/Senarc/MDS) j",
    "atualizado_em": "2026-11-30T00:00:00+00:00",
    "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2020520260",
-   "garantido": false
-  },
-  {
-   "numero": "018.918/2026-3",
-   "id": "01891820263",
-   "codigo": "80979647",
-   "estado": "Aberto",
-   "relator": "Antonio Anastasia",
-   "assunto": "4ª avaliação do cumprimento das regras fiscais e da consistência das projeções atualizadas de receitas e despesas primárias da União do exercício de 2026",
-   "natureza": "Relatório de Acompanhamento",
-   "unidade_tecnica": null,
-   "representante_mp": null,
-   "unidades": [
-    "SOF/MPO - Secretaria de Orçamento Federal",
-    "BCB - Banco Central do Brasil",
-    "PGFN - Procuradoria-Geral da Fazenda Nacional"
-   ],
-   "interessados": [],
-   "orgaos": [
-    "AECI",
-    "MPO",
-    "SE",
-    "SOF"
-   ],
-   "orgaos_unidade": [
-    "MPO",
-    "SOF"
-   ],
-   "orgaos_interessado": [
-    "AECI",
-    "MPO",
-    "SE"
-   ],
-   "vinculo": "unidade",
-   "acordao": null,
-   "movimentacoes": [
-    {
-     "data": "2026-11-30T00:00:00+00:00",
-     "descricao": "Documento Deliberação originária juntado ao processo por MIN-AAA",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-30T00:00:00+00:00",
-     "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por MIN-AAA",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-30T00:00:00+00:00",
-     "descricao": "Enviado para pronunciamento do Ministro Antonio Anastasia por AudFiscal",
-     "fase": null,
-     "acordao": null
-    }
-   ],
-   "ultima_movimentacao": {
-    "data": "2026-11-30T00:00:00+00:00",
-    "descricao": "Documento Deliberação originária juntado ao processo por MIN-AAA",
-    "fase": null,
-    "acordao": null
-   },
-   "fase_atual": "Documento Deliberação originária juntado ao processo por MIN-AAA",
-   "atualizado_em": "2026-11-30T00:00:00+00:00",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1891820263",
    "garantido": false
   },
   {
@@ -869,72 +1521,57 @@
    "garantido": false
   },
   {
-   "numero": "005.678/2025-0",
-   "id": "00567820250",
-   "codigo": "77840306",
+   "numero": "025.418/2026-2",
+   "id": "02541820262",
+   "codigo": "81462313",
    "estado": "Aberto",
-   "relator": "Walton Alencar Rodrigues",
-   "assunto": "Auditoria Operacional da Sustentabilidade da Saúde Suplementar (ANS)",
-   "natureza": "Relatório de Auditoria",
-   "unidade_tecnica": "AudSaúde",
-   "representante_mp": "Sergio Caribé, Lucas Furtado",
+   "relator": "Antonio Anastasia",
+   "assunto": "Representação referente ao ato de gestão (Objeto: Destinação de recursos do superávit financeiro do Fundo de Defesa da Economia Cafeeira (Funcafé) ao Fundo Nacional sobre Mudança do Clima e ao Ministério da Fazenda, para financiamento de projetos climáticos e do Programa Move Brasil.)",
+   "natureza": "Representação",
+   "unidade_tecnica": "AudSustentabilidade",
+   "representante_mp": "Sergio Caribé",
    "unidades": [
-    "SOF/MPO - Secretaria de Orçamento Federal",
-    "ANS - Agência Nacional de Saúde Suplementar",
-    "SE/MS - Secretaria-Executiva do Ministério da Saúde"
+    "STN - Secretaria do Tesouro Nacional"
    ],
-   "interessados": [
-    "Conselho Nacional de Justiça"
-   ],
+   "interessados": [],
    "orgaos": [
-    "AECI",
-    "MPO",
-    "SOF"
+    "MPO"
    ],
-   "orgaos_unidade": [
-    "MPO",
-    "SOF"
-   ],
+   "orgaos_unidade": [],
    "orgaos_interessado": [
-    "AECI"
+    "MPO"
    ],
-   "vinculo": "unidade",
-   "acordao": "3174/2026",
+   "vinculo": "interessado",
+   "acordao": null,
    "movimentacoes": [
     {
      "data": "2026-11-30T00:00:00+00:00",
-     "descricao": "Juntada comunicação Ofício 47427/2026 por unidade Seproc em virtude de expedição",
+     "descricao": "Documento Despacho de autoridade juntado ao processo por MIN-AAA",
      "fase": null,
      "acordao": null
     },
     {
      "data": "2026-11-30T00:00:00+00:00",
-     "descricao": "Juntada comunicação Ofício 47428/2026 por unidade Seproc em virtude de expedição",
+     "descricao": "Despacho de Cautelar oficializado.",
      "fase": null,
      "acordao": null
     },
     {
-     "data": "2026-11-26T00:00:00+00:00",
-     "descricao": "Documento Termo juntado ao processo via CONECTA TCU por JOSE ILO ROGERIO DE HOLANDA",
+     "data": "2026-11-27T00:00:00+00:00",
+     "descricao": "Enviado para pronunciamento do Ministro Antonio Anastasia por AudSustentabilidade",
      "fase": null,
      "acordao": null
-    },
-    {
-     "data": "2026-11-26T00:00:00+00:00",
-     "descricao": "Acórdão 3174/2026 — Plenário",
-     "fase": "Julgado",
-     "acordao": "3174/2026"
     }
    ],
    "ultima_movimentacao": {
     "data": "2026-11-30T00:00:00+00:00",
-    "descricao": "Juntada comunicação Ofício 47427/2026 por unidade Seproc em virtude de expedição",
+    "descricao": "Documento Despacho de autoridade juntado ao processo por MIN-AAA",
     "fase": null,
     "acordao": null
    },
-   "fase_atual": "Juntada comunicação Ofício 47427/2026 por unidade Seproc em virtude de expedição",
+   "fase_atual": "Documento Despacho de autoridade juntado ao processo por MIN-AAA",
    "atualizado_em": "2026-11-30T00:00:00+00:00",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=567820250",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2541820262",
    "garantido": false
   },
   {
@@ -1117,119 +1754,6 @@
    "garantido": true
   },
   {
-   "numero": "015.520/2025-0",
-   "id": "01552020250",
-   "codigo": "78554683",
-   "estado": "Aberto",
-   "relator": "Benjamin Zymler",
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "natureza": "Acompanhamento",
-   "unidade_tecnica": null,
-   "representante_mp": null,
-   "unidades": [
-    "CEF - Caixa Econômica Federal",
-    "SRI/PR - Secretaria de Relações Institucionais da Presidência da República"
-   ],
-   "interessados": [],
-   "orgaos": [
-    "MPO"
-   ],
-   "orgaos_unidade": [],
-   "orgaos_interessado": [
-    "MPO"
-   ],
-   "vinculo": "interessado",
-   "acordao": "3210/2026",
-   "movimentacoes": [
-    {
-     "data": "2026-11-30T00:00:00+00:00",
-     "descricao": "Juntada comunicação Ofício 47363/2026 por unidade Seproc em virtude de expedição",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-30T00:00:00+00:00",
-     "descricao": "Juntada comunicação Ofício 47533/2026 por unidade Seproc em virtude de expedição",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-26T00:00:00+00:00",
-     "descricao": "Documento Termo juntado ao processo via CONECTA TCU por CRISTIANE CARDOSO AVOLIO GOMES",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-26T00:00:00+00:00",
-     "descricao": "Acórdão 3210/2026 — Plenário",
-     "fase": "Julgado",
-     "acordao": "3210/2026"
-    }
-   ],
-   "ultima_movimentacao": {
-    "data": "2026-11-30T00:00:00+00:00",
-    "descricao": "Juntada comunicação Ofício 47363/2026 por unidade Seproc em virtude de expedição",
-    "fase": null,
-    "acordao": null
-   },
-   "fase_atual": "Juntada comunicação Ofício 47363/2026 por unidade Seproc em virtude de expedição",
-   "atualizado_em": "2026-11-30T00:00:00+00:00",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1552020250",
-   "garantido": false
-  },
-  {
-   "numero": "008.723/2023-0",
-   "id": "00872320230",
-   "codigo": "73545490",
-   "estado": "Aberto",
-   "relator": "Benjamin Zymler",
-   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
-   "natureza": "Representação",
-   "unidade_tecnica": null,
-   "representante_mp": null,
-   "unidades": [
-    "AGU - Advocacia-Geral da União",
-    "Antaq - Agência Nacional de Transportes Aquaviários",
-    "ANTT - Agência Nacional de Transportes Terrestres"
-   ],
-   "interessados": [],
-   "orgaos": [],
-   "orgaos_unidade": [],
-   "orgaos_interessado": [],
-   "vinculo": null,
-   "acordao": null,
-   "movimentacoes": [
-    {
-     "data": "2026-11-30T00:00:00+00:00",
-     "descricao": "Juntada comunicação Ofício 47529/2026 por unidade Seproc em virtude de expedição",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-30T00:00:00+00:00",
-     "descricao": "Juntada comunicação Ofício 47528/2026 por unidade Seproc em virtude de expedição",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-27T00:00:00+00:00",
-     "descricao": "Apreciado na Sessão Ordinária do Plenário em 25/11/2026 por meio do Acórdão 3199/2026-PL",
-     "fase": null,
-     "acordao": null
-    }
-   ],
-   "ultima_movimentacao": {
-    "data": "2026-11-30T00:00:00+00:00",
-    "descricao": "Juntada comunicação Ofício 47529/2026 por unidade Seproc em virtude de expedição",
-    "fase": null,
-    "acordao": null
-   },
-   "fase_atual": "Juntada comunicação Ofício 47529/2026 por unidade Seproc em virtude de expedição",
-   "atualizado_em": "2026-11-30T00:00:00+00:00",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=872320230",
-   "garantido": true
-  },
-  {
    "numero": "016.950/2026-7",
    "id": "01695020267",
    "codigo": "80853648",
@@ -1298,122 +1822,6 @@
    "atualizado_em": "2026-11-28T00:00:00+00:00",
    "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1695020267",
    "garantido": false
-  },
-  {
-   "numero": "022.280/2024-3",
-   "id": "02228020243",
-   "codigo": "76786659",
-   "estado": "Aberto",
-   "relator": "Jorge Oliveira",
-   "assunto": "Auditoria operacional sobre a estrutura e o funcionamento da Aneel, ANP, Anatel e ANM",
-   "natureza": "Relatório de Auditoria",
-   "unidade_tecnica": null,
-   "representante_mp": null,
-   "unidades": [
-    "SOF/MPO - Secretaria de Orçamento Federal",
-    "Agência Nacional de Mineração",
-    "ANATEL - Agência Nacional de Telecomunicações"
-   ],
-   "interessados": [],
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "orgaos_unidade": [
-    "MPO",
-    "SOF"
-   ],
-   "orgaos_interessado": [
-    "MPO"
-   ],
-   "vinculo": "unidade",
-   "acordao": null,
-   "movimentacoes": [
-    {
-     "data": "2026-11-27T00:00:00+00:00",
-     "descricao": "Documento Termo juntado ao processo por Seproc",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-26T00:00:00+00:00",
-     "descricao": "Documento Despacho de autoridade juntado ao processo por MIN-JPJ",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-26T00:00:00+00:00",
-     "descricao": "Despacho oficializado.",
-     "fase": null,
-     "acordao": null
-    }
-   ],
-   "ultima_movimentacao": {
-    "data": "2026-11-27T00:00:00+00:00",
-    "descricao": "Documento Termo juntado ao processo por Seproc",
-    "fase": null,
-    "acordao": null
-   },
-   "fase_atual": "Documento Termo juntado ao processo por Seproc",
-   "atualizado_em": "2026-11-27T00:00:00+00:00",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2228020243",
-   "garantido": false
-  },
-  {
-   "numero": "025.632/2024-8",
-   "id": "02563220248",
-   "codigo": "77080640",
-   "estado": "Aberto",
-   "relator": "Rodrigo Pacheco",
-   "assunto": "Auditoria Operacional com aspectos de conformidade sobre a execução de projetos/programas públicos custeados com recursos públicos que transitam fora do Orçamento Geral da União.",
-   "natureza": "Relatório de Auditoria",
-   "unidade_tecnica": null,
-   "representante_mp": null,
-   "unidades": [
-    "BB - Banco do Brasil S.A.",
-    "BCB - Banco Central do Brasil",
-    "BNDES - Banco Nacional de Desenvolvimento Econômico e Social"
-   ],
-   "interessados": [],
-   "orgaos": [
-    "AECI",
-    "MPO",
-    "SE",
-    "SOF"
-   ],
-   "orgaos_unidade": [],
-   "orgaos_interessado": [
-    "AECI",
-    "MPO",
-    "SE",
-    "SOF"
-   ],
-   "vinculo": "interessado",
-   "acordao": null,
-   "movimentacoes": [
-    {
-     "data": "2026-11-27T00:00:00+00:00",
-     "descricao": "Processo incluído na pauta da sessão Ordinária de Plenário, prevista para 02/12/2026, às 14h30.",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-12T00:00:00+00:00",
-     "descricao": "Registrada resposta de comunicação do Ofício 27317/2026-TCU/Seproc.",
-     "fase": null,
-     "acordao": null
-    }
-   ],
-   "ultima_movimentacao": {
-    "data": "2026-11-27T00:00:00+00:00",
-    "descricao": "Processo incluído na pauta da sessão Ordinária de Plenário, prevista para 02/12/2026, às 14h30.",
-    "fase": null,
-    "acordao": null
-   },
-   "fase_atual": "Processo incluído na pauta da sessão Ordinária de Plenário, prevista para 02/12/",
-   "atualizado_em": "2026-11-27T00:00:00+00:00",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2563220248",
-   "garantido": true
   },
   {
    "numero": "023.919/2026-4",
@@ -1539,58 +1947,6 @@
    "garantido": false
   },
   {
-   "numero": "014.569/2026-4",
-   "id": "01456920264",
-   "codigo": "80602699",
-   "estado": "Aberto",
-   "relator": "Antonio Anastasia",
-   "assunto": "OFÍCIO SEI Nº 33962/2026/MF",
-   "natureza": "Solicitação",
-   "unidade_tecnica": "AudFiscal",
-   "representante_mp": "Paulo Bugarin",
-   "unidades": [],
-   "interessados": [],
-   "orgaos": [
-    "MPO"
-   ],
-   "orgaos_unidade": [],
-   "orgaos_interessado": [
-    "MPO"
-   ],
-   "vinculo": "interessado",
-   "acordao": null,
-   "movimentacoes": [
-    {
-     "data": "2026-11-25T00:00:00+00:00",
-     "descricao": "Processo enviado de Seproc para AudFiscal/AudFiscal-ASS. (Assessoria da AudFiscal)",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-25T00:00:00+00:00",
-     "descricao": "Processo reaberto por Seproc.",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-25T00:00:00+00:00",
-     "descricao": "Documento Vista e/ou Cópia (Pedido/Autorização/Recibo) juntado ao processo por Seproc",
-     "fase": null,
-     "acordao": null
-    }
-   ],
-   "ultima_movimentacao": {
-    "data": "2026-11-25T00:00:00+00:00",
-    "descricao": "Processo enviado de Seproc para AudFiscal/AudFiscal-ASS. (Assessoria da AudFiscal)",
-    "fase": null,
-    "acordao": null
-   },
-   "fase_atual": "Processo enviado de Seproc para AudFiscal/AudFiscal-ASS. (Assessoria da AudFisca",
-   "atualizado_em": "2026-11-25T00:00:00+00:00",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1456920264",
-   "garantido": false
-  },
-  {
    "numero": "019.622/2026-0",
    "id": "01962220260",
    "codigo": "81036542",
@@ -1646,76 +2002,6 @@
    "fase_atual": "Enviado para pronunciamento do Ministro Odair Cunha por AudFiscal",
    "atualizado_em": "2026-11-24T00:00:00+00:00",
    "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1962220260",
-   "garantido": false
-  },
-  {
-   "numero": "007.318/2026-0",
-   "id": "00731820260",
-   "codigo": "80119897",
-   "estado": "Aberto",
-   "relator": "Antonio Anastasia",
-   "assunto": "Avaliação do cumprimento dos limites e parâmetros da Lei de Responsabilidade Fiscal e da Lei Complementar 200/2023 - 1° e 2° quadrimestre de 2026",
-   "natureza": "Relatório de Acompanhamento",
-   "unidade_tecnica": "AudFiscal",
-   "representante_mp": "Marinus Marsico",
-   "unidades": [
-    "SOF/MPO - Secretaria de Orçamento Federal",
-    "CC/PR - Casa Civil da Presidência da República",
-    "GM/MS - Gabinete do Ministro da Saúde"
-   ],
-   "interessados": [
-    "Secretaria-Executiva da Casa Civil da Presidência da República",
-    "Assessoria Especial de Controle Interno do Ministério da Fazenda",
-    "Secretaria-Executiva do Ministério da Fazenda",
-    "Assessoria Especial de Controle Interno do Ministério do Planejamento e Orçamento",
-    "Secretaria-Executiva do Ministério do Planejamento e Orçamento"
-   ],
-   "orgaos": [
-    "AECI",
-    "MPO",
-    "SE",
-    "SOF"
-   ],
-   "orgaos_unidade": [
-    "MPO",
-    "SOF"
-   ],
-   "orgaos_interessado": [
-    "AECI",
-    "MPO",
-    "SE"
-   ],
-   "vinculo": "unidade",
-   "acordao": null,
-   "movimentacoes": [
-    {
-     "data": "2026-11-24T00:00:00+00:00",
-     "descricao": "Registrada ciência de comunicação do Ofício 46296/2026-TCU/Seproc via CONECTA TCU por RAISSA MORAIS CRUZEIRO em nome de Secretaria-Executiva do Ministério do Planejamento e Orçamento",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-23T00:00:00+00:00",
-     "descricao": "Registrada ciência de comunicação do Ofício 46297/2026-TCU/Seproc via CONECTA TCU por ISABELA BRAGA DE LIMA em nome de Secretaria Especial da Receita Federal do Brasil",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-23T00:00:00+00:00",
-     "descricao": "Registrada ciência de comunicação do Ofício 46295/2026-TCU/Seproc via CONECTA TCU por JULIANA DANTAS BORGES em nome de Secretaria-Executiva do Ministério da Fazenda",
-     "fase": null,
-     "acordao": null
-    }
-   ],
-   "ultima_movimentacao": {
-    "data": "2026-11-24T00:00:00+00:00",
-    "descricao": "Registrada ciência de comunicação do Ofício 46296/2026-TCU/Seproc via CONECTA TCU por RAISSA MORAIS CRUZEIRO em nome de Secretaria-Executiva do Ministério do Planejamento e Orçamento",
-    "fase": null,
-    "acordao": null
-   },
-   "fase_atual": "Registrada ciência de comunicação do Ofício 46296/2026-TCU/Seproc via CONECTA TC",
-   "atualizado_em": "2026-11-24T00:00:00+00:00",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=731820260",
    "garantido": false
   },
   {
@@ -2023,120 +2309,6 @@
    "garantido": true
   },
   {
-   "numero": "021.575/2026-6",
-   "id": "02157520266",
-   "codigo": "81205183",
-   "estado": "Aberto",
-   "relator": "Jorge Oliveira",
-   "assunto": "Coordenação e consolidação do Relatório de Fiscalização em Políticas Públicas e Programas de Governo (RePP 2027) e Macroavaliação de Políticas Públicas Autoavaliadas",
-   "natureza": "Relatório de Acompanhamento",
-   "unidade_tecnica": "AudDigital",
-   "representante_mp": "Marinus Marsico",
-   "unidades": [
-    "SOF/MPO - Secretaria de Orçamento Federal",
-    "RFB - Secretaria Especial da Receita Federal do Brasil",
-    "SEGES - Secretaria de Gestão e Inovação"
-   ],
-   "interessados": [
-    "CONGRESSO NACIONAL (VINCULADOR)"
-   ],
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "orgaos_unidade": [
-    "MPO",
-    "SOF"
-   ],
-   "orgaos_interessado": [],
-   "vinculo": "unidade",
-   "acordao": null,
-   "movimentacoes": [
-    {
-     "data": "2026-11-23T00:00:00+00:00",
-     "descricao": "Registrada resposta de comunicação do Ofício 0016/2026-TCU/AudDigital.",
-     "fase": null,
-     "acordao": null
-    }
-   ],
-   "ultima_movimentacao": {
-    "data": "2026-11-23T00:00:00+00:00",
-    "descricao": "Registrada resposta de comunicação do Ofício 0016/2026-TCU/AudDigital.",
-    "fase": null,
-    "acordao": null
-   },
-   "fase_atual": "Registrada resposta de comunicação do Ofício 0016/2026-TCU/AudDigital.",
-   "atualizado_em": "2026-11-23T00:00:00+00:00",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2157520266",
-   "garantido": false
-  },
-  {
-   "numero": "015.321/2025-8",
-   "id": "01532120258",
-   "codigo": "78531966",
-   "estado": "Aberto",
-   "relator": "Augusto Nardes",
-   "assunto": "Of. nº 20/2025/CTFC, de 16/7/2025, encaminha o Requerimento nº 40/2025-CTFC, de autoria do Senador Marcos Rogério, por meio do qual solicita ao TCU a realização de \"auditoria contábil, financeira, orçamentária e operacional nos atos da União, das seguintes  agências reguladoras federais: Agência Nacional de Mineração (ANM), Agência Nacional de Telecomunicações (Anatel), Agência Nacional de Energia Elétrica (Aneel), Agência Nacional de Aviação Civil (ANAC), Agência Nacional do Petróleo, Gás Natural\r\ne Biocombustíveis (ANP), Agência Nacional de Transportes Terrestres (ANTT) e Agência Nacional de Transportes Aquaviários (ANTAQ), bem como dos ministérios aos quais essas entidades estão vinculadas\".",
-   "natureza": "Solicitação do Congresso Nacional",
-   "unidade_tecnica": null,
-   "representante_mp": null,
-   "unidades": [
-    "SOF/MPO - Secretaria de Orçamento Federal",
-    "Agência Nacional de Mineração",
-    "Anac - Agência Nacional de Aviação Civil"
-   ],
-   "interessados": [],
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "orgaos_unidade": [
-    "MPO",
-    "SOF"
-   ],
-   "orgaos_interessado": [
-    "MPO"
-   ],
-   "vinculo": "unidade",
-   "acordao": "3144/2026",
-   "movimentacoes": [
-    {
-     "data": "2026-11-23T00:00:00+00:00",
-     "descricao": "Processo enviado de MIN-AN para Seses/Disup. (Diretoria de Suporte aos Colegiados)",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-23T00:00:00+00:00",
-     "descricao": "Apreciado na Sessão Ordinária do Plenário em 18/11/2026 por meio do Acórdão 3144/2026-PL",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-23T00:00:00+00:00",
-     "descricao": "Acórdão 3144/2026 — Plenário",
-     "fase": "Julgado",
-     "acordao": "3144/2026"
-    },
-    {
-     "data": "2026-11-13T00:00:00+00:00",
-     "descricao": "Processo incluído na pauta da sessão Ordinária de Plenário, prevista para 18/11/2026, às 14h30.",
-     "fase": null,
-     "acordao": null
-    }
-   ],
-   "ultima_movimentacao": {
-    "data": "2026-11-23T00:00:00+00:00",
-    "descricao": "Processo enviado de MIN-AN para Seses/Disup. (Diretoria de Suporte aos Colegiados)",
-    "fase": null,
-    "acordao": null
-   },
-   "fase_atual": "Processo enviado de MIN-AN para Seses/Disup. (Diretoria de Suporte aos Colegiado",
-   "atualizado_em": "2026-11-23T00:00:00+00:00",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1532120258",
-   "garantido": false
-  },
-  {
    "numero": "021.317/2026-7",
    "id": "02131720267",
    "codigo": "81163201",
@@ -2398,129 +2570,6 @@
    "fase_atual": "Registrada ciência de comunicação do Ofício 45375/2026-TCU/Seproc via CONECTA TC",
    "atualizado_em": "2026-11-13T00:00:00+00:00",
    "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=3697520206",
-   "garantido": false
-  },
-  {
-   "numero": "020.662/2023-8",
-   "id": "02066220238",
-   "codigo": "74018032",
-   "estado": "Aberto",
-   "relator": "Jorge Oliveira",
-   "assunto": "Solicitação de Solução Consensual da Anatel, para a resolução de contendas relacionada à concessionária do Serviço Telefônico Fixo Comutado (STFC) - Oi S.A - em Recuperação Judicial.",
-   "natureza": "Solicitação de Solução Consensual",
-   "unidade_tecnica": null,
-   "representante_mp": null,
-   "unidades": [
-    "ANATEL - Agência Nacional de Telecomunicações"
-   ],
-   "interessados": [],
-   "orgaos": [
-    "MPO"
-   ],
-   "orgaos_unidade": [],
-   "orgaos_interessado": [
-    "MPO"
-   ],
-   "vinculo": "interessado",
-   "acordao": "2992/2026",
-   "movimentacoes": [
-    {
-     "data": "2026-11-13T00:00:00+00:00",
-     "descricao": "Documento Extrato de publicação no Diário Eletrônico do TCU juntado ao processo por SecexConsenso",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-10T00:00:00+00:00",
-     "descricao": "Documento Vista e/ou Cópia (Pedido/Autorização/Recibo) juntado ao processo por Seproc",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-10T00:00:00+00:00",
-     "descricao": "Cadastrada representação legal 16300/2026 (representante Luiz Alonso Gonçalves Neto) por SecexConsenso",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-05T00:00:00+00:00",
-     "descricao": "Acórdão 2992/2026 — Plenário",
-     "fase": "Julgado",
-     "acordao": "2992/2026"
-    }
-   ],
-   "ultima_movimentacao": {
-    "data": "2026-11-13T00:00:00+00:00",
-    "descricao": "Documento Extrato de publicação no Diário Eletrônico do TCU juntado ao processo por SecexConsenso",
-    "fase": null,
-    "acordao": null
-   },
-   "fase_atual": "Documento Extrato de publicação no Diário Eletrônico do TCU juntado ao processo ",
-   "atualizado_em": "2026-11-13T00:00:00+00:00",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2066220238",
-   "garantido": false
-  },
-  {
-   "numero": "015.329/2026-7",
-   "id": "01532920267",
-   "codigo": "80676327",
-   "estado": "Aberto",
-   "relator": "Walton Alencar Rodrigues",
-   "assunto": "Representação referente ao ato de gestão com Uasg 170500 (Objeto: Utilização de recursos oriundos da suspensão das parcelas da dívida do Estado do Rio Grande do Sul com a União no Programa de Subsídio de Juros para Investimentos em Grandes Empreendimentos Voltados ao Turismo no Estado do Rio Grande do Sul (PROGRANTUR).)",
-   "natureza": "Representação",
-   "unidade_tecnica": "AudFiscal",
-   "representante_mp": "Rodrigo Lima",
-   "unidades": [
-    "SOF/MPO - Secretaria de Orçamento Federal",
-    "STN - Secretaria do Tesouro Nacional"
-   ],
-   "interessados": [],
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "orgaos_unidade": [
-    "MPO",
-    "SOF"
-   ],
-   "orgaos_interessado": [],
-   "vinculo": "unidade",
-   "acordao": "5806/2026",
-   "movimentacoes": [
-    {
-     "data": "2026-11-12T00:00:00+00:00",
-     "descricao": "Juntada comunicação Ofício 44536/2026 por unidade Seproc em virtude de expedição",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-12T00:00:00+00:00",
-     "descricao": "Juntada comunicação Ofício 44539/2026 por unidade Seproc em virtude de expedição",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-11T00:00:00+00:00",
-     "descricao": "Registrada ciência de comunicação do Ofício 44535/2026-TCU/Seproc via CONECTA TCU por LETICIA SOEIRO em nome de Não identificado",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-06T00:00:00+00:00",
-     "descricao": "Acórdão 5806/2026 — Primeira Câmara",
-     "fase": "Julgado",
-     "acordao": "5806/2026"
-    }
-   ],
-   "ultima_movimentacao": {
-    "data": "2026-11-12T00:00:00+00:00",
-    "descricao": "Juntada comunicação Ofício 44536/2026 por unidade Seproc em virtude de expedição",
-    "fase": null,
-    "acordao": null
-   },
-   "fase_atual": "Juntada comunicação Ofício 44536/2026 por unidade Seproc em virtude de expedição",
-   "atualizado_em": "2026-11-12T00:00:00+00:00",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1532920267",
    "garantido": false
   },
   {
@@ -5463,13 +5512,13 @@
  ],
  "movimentacoes_recentes": [
   {
-   "data": "2026-11-27T00:00:00+00:00",
-   "descricao": "Processo incluído na pauta da sessão Ordinária de Plenário, prevista para 02/12/2026, às 14h30.",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Processo incluído na pauta da sessão Ordinária de Plenário, de 02/12/2026, às 14h30.",
    "fase": null,
    "acordao": null,
-   "processo": "025.632/2024-8",
-   "assunto": "Auditoria Operacional com aspectos de conformidade sobre a execução de projetos/programas públicos custeados com recursos públicos que transitam fora do Orçamento Geral da União.",
-   "natureza": "Relatório de Auditoria",
+   "processo": "018.918/2026-3",
+   "assunto": "4ª avaliação do cumprimento das regras fiscais e da consistência das projeções atualizadas de receitas e despesas primárias da União do exercício de 2026",
+   "natureza": "Relatório de Acompanhamento",
    "orgaos": [
     "AECI",
     "MPO",
@@ -5553,21 +5602,6 @@
    "evento": "acordao"
   },
   {
-   "data": "2026-11-13T00:00:00+00:00",
-   "descricao": "Processo incluído na pauta da sessão Ordinária de Plenário, prevista para 18/11/2026, às 14h30.",
-   "fase": null,
-   "acordao": null,
-   "processo": "015.321/2025-8",
-   "assunto": "Of. nº 20/2025/CTFC, de 16/7/2025, encaminha o Requerimento nº 40/2025-CTFC, de autoria do Senador Marcos Rogério, por meio do qual solicita ao TCU a realização de \"auditoria contábil, financeira, orçamentária e operacional nos atos da União, das seguintes  agências reguladoras federais: Agência Nacional de Mineração (ANM), Agência Nacional de Telecomunicações (Anatel), Agência Nacional de Energia Elétrica (Aneel), Agência Nacional de Aviação Civil (ANAC), Agência Nacional do Petróleo, Gás Natural\r\ne Biocombustíveis (ANP), Agência Nacional de Transportes Terrestres (ANTT) e Agência Nacional de Transportes Aquaviários (ANTAQ), bem como dos ministérios aos quais essas entidades estão vinculadas\".",
-   "natureza": "Solicitação do Congresso Nacional",
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "estado": "Aberto",
-   "evento": "pauta"
-  },
-  {
    "data": "2026-11-12T00:00:00+00:00",
    "descricao": "Acórdão 3068/2026 — Plenário",
    "fase": "Julgado",
@@ -5614,14 +5648,29 @@
  ],
  "movimentacoes": [
   {
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Documento Elementos comprobatórios/Evidências (Nota Técnica 7/2026/Senarc/MDS) juntado ao processo por AudFiscal",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudDigital",
    "fase": null,
    "acordao": null,
-   "processo": "020.205/2026-0",
-   "assunto": "Representação referente ao ato de gestão com Uasg 550001 (Objeto: Edição do Decreto nº 13.120/2026, que dispõe sobre a correção dos valores dos benefícios financeiros do Programa Bolsa Família.)",
-   "natureza": "Representação",
+   "processo": "021.575/2026-6",
+   "assunto": "Coordenação e consolidação do Relatório de Fiscalização em Políticas Públicas e Programas de Governo (RePP 2027) e Macroavaliação de Políticas Públicas Autoavaliadas",
+   "natureza": "Relatório de Acompanhamento",
    "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Processo incluído na pauta da sessão Ordinária de Plenário, de 02/12/2026, às 14h30.",
+   "fase": null,
+   "acordao": null,
+   "processo": "018.918/2026-3",
+   "assunto": "4ª avaliação do cumprimento das regras fiscais e da consistência das projeções atualizadas de receitas e despesas primárias da União do exercício de 2026",
+   "natureza": "Relatório de Acompanhamento",
+   "orgaos": [
+    "AECI",
     "MPO",
     "SE",
     "SOF"
@@ -5629,18 +5678,278 @@
    "estado": "Aberto"
   },
   {
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Documento Elementos comprobatórios/Evidências (RARDP do 5º bimestre de 2026) juntado ao processo por AudFiscal",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 44536/2026-TCU/Seproc.",
    "fase": null,
    "acordao": null,
-   "processo": "020.205/2026-0",
-   "assunto": "Representação referente ao ato de gestão com Uasg 550001 (Objeto: Edição do Decreto nº 13.120/2026, que dispõe sobre a correção dos valores dos benefícios financeiros do Programa Bolsa Família.)",
+   "processo": "015.329/2026-7",
+   "assunto": "Representação referente ao ato de gestão com Uasg 170500 (Objeto: Utilização de recursos oriundos da suspensão das parcelas da dívida do Estado do Rio Grande do Sul com a União no Programa de Subsídio de Juros para Investimentos em Grandes Empreendimentos Voltados ao Turismo no Estado do Rio Grande do Sul (PROGRANTUR).)",
    "natureza": "Representação",
    "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Documento Pedido de prorrogação de prazo juntado ao processo por Seproc",
+   "fase": null,
+   "acordao": null,
+   "processo": "007.318/2026-0",
+   "assunto": "Avaliação do cumprimento dos limites e parâmetros da Lei de Responsabilidade Fiscal e da Lei Complementar 200/2023 - 1° e 2° quadrimestre de 2026",
+   "natureza": "Relatório de Acompanhamento",
+   "orgaos": [
+    "AECI",
     "MPO",
     "SE",
     "SOF"
    ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Processo enviado de Seproc para AudFiscal/AudFiscal-ASS. (Assessoria da AudFiscal)",
+   "fase": null,
+   "acordao": null,
+   "processo": "007.318/2026-0",
+   "assunto": "Avaliação do cumprimento dos limites e parâmetros da Lei de Responsabilidade Fiscal e da Lei Complementar 200/2023 - 1° e 2° quadrimestre de 2026",
+   "natureza": "Relatório de Acompanhamento",
+   "orgaos": [
+    "AECI",
+    "MPO",
+    "SE",
+    "SOF"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Documento Despacho de expediente juntado ao processo por Seproc",
+   "fase": null,
+   "acordao": null,
+   "processo": "007.318/2026-0",
+   "assunto": "Avaliação do cumprimento dos limites e parâmetros da Lei de Responsabilidade Fiscal e da Lei Complementar 200/2023 - 1° e 2° quadrimestre de 2026",
+   "natureza": "Relatório de Acompanhamento",
+   "orgaos": [
+    "AECI",
+    "MPO",
+    "SE",
+    "SOF"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Processo enviado de Seproc para AudFiscal/AudFiscal-ASS. (Assessoria da AudFiscal)",
+   "fase": null,
+   "acordao": null,
+   "processo": "015.321/2025-8",
+   "assunto": "Of. nº 20/2025/CTFC, de 16/7/2025, encaminha o Requerimento nº 40/2025-CTFC, de autoria do Senador Marcos Rogério, por meio do qual solicita ao TCU a realização de \"auditoria contábil, financeira, orçamentária e operacional nos atos da União, das seguintes  agências reguladoras federais: Agência Nacional de Mineração (ANM), Agência Nacional de Telecomunicações (Anatel), Agência Nacional de Energia Elétrica (Aneel), Agência Nacional de Aviação Civil (ANAC), Agência Nacional do Petróleo, Gás Natural\r\ne Biocombustíveis (ANP), Agência Nacional de Transportes Terrestres (ANTT) e Agência Nacional de Transportes Aquaviários (ANTAQ), bem como dos ministérios aos quais essas entidades estão vinculadas\".",
+   "natureza": "Solicitação do Congresso Nacional",
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Processo enviado de Seproc para AudRecursos/AudRecursos-ASS. (Assessoria da AudRecursos)",
+   "fase": null,
+   "acordao": null,
+   "processo": "005.678/2025-0",
+   "assunto": "Auditoria Operacional da Sustentabilidade da Saúde Suplementar (ANS)",
+   "natureza": "Relatório de Auditoria",
+   "orgaos": [
+    "AECI",
+    "MPO",
+    "SOF"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Despacho de encerramento de ciclo de comunicação. Por Seproc - Marcelo Gonçalves da Silva",
+   "fase": null,
+   "acordao": null,
+   "processo": "005.678/2025-0",
+   "assunto": "Auditoria Operacional da Sustentabilidade da Saúde Suplementar (ANS)",
+   "natureza": "Relatório de Auditoria",
+   "orgaos": [
+    "AECI",
+    "MPO",
+    "SOF"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47428/2026-TCU/Seproc via CONECTA TCU por BRUNO LANFREDI PINTO DA ROCHA em nome de Agência Nacional de Saúde Suplementar",
+   "fase": null,
+   "acordao": null,
+   "processo": "005.678/2025-0",
+   "assunto": "Auditoria Operacional da Sustentabilidade da Saúde Suplementar (ANS)",
+   "natureza": "Relatório de Auditoria",
+   "orgaos": [
+    "AECI",
+    "MPO",
+    "SOF"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47246/2026-TCU/Seproc via CONECTA TCU por ELISANGELA MENDES PEREIRA em nome de Agência Nacional de Transportes Terrestres",
+   "fase": null,
+   "acordao": null,
+   "processo": "022.280/2024-3",
+   "assunto": "Auditoria operacional sobre a estrutura e o funcionamento da Aneel, ANP, Anatel e ANM",
+   "natureza": "Relatório de Auditoria",
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Documento Resposta de determinação juntado ao processo por AudFiscal",
+   "fase": null,
+   "acordao": null,
+   "processo": "025.632/2024-8",
+   "assunto": "Auditoria Operacional com aspectos de conformidade sobre a execução de projetos/programas públicos custeados com recursos públicos que transitam fora do Orçamento Geral da União.",
+   "natureza": "Relatório de Auditoria",
+   "orgaos": [
+    "AECI",
+    "MPO",
+    "SE",
+    "SOF"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Processo enviado de AudFiscal para MIN-AAA/não definida.",
+   "fase": null,
+   "acordao": null,
+   "processo": "014.569/2026-4",
+   "assunto": "OFÍCIO SEI Nº 33962/2026/MF",
+   "natureza": "Solicitação",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Pronunciamento da AudFiscal concluído",
+   "fase": null,
+   "acordao": null,
+   "processo": "014.569/2026-4",
+   "assunto": "OFÍCIO SEI Nº 33962/2026/MF",
+   "natureza": "Solicitação",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47359/2026-TCU/Seproc via CONECTA TCU por RENATO CESAR DE SOUZA JUNIOR em nome de Secretaria-Executiva do Ministério das Cidades",
+   "fase": null,
+   "acordao": null,
+   "processo": "015.520/2025-0",
+   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "natureza": "Acompanhamento",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Juntada comunicação Ofício 47362/2026 por unidade Seproc em virtude de expedição",
+   "fase": null,
+   "acordao": null,
+   "processo": "015.520/2025-0",
+   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "natureza": "Acompanhamento",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Juntada comunicação Ofício 47360/2026 por unidade Seproc em virtude de expedição",
+   "fase": null,
+   "acordao": null,
+   "processo": "015.520/2025-0",
+   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "natureza": "Acompanhamento",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Processo enviado de Seproc para SecexConsenso/SecexConsenso-ASS. (Assessoria da SecexConsenso)",
+   "fase": null,
+   "acordao": null,
+   "processo": "020.662/2023-8",
+   "assunto": "Solicitação de Solução Consensual da Anatel, para a resolução de contendas relacionada à concessionária do Serviço Telefônico Fixo Comutado (STFC) - Oi S.A - em Recuperação Judicial.",
+   "natureza": "Solicitação de Solução Consensual",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Despacho de encerramento de ciclo de comunicação. Por Seproc - Evandro Albino Simpson",
+   "fase": null,
+   "acordao": null,
+   "processo": "020.662/2023-8",
+   "assunto": "Solicitação de Solução Consensual da Anatel, para a resolução de contendas relacionada à concessionária do Serviço Telefônico Fixo Comutado (STFC) - Oi S.A - em Recuperação Judicial.",
+   "natureza": "Solicitação de Solução Consensual",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47528/2026-TCU/Seproc via CONECTA TCU por MARCELE BOTELHO em nome de Secretaria Especial do Programa de Parcerias de Investimento",
+   "fase": null,
+   "acordao": null,
+   "processo": "008.723/2023-0",
+   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
+   "natureza": "Representação",
+   "orgaos": [],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47525/2026-TCU/Seproc via CONECTA TCU por CLAUDIA BARBOSA DE MACEDO ESTEVES em nome de Agência Nacional de Transportes Aquaviários",
+   "fase": null,
+   "acordao": null,
+   "processo": "008.723/2023-0",
+   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
+   "natureza": "Representação",
+   "orgaos": [],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47526/2026-TCU/Seproc via CONECTA TCU por WAGNER ROSA DA SILVA em nome de VALEC ENGENHARIA CONSTRUCOES E FERROVIAS S/A",
+   "fase": null,
+   "acordao": null,
+   "processo": "008.723/2023-0",
+   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
+   "natureza": "Representação",
+   "orgaos": [],
    "estado": "Aberto"
   },
   {
@@ -5677,14 +5986,56 @@
   },
   {
    "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Enviado para pronunciamento do Ministro Antonio Anastasia por AudFiscal",
+   "descricao": "Registrada ciência de comunicação do Ofício 44539/2026-TCU/Seproc.",
    "fase": null,
    "acordao": null,
-   "processo": "018.918/2026-3",
-   "assunto": "4ª avaliação do cumprimento das regras fiscais e da consistência das projeções atualizadas de receitas e despesas primárias da União do exercício de 2026",
-   "natureza": "Relatório de Acompanhamento",
+   "processo": "015.329/2026-7",
+   "assunto": "Representação referente ao ato de gestão com Uasg 170500 (Objeto: Utilização de recursos oriundos da suspensão das parcelas da dívida do Estado do Rio Grande do Sul com a União no Programa de Subsídio de Juros para Investimentos em Grandes Empreendimentos Voltados ao Turismo no Estado do Rio Grande do Sul (PROGRANTUR).)",
+   "natureza": "Representação",
    "orgaos": [
-    "AECI",
+    "MPO",
+    "SOF"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-11-30T00:00:00+00:00",
+   "descricao": "Juntada comunicação Ofício 47246/2026 por unidade Seproc em virtude de expedição",
+   "fase": null,
+   "acordao": null,
+   "processo": "022.280/2024-3",
+   "assunto": "Auditoria operacional sobre a estrutura e o funcionamento da Aneel, ANP, Anatel e ANM",
+   "natureza": "Relatório de Auditoria",
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-11-30T00:00:00+00:00",
+   "descricao": "Documento Elementos comprobatórios/Evidências (Nota Técnica 7/2026/Senarc/MDS) juntado ao processo por AudFiscal",
+   "fase": null,
+   "acordao": null,
+   "processo": "020.205/2026-0",
+   "assunto": "Representação referente ao ato de gestão com Uasg 550001 (Objeto: Edição do Decreto nº 13.120/2026, que dispõe sobre a correção dos valores dos benefícios financeiros do Programa Bolsa Família.)",
+   "natureza": "Representação",
+   "orgaos": [
+    "MPO",
+    "SE",
+    "SOF"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-11-30T00:00:00+00:00",
+   "descricao": "Documento Elementos comprobatórios/Evidências (RARDP do 5º bimestre de 2026) juntado ao processo por AudFiscal",
+   "fase": null,
+   "acordao": null,
+   "processo": "020.205/2026-0",
+   "assunto": "Representação referente ao ato de gestão com Uasg 550001 (Objeto: Edição do Decreto nº 13.120/2026, que dispõe sobre a correção dos valores dos benefícios financeiros do Programa Bolsa Família.)",
+   "natureza": "Representação",
+   "orgaos": [
     "MPO",
     "SE",
     "SOF"
@@ -5738,31 +6089,27 @@
   },
   {
    "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47427/2026 por unidade Seproc em virtude de expedição",
+   "descricao": "Documento Despacho de autoridade juntado ao processo por MIN-AAA",
    "fase": null,
    "acordao": null,
-   "processo": "005.678/2025-0",
-   "assunto": "Auditoria Operacional da Sustentabilidade da Saúde Suplementar (ANS)",
-   "natureza": "Relatório de Auditoria",
+   "processo": "025.418/2026-2",
+   "assunto": "Representação referente ao ato de gestão (Objeto: Destinação de recursos do superávit financeiro do Fundo de Defesa da Economia Cafeeira (Funcafé) ao Fundo Nacional sobre Mudança do Clima e ao Ministério da Fazenda, para financiamento de projetos climáticos e do Programa Move Brasil.)",
+   "natureza": "Representação",
    "orgaos": [
-    "AECI",
-    "MPO",
-    "SOF"
+    "MPO"
    ],
    "estado": "Aberto"
   },
   {
    "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47428/2026 por unidade Seproc em virtude de expedição",
+   "descricao": "Despacho de Cautelar oficializado.",
    "fase": null,
    "acordao": null,
-   "processo": "005.678/2025-0",
-   "assunto": "Auditoria Operacional da Sustentabilidade da Saúde Suplementar (ANS)",
-   "natureza": "Relatório de Auditoria",
+   "processo": "025.418/2026-2",
+   "assunto": "Representação referente ao ato de gestão (Objeto: Destinação de recursos do superávit financeiro do Fundo de Defesa da Economia Cafeeira (Funcafé) ao Fundo Nacional sobre Mudança do Clima e ao Ministério da Fazenda, para financiamento de projetos climáticos e do Programa Move Brasil.)",
+   "natureza": "Representação",
    "orgaos": [
-    "AECI",
-    "MPO",
-    "SOF"
+    "MPO"
    ],
    "estado": "Aberto"
   },
@@ -5833,54 +6180,6 @@
    "estado": "Aberto"
   },
   {
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47363/2026 por unidade Seproc em virtude de expedição",
-   "fase": null,
-   "acordao": null,
-   "processo": "015.520/2025-0",
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "natureza": "Acompanhamento",
-   "orgaos": [
-    "MPO"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47533/2026 por unidade Seproc em virtude de expedição",
-   "fase": null,
-   "acordao": null,
-   "processo": "015.520/2025-0",
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "natureza": "Acompanhamento",
-   "orgaos": [
-    "MPO"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47529/2026 por unidade Seproc em virtude de expedição",
-   "fase": null,
-   "acordao": null,
-   "processo": "008.723/2023-0",
-   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
-   "natureza": "Representação",
-   "orgaos": [],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-30T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47528/2026 por unidade Seproc em virtude de expedição",
-   "fase": null,
-   "acordao": null,
-   "processo": "008.723/2023-0",
-   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
-   "natureza": "Representação",
-   "orgaos": [],
-   "estado": "Aberto"
-  },
-  {
    "data": "2026-11-28T00:00:00+00:00",
    "descricao": "Documento Elementos comprobatórios/Evidências (Teste 12 Aderência classificação regional Painel) juntado ao processo por AudSaúde",
    "fase": null,
@@ -5924,17 +6223,6 @@
   },
   {
    "data": "2026-11-27T00:00:00+00:00",
-   "descricao": "Apreciado na Sessão Ordinária do Plenário em 25/11/2026 por meio do Acórdão 3199/2026-PL",
-   "fase": null,
-   "acordao": null,
-   "processo": "008.723/2023-0",
-   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
-   "natureza": "Representação",
-   "orgaos": [],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-27T00:00:00+00:00",
    "descricao": "Documento Termo juntado ao processo por Seproc",
    "fase": null,
    "acordao": null,
@@ -5949,17 +6237,14 @@
   },
   {
    "data": "2026-11-27T00:00:00+00:00",
-   "descricao": "Processo incluído na pauta da sessão Ordinária de Plenário, prevista para 02/12/2026, às 14h30.",
+   "descricao": "Enviado para pronunciamento do Ministro Antonio Anastasia por AudSustentabilidade",
    "fase": null,
    "acordao": null,
-   "processo": "025.632/2024-8",
-   "assunto": "Auditoria Operacional com aspectos de conformidade sobre a execução de projetos/programas públicos custeados com recursos públicos que transitam fora do Orçamento Geral da União.",
-   "natureza": "Relatório de Auditoria",
+   "processo": "025.418/2026-2",
+   "assunto": "Representação referente ao ato de gestão (Objeto: Destinação de recursos do superávit financeiro do Fundo de Defesa da Economia Cafeeira (Funcafé) ao Fundo Nacional sobre Mudança do Clima e ao Ministério da Fazenda, para financiamento de projetos climáticos e do Programa Move Brasil.)",
+   "natureza": "Representação",
    "orgaos": [
-    "AECI",
-    "MPO",
-    "SE",
-    "SOF"
+    "MPO"
    ],
    "estado": "Aberto"
   },
@@ -5973,21 +6258,6 @@
    "natureza": "Representação",
    "orgaos": [
     "MPO"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-26T00:00:00+00:00",
-   "descricao": "Documento Termo juntado ao processo via CONECTA TCU por JOSE ILO ROGERIO DE HOLANDA",
-   "fase": null,
-   "acordao": null,
-   "processo": "005.678/2025-0",
-   "assunto": "Auditoria Operacional da Sustentabilidade da Saúde Suplementar (ANS)",
-   "natureza": "Relatório de Auditoria",
-   "orgaos": [
-    "AECI",
-    "MPO",
-    "SOF"
    ],
    "estado": "Aberto"
   },
@@ -6008,32 +6278,6 @@
   },
   {
    "data": "2026-11-26T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47045/2026 por unidade Seproc em virtude de expedição",
-   "fase": null,
-   "acordao": null,
-   "processo": "022.422/2026-9",
-   "assunto": "022.422/2026-9 - Denúncia",
-   "natureza": "Denúncia",
-   "orgaos": [
-    "MPO"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-26T00:00:00+00:00",
-   "descricao": "Documento Termo juntado ao processo via CONECTA TCU por CRISTIANE CARDOSO AVOLIO GOMES",
-   "fase": null,
-   "acordao": null,
-   "processo": "015.520/2025-0",
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "natureza": "Acompanhamento",
-   "orgaos": [
-    "MPO"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-26T00:00:00+00:00",
    "descricao": "Acórdão 3210/2026 — Plenário",
    "fase": "Julgado",
    "acordao": "3210/2026",
@@ -6047,29 +6291,27 @@
   },
   {
    "data": "2026-11-26T00:00:00+00:00",
-   "descricao": "Documento Despacho de autoridade juntado ao processo por MIN-JPJ",
+   "descricao": "Juntada comunicação Ofício 47045/2026 por unidade Seproc em virtude de expedição",
    "fase": null,
    "acordao": null,
-   "processo": "022.280/2024-3",
-   "assunto": "Auditoria operacional sobre a estrutura e o funcionamento da Aneel, ANP, Anatel e ANM",
-   "natureza": "Relatório de Auditoria",
+   "processo": "022.422/2026-9",
+   "assunto": "022.422/2026-9 - Denúncia",
+   "natureza": "Denúncia",
    "orgaos": [
-    "MPO",
-    "SOF"
+    "MPO"
    ],
    "estado": "Aberto"
   },
   {
-   "data": "2026-11-26T00:00:00+00:00",
-   "descricao": "Despacho oficializado.",
+   "data": "2026-11-25T00:00:00+00:00",
+   "descricao": "Processo enviado de Seproc para AudFiscal/AudFiscal-ASS. (Assessoria da AudFiscal)",
    "fase": null,
    "acordao": null,
-   "processo": "022.280/2024-3",
-   "assunto": "Auditoria operacional sobre a estrutura e o funcionamento da Aneel, ANP, Anatel e ANM",
-   "natureza": "Relatório de Auditoria",
+   "processo": "014.569/2026-4",
+   "assunto": "OFÍCIO SEI Nº 33962/2026/MF",
+   "natureza": "Solicitação",
    "orgaos": [
-    "MPO",
-    "SOF"
+    "MPO"
    ],
    "estado": "Aberto"
   },
@@ -6130,45 +6372,6 @@
    "estado": "Aberto"
   },
   {
-   "data": "2026-11-25T00:00:00+00:00",
-   "descricao": "Processo enviado de Seproc para AudFiscal/AudFiscal-ASS. (Assessoria da AudFiscal)",
-   "fase": null,
-   "acordao": null,
-   "processo": "014.569/2026-4",
-   "assunto": "OFÍCIO SEI Nº 33962/2026/MF",
-   "natureza": "Solicitação",
-   "orgaos": [
-    "MPO"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-25T00:00:00+00:00",
-   "descricao": "Processo reaberto por Seproc.",
-   "fase": null,
-   "acordao": null,
-   "processo": "014.569/2026-4",
-   "assunto": "OFÍCIO SEI Nº 33962/2026/MF",
-   "natureza": "Solicitação",
-   "orgaos": [
-    "MPO"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-25T00:00:00+00:00",
-   "descricao": "Documento Vista e/ou Cópia (Pedido/Autorização/Recibo) juntado ao processo por Seproc",
-   "fase": null,
-   "acordao": null,
-   "processo": "014.569/2026-4",
-   "assunto": "OFÍCIO SEI Nº 33962/2026/MF",
-   "natureza": "Solicitação",
-   "orgaos": [
-    "MPO"
-   ],
-   "estado": "Aberto"
-  },
-  {
    "data": "2026-11-24T00:00:00+00:00",
    "descricao": "Registrada ciência de comunicação do Aviso 1055/2026-TCU/Seproc via CONECTA TCU por ARIADNA EDENICE DE MENDONCA VASCONCELOS em nome de Comissão de Previdência, Assistência Social, Infância, Adolescência e Família - CD",
    "fase": null,
@@ -6206,22 +6409,6 @@
    "natureza": "Representação",
    "orgaos": [
     "MPO",
-    "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-24T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Ofício 46296/2026-TCU/Seproc via CONECTA TCU por RAISSA MORAIS CRUZEIRO em nome de Secretaria-Executiva do Ministério do Planejamento e Orçamento",
-   "fase": null,
-   "acordao": null,
-   "processo": "007.318/2026-0",
-   "assunto": "Avaliação do cumprimento dos limites e parâmetros da Lei de Responsabilidade Fiscal e da Lei Complementar 200/2023 - 1° e 2° quadrimestre de 2026",
-   "natureza": "Relatório de Acompanhamento",
-   "orgaos": [
-    "AECI",
-    "MPO",
-    "SE",
     "SOF"
    ],
    "estado": "Aberto"
@@ -6266,32 +6453,28 @@
   },
   {
    "data": "2026-11-23T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Ofício 46297/2026-TCU/Seproc via CONECTA TCU por ISABELA BRAGA DE LIMA em nome de Secretaria Especial da Receita Federal do Brasil",
+   "descricao": "Registrada resposta de comunicação do Ofício 0016/2026-TCU/AudDigital.",
    "fase": null,
    "acordao": null,
-   "processo": "007.318/2026-0",
-   "assunto": "Avaliação do cumprimento dos limites e parâmetros da Lei de Responsabilidade Fiscal e da Lei Complementar 200/2023 - 1° e 2° quadrimestre de 2026",
+   "processo": "021.575/2026-6",
+   "assunto": "Coordenação e consolidação do Relatório de Fiscalização em Políticas Públicas e Programas de Governo (RePP 2027) e Macroavaliação de Políticas Públicas Autoavaliadas",
    "natureza": "Relatório de Acompanhamento",
    "orgaos": [
-    "AECI",
     "MPO",
-    "SE",
     "SOF"
    ],
    "estado": "Aberto"
   },
   {
    "data": "2026-11-23T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Ofício 46295/2026-TCU/Seproc via CONECTA TCU por JULIANA DANTAS BORGES em nome de Secretaria-Executiva do Ministério da Fazenda",
-   "fase": null,
-   "acordao": null,
-   "processo": "007.318/2026-0",
-   "assunto": "Avaliação do cumprimento dos limites e parâmetros da Lei de Responsabilidade Fiscal e da Lei Complementar 200/2023 - 1° e 2° quadrimestre de 2026",
-   "natureza": "Relatório de Acompanhamento",
+   "descricao": "Acórdão 3144/2026 — Plenário",
+   "fase": "Julgado",
+   "acordao": "3144/2026",
+   "processo": "015.321/2025-8",
+   "assunto": "Of. nº 20/2025/CTFC, de 16/7/2025, encaminha o Requerimento nº 40/2025-CTFC, de autoria do Senador Marcos Rogério, por meio do qual solicita ao TCU a realização de \"auditoria contábil, financeira, orçamentária e operacional nos atos da União, das seguintes  agências reguladoras federais: Agência Nacional de Mineração (ANM), Agência Nacional de Telecomunicações (Anatel), Agência Nacional de Energia Elétrica (Aneel), Agência Nacional de Aviação Civil (ANAC), Agência Nacional do Petróleo, Gás Natural\r\ne Biocombustíveis (ANP), Agência Nacional de Transportes Terrestres (ANTT) e Agência Nacional de Transportes Aquaviários (ANTAQ), bem como dos ministérios aos quais essas entidades estão vinculadas\".",
+   "natureza": "Solicitação do Congresso Nacional",
    "orgaos": [
-    "AECI",
     "MPO",
-    "SE",
     "SOF"
    ],
    "estado": "Aberto"
@@ -6487,62 +6670,6 @@
   },
   {
    "data": "2026-11-23T00:00:00+00:00",
-   "descricao": "Registrada resposta de comunicação do Ofício 0016/2026-TCU/AudDigital.",
-   "fase": null,
-   "acordao": null,
-   "processo": "021.575/2026-6",
-   "assunto": "Coordenação e consolidação do Relatório de Fiscalização em Políticas Públicas e Programas de Governo (RePP 2027) e Macroavaliação de Políticas Públicas Autoavaliadas",
-   "natureza": "Relatório de Acompanhamento",
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-23T00:00:00+00:00",
-   "descricao": "Processo enviado de MIN-AN para Seses/Disup. (Diretoria de Suporte aos Colegiados)",
-   "fase": null,
-   "acordao": null,
-   "processo": "015.321/2025-8",
-   "assunto": "Of. nº 20/2025/CTFC, de 16/7/2025, encaminha o Requerimento nº 40/2025-CTFC, de autoria do Senador Marcos Rogério, por meio do qual solicita ao TCU a realização de \"auditoria contábil, financeira, orçamentária e operacional nos atos da União, das seguintes  agências reguladoras federais: Agência Nacional de Mineração (ANM), Agência Nacional de Telecomunicações (Anatel), Agência Nacional de Energia Elétrica (Aneel), Agência Nacional de Aviação Civil (ANAC), Agência Nacional do Petróleo, Gás Natural\r\ne Biocombustíveis (ANP), Agência Nacional de Transportes Terrestres (ANTT) e Agência Nacional de Transportes Aquaviários (ANTAQ), bem como dos ministérios aos quais essas entidades estão vinculadas\".",
-   "natureza": "Solicitação do Congresso Nacional",
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-23T00:00:00+00:00",
-   "descricao": "Apreciado na Sessão Ordinária do Plenário em 18/11/2026 por meio do Acórdão 3144/2026-PL",
-   "fase": null,
-   "acordao": null,
-   "processo": "015.321/2025-8",
-   "assunto": "Of. nº 20/2025/CTFC, de 16/7/2025, encaminha o Requerimento nº 40/2025-CTFC, de autoria do Senador Marcos Rogério, por meio do qual solicita ao TCU a realização de \"auditoria contábil, financeira, orçamentária e operacional nos atos da União, das seguintes  agências reguladoras federais: Agência Nacional de Mineração (ANM), Agência Nacional de Telecomunicações (Anatel), Agência Nacional de Energia Elétrica (Aneel), Agência Nacional de Aviação Civil (ANAC), Agência Nacional do Petróleo, Gás Natural\r\ne Biocombustíveis (ANP), Agência Nacional de Transportes Terrestres (ANTT) e Agência Nacional de Transportes Aquaviários (ANTAQ), bem como dos ministérios aos quais essas entidades estão vinculadas\".",
-   "natureza": "Solicitação do Congresso Nacional",
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-23T00:00:00+00:00",
-   "descricao": "Acórdão 3144/2026 — Plenário",
-   "fase": "Julgado",
-   "acordao": "3144/2026",
-   "processo": "015.321/2025-8",
-   "assunto": "Of. nº 20/2025/CTFC, de 16/7/2025, encaminha o Requerimento nº 40/2025-CTFC, de autoria do Senador Marcos Rogério, por meio do qual solicita ao TCU a realização de \"auditoria contábil, financeira, orçamentária e operacional nos atos da União, das seguintes  agências reguladoras federais: Agência Nacional de Mineração (ANM), Agência Nacional de Telecomunicações (Anatel), Agência Nacional de Energia Elétrica (Aneel), Agência Nacional de Aviação Civil (ANAC), Agência Nacional do Petróleo, Gás Natural\r\ne Biocombustíveis (ANP), Agência Nacional de Transportes Terrestres (ANTT) e Agência Nacional de Transportes Aquaviários (ANTAQ), bem como dos ministérios aos quais essas entidades estão vinculadas\".",
-   "natureza": "Solicitação do Congresso Nacional",
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-23T00:00:00+00:00",
    "descricao": "Registrada resposta de comunicação do Ofício 0093/2026-TCU/AudBancos.",
    "fase": null,
    "acordao": null,
@@ -6722,15 +6849,14 @@
   },
   {
    "data": "2026-11-13T00:00:00+00:00",
-   "descricao": "Processo incluído na pauta da sessão Ordinária de Plenário, prevista para 18/11/2026, às 14h30.",
+   "descricao": "Documento Extrato de publicação no Diário Eletrônico do TCU juntado ao processo por SecexConsenso",
    "fase": null,
    "acordao": null,
-   "processo": "015.321/2025-8",
-   "assunto": "Of. nº 20/2025/CTFC, de 16/7/2025, encaminha o Requerimento nº 40/2025-CTFC, de autoria do Senador Marcos Rogério, por meio do qual solicita ao TCU a realização de \"auditoria contábil, financeira, orçamentária e operacional nos atos da União, das seguintes  agências reguladoras federais: Agência Nacional de Mineração (ANM), Agência Nacional de Telecomunicações (Anatel), Agência Nacional de Energia Elétrica (Aneel), Agência Nacional de Aviação Civil (ANAC), Agência Nacional do Petróleo, Gás Natural\r\ne Biocombustíveis (ANP), Agência Nacional de Transportes Terrestres (ANTT) e Agência Nacional de Transportes Aquaviários (ANTAQ), bem como dos ministérios aos quais essas entidades estão vinculadas\".",
-   "natureza": "Solicitação do Congresso Nacional",
+   "processo": "020.662/2023-8",
+   "assunto": "Solicitação de Solução Consensual da Anatel, para a resolução de contendas relacionada à concessionária do Serviço Telefônico Fixo Comutado (STFC) - Oi S.A - em Recuperação Judicial.",
+   "natureza": "Solicitação de Solução Consensual",
    "orgaos": [
-    "MPO",
-    "SOF"
+    "MPO"
    ],
    "estado": "Aberto"
   },
@@ -6777,49 +6903,6 @@
    "estado": "Aberto"
   },
   {
-   "data": "2026-11-13T00:00:00+00:00",
-   "descricao": "Documento Extrato de publicação no Diário Eletrônico do TCU juntado ao processo por SecexConsenso",
-   "fase": null,
-   "acordao": null,
-   "processo": "020.662/2023-8",
-   "assunto": "Solicitação de Solução Consensual da Anatel, para a resolução de contendas relacionada à concessionária do Serviço Telefônico Fixo Comutado (STFC) - Oi S.A - em Recuperação Judicial.",
-   "natureza": "Solicitação de Solução Consensual",
-   "orgaos": [
-    "MPO"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-12T00:00:00+00:00",
-   "descricao": "Acórdão 3068/2026 — Plenário",
-   "fase": "Julgado",
-   "acordao": "3068/2026",
-   "processo": "005.775/2026-4",
-   "assunto": "Auditoria Coordenada no Sistema Único de Assistência Social (SUAS)",
-   "natureza": "Relatório de Auditoria",
-   "orgaos": [
-    "MPO",
-    "SE"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-12T00:00:00+00:00",
-   "descricao": "Registrada resposta de comunicação do Ofício 27317/2026-TCU/Seproc.",
-   "fase": null,
-   "acordao": null,
-   "processo": "025.632/2024-8",
-   "assunto": "Auditoria Operacional com aspectos de conformidade sobre a execução de projetos/programas públicos custeados com recursos públicos que transitam fora do Orçamento Geral da União.",
-   "natureza": "Relatório de Auditoria",
-   "orgaos": [
-    "AECI",
-    "MPO",
-    "SE",
-    "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
    "data": "2026-11-12T00:00:00+00:00",
    "descricao": "Juntada comunicação Ofício 44536/2026 por unidade Seproc em virtude de expedição",
    "fase": null,
@@ -6835,55 +6918,15 @@
   },
   {
    "data": "2026-11-12T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 44539/2026 por unidade Seproc em virtude de expedição",
-   "fase": null,
-   "acordao": null,
-   "processo": "015.329/2026-7",
-   "assunto": "Representação referente ao ato de gestão com Uasg 170500 (Objeto: Utilização de recursos oriundos da suspensão das parcelas da dívida do Estado do Rio Grande do Sul com a União no Programa de Subsídio de Juros para Investimentos em Grandes Empreendimentos Voltados ao Turismo no Estado do Rio Grande do Sul (PROGRANTUR).)",
-   "natureza": "Representação",
+   "descricao": "Acórdão 3068/2026 — Plenário",
+   "fase": "Julgado",
+   "acordao": "3068/2026",
+   "processo": "005.775/2026-4",
+   "assunto": "Auditoria Coordenada no Sistema Único de Assistência Social (SUAS)",
+   "natureza": "Relatório de Auditoria",
    "orgaos": [
     "MPO",
-    "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-11T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Ofício 44535/2026-TCU/Seproc via CONECTA TCU por LETICIA SOEIRO em nome de Não identificado",
-   "fase": null,
-   "acordao": null,
-   "processo": "015.329/2026-7",
-   "assunto": "Representação referente ao ato de gestão com Uasg 170500 (Objeto: Utilização de recursos oriundos da suspensão das parcelas da dívida do Estado do Rio Grande do Sul com a União no Programa de Subsídio de Juros para Investimentos em Grandes Empreendimentos Voltados ao Turismo no Estado do Rio Grande do Sul (PROGRANTUR).)",
-   "natureza": "Representação",
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-10T00:00:00+00:00",
-   "descricao": "Documento Vista e/ou Cópia (Pedido/Autorização/Recibo) juntado ao processo por Seproc",
-   "fase": null,
-   "acordao": null,
-   "processo": "020.662/2023-8",
-   "assunto": "Solicitação de Solução Consensual da Anatel, para a resolução de contendas relacionada à concessionária do Serviço Telefônico Fixo Comutado (STFC) - Oi S.A - em Recuperação Judicial.",
-   "natureza": "Solicitação de Solução Consensual",
-   "orgaos": [
-    "MPO"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-10T00:00:00+00:00",
-   "descricao": "Cadastrada representação legal 16300/2026 (representante Luiz Alonso Gonçalves Neto) por SecexConsenso",
-   "fase": null,
-   "acordao": null,
-   "processo": "020.662/2023-8",
-   "assunto": "Solicitação de Solução Consensual da Anatel, para a resolução de contendas relacionada à concessionária do Serviço Telefônico Fixo Comutado (STFC) - Oi S.A - em Recuperação Judicial.",
-   "natureza": "Solicitação de Solução Consensual",
-   "orgaos": [
-    "MPO"
+    "SE"
    ],
    "estado": "Aberto"
   },
@@ -6958,17 +7001,6 @@
   },
   {
    "data": "2026-11-06T00:00:00+00:00",
-   "descricao": "Peça nº 9 do tipo Portaria de Fiscalização (doc 81.348.708-1) publicada no BTCU Controle Externo n° 194, de 06/11/2026.",
-   "fase": null,
-   "acordao": null,
-   "processo": "007.158/2026-2",
-   "assunto": "Avaliação da regularidade, transparência e governança de receitas e despesas de natureza pública não consignadas no Orçamento Geral da União",
-   "natureza": "Relatório de Auditoria",
-   "orgaos": [],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-06T00:00:00+00:00",
    "descricao": "Acórdão 5806/2026 — Primeira Câmara",
    "fase": "Julgado",
    "acordao": "5806/2026",
@@ -6979,6 +7011,17 @@
     "MPO",
     "SOF"
    ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-11-06T00:00:00+00:00",
+   "descricao": "Peça nº 9 do tipo Portaria de Fiscalização (doc 81.348.708-1) publicada no BTCU Controle Externo n° 194, de 06/11/2026.",
+   "fase": null,
+   "acordao": null,
+   "processo": "007.158/2026-2",
+   "assunto": "Avaliação da regularidade, transparência e governança de receitas e despesas de natureza pública não consignadas no Orçamento Geral da União",
+   "natureza": "Relatório de Auditoria",
+   "orgaos": [],
    "estado": "Aberto"
   },
   {
@@ -8343,21 +8386,6 @@
    "natureza": "Representação",
    "orgaos": [
     "MPO"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-08-05T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Aviso 0729/2026-TCU/Seproc via CONECTA TCU por CLEITON ALVES CAMARGO em nome de PRESIDENTE DO SENADO FEDERAL - SECRETARIA LEGISLATIVA DO SENADO FEDERAL - SF",
-   "fase": null,
-   "acordao": null,
-   "processo": "008.798/2025-7",
-   "assunto": "Avaliação do acompanhamento de Benefícios Tributários pelo governo federal com objetivo de verificar o alinhamento de gastos tributários relevantes com o referencial de controle de benefícios tributários do TCU.",
-   "natureza": "Relatório de Acompanhamento",
-   "orgaos": [
-    "MPO",
-    "SE",
-    "SOF"
    ],
    "estado": "Aberto"
   }
