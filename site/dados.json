@@ -1,20 +1,20 @@
 {
  "versao": 2,
- "gerado_em": "2026-12-02T06:36:32.355450+00:00",
- "gerado_em_br": "02/12/2026 às 06:36",
+ "gerado_em": "2026-12-02T14:30:57.769694+00:00",
+ "gerado_em_br": "02/12/2026 às 14:30",
  "ancora_btcu": 23240,
  "tem_estado": true,
  "avisos": [],
  "totais": {
-  "processos": 81,
-  "movimentacoes": 264,
-  "abertos": 81,
-  "encerrados_ocultos": 877,
-  "so_interesse": 39
+  "processos": 82,
+  "movimentacoes": 267,
+  "abertos": 82,
+  "encerrados_ocultos": 703,
+  "so_interesse": 41
  },
  "garantidos": [
-  "025.632/2024-8",
   "008.723/2023-0",
+  "025.632/2024-8",
   "024.216/2025-9",
   "007.158/2026-2",
   "011.685/2026-3",
@@ -32,6 +32,16 @@
  ],
  "novos_processos": [
   {
+   "processo": "026.843/2026-9",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "Resultados da atuação do Poder Executivo Federal no exercício de 2026, como parte dos trabalhos que subsidiam o Parecer Prévio sobre as Contas do Presidente da República.",
+   "natureza": "Relatório de Auditoria",
+   "relator": "Antonio Anastasia",
+   "estado": "Aberto"
+  },
+  {
    "processo": "025.418/2026-2",
    "orgaos": [
     "MPO"
@@ -43,6 +53,99 @@
   }
  ],
  "andamentos_novos": [
+  {
+   "processo": "026.843/2026-9",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "Resultados da atuação do Poder Executivo Federal no exercício de 2026, como parte dos trabalhos que subsidiam o Parecer Prévio sobre as Contas do Presidente da República.",
+   "data": "2026-12-02T00:00:00+00:00",
+   "descricao": "Documento Despacho de expediente (Apresentação da equipe de fiscalização) juntado ao processo por AudFiscal",
+   "acordao": null,
+   "novo_no_radar": true
+  },
+  {
+   "processo": "015.520/2025-0",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "data": "2026-12-02T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47360/2026-TCU/Seproc via CONECTA TCU por Eliane de Almeida e Silva Evangelista em nome de Secretaria-Executiva do Ministério da Gestão e da Inovação em Serviços Públicos",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "008.723/2023-0",
+   "orgaos": [],
+   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
+   "data": "2026-12-02T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47513/2026-TCU/Seproc via CONECTA TCU por KELVIN LENON EVANGELISTA CHAVES em nome de Secretaria-Executiva do Ministério dos Transportes",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "008.723/2023-0",
+   "orgaos": [],
+   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
+   "data": "2026-12-02T00:00:00+00:00",
+   "descricao": "Juntada comunicação Ofício 47513/2026 por unidade Seproc em virtude de expedição",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "008.723/2023-0",
+   "orgaos": [],
+   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
+   "data": "2026-12-02T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47527/2026-TCU/Seproc via CONECTA TCU por ANA GABRIELA VARGAS DE ALMEIDA GUEDES em nome de Secretaria-Executiva do Ministério de Portos e Aeroportos",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "026.843/2026-9",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "Resultados da atuação do Poder Executivo Federal no exercício de 2026, como parte dos trabalhos que subsidiam o Parecer Prévio sobre as Contas do Presidente da República.",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Peça nº 3 do tipo Portaria de Fiscalização (doc 81.524.361-6) publicada no BTCU Controle Externo n° 209, de 01/12/2026.",
+   "acordao": null,
+   "novo_no_radar": true
+  },
+  {
+   "processo": "026.843/2026-9",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "Resultados da atuação do Poder Executivo Federal no exercício de 2026, como parte dos trabalhos que subsidiam o Parecer Prévio sobre as Contas do Presidente da República.",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Documento Termo de distribuição juntado ao processo automaticamente pelo sistema",
+   "acordao": null,
+   "novo_no_radar": true
+  },
+  {
+   "processo": "015.520/2025-0",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47359/2026-TCU/Seproc via CONECTA TCU por RENATO CESAR DE SOUZA JUNIOR em nome de Secretaria-Executiva do Ministério das Cidades",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "015.520/2025-0",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Juntada comunicação Ofício 47362/2026 por unidade Seproc em virtude de expedição",
+   "acordao": null,
+   "novo_no_radar": false
+  },
   {
    "processo": "021.575/2026-6",
    "orgaos": [
@@ -192,6 +295,7 @@
     "AECI",
     "MPO",
     "SE",
+    "SMA",
     "SOF"
    ],
    "assunto": "Auditoria Operacional com aspectos de conformidade sobre a execução de projetos/programas públicos custeados com recursos públicos que transitam fora do Orçamento Geral da União.",
@@ -223,39 +327,6 @@
    "novo_no_radar": false
   },
   {
-   "processo": "015.520/2025-0",
-   "orgaos": [
-    "MPO"
-   ],
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "data": "2026-12-01T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Ofício 47359/2026-TCU/Seproc via CONECTA TCU por RENATO CESAR DE SOUZA JUNIOR em nome de Secretaria-Executiva do Ministério das Cidades",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "015.520/2025-0",
-   "orgaos": [
-    "MPO"
-   ],
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "data": "2026-12-01T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47362/2026 por unidade Seproc em virtude de expedição",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "015.520/2025-0",
-   "orgaos": [
-    "MPO"
-   ],
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "data": "2026-12-01T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47360/2026 por unidade Seproc em virtude de expedição",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
    "processo": "020.662/2023-8",
    "orgaos": [
     "MPO"
@@ -274,33 +345,6 @@
    "assunto": "Solicitação de Solução Consensual da Anatel, para a resolução de contendas relacionada à concessionária do Serviço Telefônico Fixo Comutado (STFC) - Oi S.A - em Recuperação Judicial.",
    "data": "2026-12-01T00:00:00+00:00",
    "descricao": "Despacho de encerramento de ciclo de comunicação. Por Seproc - Evandro Albino Simpson",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "008.723/2023-0",
-   "orgaos": [],
-   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
-   "data": "2026-12-01T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Ofício 47528/2026-TCU/Seproc via CONECTA TCU por MARCELE BOTELHO em nome de Secretaria Especial do Programa de Parcerias de Investimento",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "008.723/2023-0",
-   "orgaos": [],
-   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
-   "data": "2026-12-01T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Ofício 47525/2026-TCU/Seproc via CONECTA TCU por CLAUDIA BARBOSA DE MACEDO ESTEVES em nome de Agência Nacional de Transportes Aquaviários",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "008.723/2023-0",
-   "orgaos": [],
-   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
-   "data": "2026-12-01T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Ofício 47526/2026-TCU/Seproc via CONECTA TCU por WAGNER ROSA DA SILVA em nome de VALEC ENGENHARIA CONSTRUCOES E FERROVIAS S/A",
    "acordao": null,
    "novo_no_radar": false
   },
@@ -356,9 +400,9 @@
   {
    "orgao": "MPO",
    "nome": "Ministério do Planejamento e Orçamento",
-   "total": 73,
-   "como_unidade": 38,
-   "como_interessado": 35
+   "total": 74,
+   "como_unidade": 37,
+   "como_interessado": 37
   },
   {
    "orgao": "AECI",
@@ -391,9 +435,9 @@
   {
    "orgao": "SMA",
    "nome": "Secretaria de Monitoramento e Avaliação",
-   "total": 1,
-   "como_unidade": 1,
-   "como_interessado": 0
+   "total": 4,
+   "como_unidade": 0,
+   "como_interessado": 4
   }
  ],
  "por_tipo": [
@@ -409,8 +453,8 @@
   },
   {
    "tipo": "Relatório de Auditoria",
-   "total": 14,
-   "abertos": 14
+   "total": 15,
+   "abertos": 15
   },
   {
    "tipo": "Monitoramento",
@@ -485,7 +529,7 @@
   },
   {
    "relator": "Antonio Anastasia",
-   "total": 16
+   "total": 17
   },
   {
    "relator": "Augusto Nardes",
@@ -523,7 +567,7 @@
  "por_unidade_resp": [
   {
    "unidade": "AudFiscal",
-   "total": 22
+   "total": 23
   },
   {
    "unidade": "AudSaúde",
@@ -581,7 +625,7 @@
   },
   {
    "representante": "Paulo Bugarin",
-   "total": 5
+   "total": 6
   },
   {
    "representante": "Cristina Machado",
@@ -625,6 +669,15 @@
    "movimentacoes_mes": 18
   },
   {
+   "processo": "015.520/2025-0",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "relator": "Benjamin Zymler",
+   "movimentacoes_mes": 4
+  },
+  {
    "processo": "015.329/2026-7",
    "orgaos": [
     "MPO",
@@ -643,15 +696,6 @@
    ],
    "assunto": "Auditoria Operacional da Sustentabilidade da Saúde Suplementar (ANS)",
    "relator": "Walton Alencar Rodrigues",
-   "movimentacoes_mes": 4
-  },
-  {
-   "processo": "015.520/2025-0",
-   "orgaos": [
-    "MPO"
-   ],
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "relator": "Benjamin Zymler",
    "movimentacoes_mes": 4
   },
   {
@@ -683,19 +727,181 @@
    "movimentacoes_mes": 4
   },
   {
-   "processo": "018.918/2026-3",
+   "processo": "026.843/2026-9",
    "orgaos": [
-    "AECI",
-    "MPO",
-    "SE",
-    "SOF"
+    "MPO"
    ],
-   "assunto": "4ª avaliação do cumprimento das regras fiscais e da consistência das projeções atualizadas de receitas e despesas primárias da União do exercício de 2026",
+   "assunto": "Resultados da atuação do Poder Executivo Federal no exercício de 2026, como parte dos trabalhos que subsidiam o Parecer Prévio sobre as Contas do Presidente da República.",
    "relator": "Antonio Anastasia",
    "movimentacoes_mes": 3
   }
  ],
  "processos": [
+  {
+   "numero": "026.843/2026-9",
+   "id": "02684320269",
+   "codigo": "81523536",
+   "estado": "Aberto",
+   "relator": "Antonio Anastasia",
+   "assunto": "Resultados da atuação do Poder Executivo Federal no exercício de 2026, como parte dos trabalhos que subsidiam o Parecer Prévio sobre as Contas do Presidente da República.",
+   "natureza": "Relatório de Auditoria",
+   "unidade_tecnica": "AudFiscal",
+   "representante_mp": "Paulo Bugarin",
+   "unidades": [],
+   "interessados": [],
+   "orgaos": [
+    "MPO"
+   ],
+   "orgaos_unidade": [],
+   "orgaos_interessado": [
+    "MPO"
+   ],
+   "vinculo": "interessado",
+   "acordao": null,
+   "movimentacoes": [
+    {
+     "data": "2026-12-02T00:00:00+00:00",
+     "descricao": "Documento Despacho de expediente (Apresentação da equipe de fiscalização) juntado ao processo por AudFiscal",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Peça nº 3 do tipo Portaria de Fiscalização (doc 81.524.361-6) publicada no BTCU Controle Externo n° 209, de 01/12/2026.",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Documento Termo de distribuição juntado ao processo automaticamente pelo sistema",
+     "fase": null,
+     "acordao": null
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-12-02T00:00:00+00:00",
+    "descricao": "Documento Despacho de expediente (Apresentação da equipe de fiscalização) juntado ao processo por AudFiscal",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Documento Despacho de expediente (Apresentação da equipe de fiscalização) juntad",
+   "atualizado_em": "2026-12-02T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2684320269",
+   "garantido": false
+  },
+  {
+   "numero": "015.520/2025-0",
+   "id": "01552020250",
+   "codigo": "78554683",
+   "estado": "Aberto",
+   "relator": "Benjamin Zymler",
+   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "natureza": "Acompanhamento",
+   "unidade_tecnica": null,
+   "representante_mp": null,
+   "unidades": [
+    "CEF - Caixa Econômica Federal",
+    "SRI/PR - Secretaria de Relações Institucionais da Presidência da República"
+   ],
+   "interessados": [],
+   "orgaos": [
+    "MPO"
+   ],
+   "orgaos_unidade": [],
+   "orgaos_interessado": [
+    "MPO"
+   ],
+   "vinculo": "interessado",
+   "acordao": "3210/2026",
+   "movimentacoes": [
+    {
+     "data": "2026-12-02T00:00:00+00:00",
+     "descricao": "Registrada ciência de comunicação do Ofício 47360/2026-TCU/Seproc via CONECTA TCU por Eliane de Almeida e Silva Evangelista em nome de Secretaria-Executiva do Ministério da Gestão e da Inovação em Serviços Públicos",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Registrada ciência de comunicação do Ofício 47359/2026-TCU/Seproc via CONECTA TCU por RENATO CESAR DE SOUZA JUNIOR em nome de Secretaria-Executiva do Ministério das Cidades",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-01T00:00:00+00:00",
+     "descricao": "Juntada comunicação Ofício 47362/2026 por unidade Seproc em virtude de expedição",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-11-26T00:00:00+00:00",
+     "descricao": "Acórdão 3210/2026 — Plenário",
+     "fase": "Julgado",
+     "acordao": "3210/2026"
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-12-02T00:00:00+00:00",
+    "descricao": "Registrada ciência de comunicação do Ofício 47360/2026-TCU/Seproc via CONECTA TCU por Eliane de Almeida e Silva Evangelista em nome de Secretaria-Executiva do Ministério da Gestão e da Inovação em Serviços Públicos",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Registrada ciência de comunicação do Ofício 47360/2026-TCU/Seproc via CONECTA TC",
+   "atualizado_em": "2026-12-02T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1552020250",
+   "garantido": false
+  },
+  {
+   "numero": "008.723/2023-0",
+   "id": "00872320230",
+   "codigo": "73545490",
+   "estado": "Aberto",
+   "relator": "Benjamin Zymler",
+   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
+   "natureza": "Representação",
+   "unidade_tecnica": null,
+   "representante_mp": null,
+   "unidades": [
+    "AGU - Advocacia-Geral da União",
+    "Antaq - Agência Nacional de Transportes Aquaviários",
+    "ANTT - Agência Nacional de Transportes Terrestres"
+   ],
+   "interessados": [],
+   "orgaos": [],
+   "orgaos_unidade": [],
+   "orgaos_interessado": [],
+   "vinculo": null,
+   "acordao": null,
+   "movimentacoes": [
+    {
+     "data": "2026-12-02T00:00:00+00:00",
+     "descricao": "Registrada ciência de comunicação do Ofício 47513/2026-TCU/Seproc via CONECTA TCU por KELVIN LENON EVANGELISTA CHAVES em nome de Secretaria-Executiva do Ministério dos Transportes",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-02T00:00:00+00:00",
+     "descricao": "Juntada comunicação Ofício 47513/2026 por unidade Seproc em virtude de expedição",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-02T00:00:00+00:00",
+     "descricao": "Registrada ciência de comunicação do Ofício 47527/2026-TCU/Seproc via CONECTA TCU por ANA GABRIELA VARGAS DE ALMEIDA GUEDES em nome de Secretaria-Executiva do Ministério de Portos e Aeroportos",
+     "fase": null,
+     "acordao": null
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-12-02T00:00:00+00:00",
+    "descricao": "Registrada ciência de comunicação do Ofício 47513/2026-TCU/Seproc via CONECTA TCU por KELVIN LENON EVANGELISTA CHAVES em nome de Secretaria-Executiva do Ministério dos Transportes",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Registrada ciência de comunicação do Ofício 47513/2026-TCU/Seproc via CONECTA TC",
+   "atualizado_em": "2026-12-02T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=872320230",
+   "garantido": true
+  },
   {
    "numero": "021.575/2026-6",
    "id": "02157520266",
@@ -1150,6 +1356,7 @@
     "AECI",
     "MPO",
     "SE",
+    "SMA",
     "SOF"
    ],
    "orgaos_unidade": [],
@@ -1157,6 +1364,7 @@
     "AECI",
     "MPO",
     "SE",
+    "SMA",
     "SOF"
    ],
    "vinculo": "interessado",
@@ -1233,67 +1441,6 @@
    "garantido": false
   },
   {
-   "numero": "015.520/2025-0",
-   "id": "01552020250",
-   "codigo": "78554683",
-   "estado": "Aberto",
-   "relator": "Benjamin Zymler",
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "natureza": "Acompanhamento",
-   "unidade_tecnica": null,
-   "representante_mp": null,
-   "unidades": [
-    "CEF - Caixa Econômica Federal",
-    "SRI/PR - Secretaria de Relações Institucionais da Presidência da República"
-   ],
-   "interessados": [],
-   "orgaos": [
-    "MPO"
-   ],
-   "orgaos_unidade": [],
-   "orgaos_interessado": [
-    "MPO"
-   ],
-   "vinculo": "interessado",
-   "acordao": "3210/2026",
-   "movimentacoes": [
-    {
-     "data": "2026-12-01T00:00:00+00:00",
-     "descricao": "Registrada ciência de comunicação do Ofício 47359/2026-TCU/Seproc via CONECTA TCU por RENATO CESAR DE SOUZA JUNIOR em nome de Secretaria-Executiva do Ministério das Cidades",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-12-01T00:00:00+00:00",
-     "descricao": "Juntada comunicação Ofício 47362/2026 por unidade Seproc em virtude de expedição",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-12-01T00:00:00+00:00",
-     "descricao": "Juntada comunicação Ofício 47360/2026 por unidade Seproc em virtude de expedição",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-26T00:00:00+00:00",
-     "descricao": "Acórdão 3210/2026 — Plenário",
-     "fase": "Julgado",
-     "acordao": "3210/2026"
-    }
-   ],
-   "ultima_movimentacao": {
-    "data": "2026-12-01T00:00:00+00:00",
-    "descricao": "Registrada ciência de comunicação do Ofício 47359/2026-TCU/Seproc via CONECTA TCU por RENATO CESAR DE SOUZA JUNIOR em nome de Secretaria-Executiva do Ministério das Cidades",
-    "fase": null,
-    "acordao": null
-   },
-   "fase_atual": "Registrada ciência de comunicação do Ofício 47359/2026-TCU/Seproc via CONECTA TC",
-   "atualizado_em": "2026-12-01T00:00:00+00:00",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1552020250",
-   "garantido": false
-  },
-  {
    "numero": "020.662/2023-8",
    "id": "02066220238",
    "codigo": "74018032",
@@ -1352,58 +1499,6 @@
    "atualizado_em": "2026-12-01T00:00:00+00:00",
    "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2066220238",
    "garantido": false
-  },
-  {
-   "numero": "008.723/2023-0",
-   "id": "00872320230",
-   "codigo": "73545490",
-   "estado": "Aberto",
-   "relator": "Benjamin Zymler",
-   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
-   "natureza": "Representação",
-   "unidade_tecnica": null,
-   "representante_mp": null,
-   "unidades": [
-    "AGU - Advocacia-Geral da União",
-    "Antaq - Agência Nacional de Transportes Aquaviários",
-    "ANTT - Agência Nacional de Transportes Terrestres"
-   ],
-   "interessados": [],
-   "orgaos": [],
-   "orgaos_unidade": [],
-   "orgaos_interessado": [],
-   "vinculo": null,
-   "acordao": null,
-   "movimentacoes": [
-    {
-     "data": "2026-12-01T00:00:00+00:00",
-     "descricao": "Registrada ciência de comunicação do Ofício 47528/2026-TCU/Seproc via CONECTA TCU por MARCELE BOTELHO em nome de Secretaria Especial do Programa de Parcerias de Investimento",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-12-01T00:00:00+00:00",
-     "descricao": "Registrada ciência de comunicação do Ofício 47525/2026-TCU/Seproc via CONECTA TCU por CLAUDIA BARBOSA DE MACEDO ESTEVES em nome de Agência Nacional de Transportes Aquaviários",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-12-01T00:00:00+00:00",
-     "descricao": "Registrada ciência de comunicação do Ofício 47526/2026-TCU/Seproc via CONECTA TCU por WAGNER ROSA DA SILVA em nome de VALEC ENGENHARIA CONSTRUCOES E FERROVIAS S/A",
-     "fase": null,
-     "acordao": null
-    }
-   ],
-   "ultima_movimentacao": {
-    "data": "2026-12-01T00:00:00+00:00",
-    "descricao": "Registrada ciência de comunicação do Ofício 47528/2026-TCU/Seproc via CONECTA TCU por MARCELE BOTELHO em nome de Secretaria Especial do Programa de Parcerias de Investimento",
-    "fase": null,
-    "acordao": null
-   },
-   "fase_atual": "Registrada ciência de comunicação do Ofício 47528/2026-TCU/Seproc via CONECTA TC",
-   "atualizado_em": "2026-12-01T00:00:00+00:00",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=872320230",
-   "garantido": true
   },
   {
    "numero": "020.205/2026-0",
@@ -3169,15 +3264,13 @@
     "SE",
     "SMA"
    ],
-   "orgaos_unidade": [
-    "MPO",
-    "SMA"
-   ],
+   "orgaos_unidade": [],
    "orgaos_interessado": [
     "MPO",
-    "SE"
+    "SE",
+    "SMA"
    ],
-   "vinculo": "unidade",
+   "vinculo": "interessado",
    "acordao": null,
    "movimentacoes": [
     {
@@ -3463,6 +3556,7 @@
    "orgaos": [
     "MPO",
     "SEPLAN",
+    "SMA",
     "SOF"
    ],
    "orgaos_unidade": [
@@ -3470,7 +3564,8 @@
     "SOF"
    ],
    "orgaos_interessado": [
-    "SEPLAN"
+    "SEPLAN",
+    "SMA"
    ],
    "vinculo": "unidade",
    "acordao": "2616/2026",
@@ -4732,6 +4827,7 @@
     "MPO",
     "SE",
     "SEPLAN",
+    "SMA",
     "SOF"
    ],
    "orgaos_unidade": [],
@@ -4740,6 +4836,7 @@
     "MPO",
     "SE",
     "SEPLAN",
+    "SMA",
     "SOF"
    ],
    "vinculo": "interessado",
@@ -5544,6 +5641,20 @@
   },
   {
    "data": "2026-11-26T00:00:00+00:00",
+   "descricao": "Acórdão 3210/2026 — Plenário",
+   "fase": "Julgado",
+   "acordao": "3210/2026",
+   "processo": "015.520/2025-0",
+   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "natureza": "Acompanhamento",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto",
+   "evento": "acordao"
+  },
+  {
+   "data": "2026-11-26T00:00:00+00:00",
    "descricao": "Acórdão 3174/2026 — Plenário",
    "fase": "Julgado",
    "acordao": "3174/2026",
@@ -5554,20 +5665,6 @@
     "AECI",
     "MPO",
     "SOF"
-   ],
-   "estado": "Aberto",
-   "evento": "acordao"
-  },
-  {
-   "data": "2026-11-26T00:00:00+00:00",
-   "descricao": "Acórdão 3210/2026 — Plenário",
-   "fase": "Julgado",
-   "acordao": "3210/2026",
-   "processo": "015.520/2025-0",
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "natureza": "Acompanhamento",
-   "orgaos": [
-    "MPO"
    ],
    "estado": "Aberto",
    "evento": "acordao"
@@ -5647,6 +5744,117 @@
   }
  ],
  "movimentacoes": [
+  {
+   "data": "2026-12-02T00:00:00+00:00",
+   "descricao": "Documento Despacho de expediente (Apresentação da equipe de fiscalização) juntado ao processo por AudFiscal",
+   "fase": null,
+   "acordao": null,
+   "processo": "026.843/2026-9",
+   "assunto": "Resultados da atuação do Poder Executivo Federal no exercício de 2026, como parte dos trabalhos que subsidiam o Parecer Prévio sobre as Contas do Presidente da República.",
+   "natureza": "Relatório de Auditoria",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-02T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47360/2026-TCU/Seproc via CONECTA TCU por Eliane de Almeida e Silva Evangelista em nome de Secretaria-Executiva do Ministério da Gestão e da Inovação em Serviços Públicos",
+   "fase": null,
+   "acordao": null,
+   "processo": "015.520/2025-0",
+   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "natureza": "Acompanhamento",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-02T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47513/2026-TCU/Seproc via CONECTA TCU por KELVIN LENON EVANGELISTA CHAVES em nome de Secretaria-Executiva do Ministério dos Transportes",
+   "fase": null,
+   "acordao": null,
+   "processo": "008.723/2023-0",
+   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
+   "natureza": "Representação",
+   "orgaos": [],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-02T00:00:00+00:00",
+   "descricao": "Juntada comunicação Ofício 47513/2026 por unidade Seproc em virtude de expedição",
+   "fase": null,
+   "acordao": null,
+   "processo": "008.723/2023-0",
+   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
+   "natureza": "Representação",
+   "orgaos": [],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-02T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47527/2026-TCU/Seproc via CONECTA TCU por ANA GABRIELA VARGAS DE ALMEIDA GUEDES em nome de Secretaria-Executiva do Ministério de Portos e Aeroportos",
+   "fase": null,
+   "acordao": null,
+   "processo": "008.723/2023-0",
+   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
+   "natureza": "Representação",
+   "orgaos": [],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Peça nº 3 do tipo Portaria de Fiscalização (doc 81.524.361-6) publicada no BTCU Controle Externo n° 209, de 01/12/2026.",
+   "fase": null,
+   "acordao": null,
+   "processo": "026.843/2026-9",
+   "assunto": "Resultados da atuação do Poder Executivo Federal no exercício de 2026, como parte dos trabalhos que subsidiam o Parecer Prévio sobre as Contas do Presidente da República.",
+   "natureza": "Relatório de Auditoria",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Documento Termo de distribuição juntado ao processo automaticamente pelo sistema",
+   "fase": null,
+   "acordao": null,
+   "processo": "026.843/2026-9",
+   "assunto": "Resultados da atuação do Poder Executivo Federal no exercício de 2026, como parte dos trabalhos que subsidiam o Parecer Prévio sobre as Contas do Presidente da República.",
+   "natureza": "Relatório de Auditoria",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 47359/2026-TCU/Seproc via CONECTA TCU por RENATO CESAR DE SOUZA JUNIOR em nome de Secretaria-Executiva do Ministério das Cidades",
+   "fase": null,
+   "acordao": null,
+   "processo": "015.520/2025-0",
+   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "natureza": "Acompanhamento",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-01T00:00:00+00:00",
+   "descricao": "Juntada comunicação Ofício 47362/2026 por unidade Seproc em virtude de expedição",
+   "fase": null,
+   "acordao": null,
+   "processo": "015.520/2025-0",
+   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "natureza": "Acompanhamento",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
   {
    "data": "2026-12-01T00:00:00+00:00",
    "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudDigital",
@@ -5824,6 +6032,7 @@
     "AECI",
     "MPO",
     "SE",
+    "SMA",
     "SOF"
    ],
    "estado": "Aberto"
@@ -5856,45 +6065,6 @@
   },
   {
    "data": "2026-12-01T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Ofício 47359/2026-TCU/Seproc via CONECTA TCU por RENATO CESAR DE SOUZA JUNIOR em nome de Secretaria-Executiva do Ministério das Cidades",
-   "fase": null,
-   "acordao": null,
-   "processo": "015.520/2025-0",
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "natureza": "Acompanhamento",
-   "orgaos": [
-    "MPO"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-12-01T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47362/2026 por unidade Seproc em virtude de expedição",
-   "fase": null,
-   "acordao": null,
-   "processo": "015.520/2025-0",
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "natureza": "Acompanhamento",
-   "orgaos": [
-    "MPO"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-12-01T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47360/2026 por unidade Seproc em virtude de expedição",
-   "fase": null,
-   "acordao": null,
-   "processo": "015.520/2025-0",
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "natureza": "Acompanhamento",
-   "orgaos": [
-    "MPO"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-12-01T00:00:00+00:00",
    "descricao": "Processo enviado de Seproc para SecexConsenso/SecexConsenso-ASS. (Assessoria da SecexConsenso)",
    "fase": null,
    "acordao": null,
@@ -5917,39 +6087,6 @@
    "orgaos": [
     "MPO"
    ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-12-01T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Ofício 47528/2026-TCU/Seproc via CONECTA TCU por MARCELE BOTELHO em nome de Secretaria Especial do Programa de Parcerias de Investimento",
-   "fase": null,
-   "acordao": null,
-   "processo": "008.723/2023-0",
-   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
-   "natureza": "Representação",
-   "orgaos": [],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-12-01T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Ofício 47525/2026-TCU/Seproc via CONECTA TCU por CLAUDIA BARBOSA DE MACEDO ESTEVES em nome de Agência Nacional de Transportes Aquaviários",
-   "fase": null,
-   "acordao": null,
-   "processo": "008.723/2023-0",
-   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
-   "natureza": "Representação",
-   "orgaos": [],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-12-01T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Ofício 47526/2026-TCU/Seproc via CONECTA TCU por WAGNER ROSA DA SILVA em nome de VALEC ENGENHARIA CONSTRUCOES E FERROVIAS S/A",
-   "fase": null,
-   "acordao": null,
-   "processo": "008.723/2023-0",
-   "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
-   "natureza": "Representação",
-   "orgaos": [],
    "estado": "Aberto"
   },
   {
@@ -6263,6 +6400,19 @@
   },
   {
    "data": "2026-11-26T00:00:00+00:00",
+   "descricao": "Acórdão 3210/2026 — Plenário",
+   "fase": "Julgado",
+   "acordao": "3210/2026",
+   "processo": "015.520/2025-0",
+   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "natureza": "Acompanhamento",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-11-26T00:00:00+00:00",
    "descricao": "Acórdão 3174/2026 — Plenário",
    "fase": "Julgado",
    "acordao": "3174/2026",
@@ -6273,19 +6423,6 @@
     "AECI",
     "MPO",
     "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-26T00:00:00+00:00",
-   "descricao": "Acórdão 3210/2026 — Plenário",
-   "fase": "Julgado",
-   "acordao": "3210/2026",
-   "processo": "015.520/2025-0",
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "natureza": "Acompanhamento",
-   "orgaos": [
-    "MPO"
    ],
    "estado": "Aberto"
   },
@@ -7342,6 +7479,7 @@
    "orgaos": [
     "MPO",
     "SEPLAN",
+    "SMA",
     "SOF"
    ],
    "estado": "Aberto"
@@ -7371,6 +7509,7 @@
    "orgaos": [
     "MPO",
     "SEPLAN",
+    "SMA",
     "SOF"
    ],
    "estado": "Aberto"
@@ -7386,6 +7525,7 @@
    "orgaos": [
     "MPO",
     "SEPLAN",
+    "SMA",
     "SOF"
    ],
    "estado": "Aberto"
@@ -7777,6 +7917,7 @@
    "orgaos": [
     "MPO",
     "SEPLAN",
+    "SMA",
     "SOF"
    ],
    "estado": "Aberto"
@@ -8347,45 +8488,6 @@
    "orgaos": [
     "MPO",
     "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-08-06T00:00:00+00:00",
-   "descricao": "Processo enviado de Seproc para AudBancos/AudBancos-ASS. (Assessoria da AudBancos)",
-   "fase": null,
-   "acordao": null,
-   "processo": "024.754/2024-2",
-   "assunto": "Acompanhamento da aplicação pelo BNDES  dos recursos decorrentes de operações de crédito externo com o New Development Bank e Banco Interamericano de Desenvolvimento-BID.",
-   "natureza": "Representação",
-   "orgaos": [
-    "MPO"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-08-05T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Aviso 0533/2026-TCU/Seproc via CONECTA TCU por CLEITON ALVES CAMARGO em nome de PRESIDENTE DO SENADO FEDERAL - SECRETARIA LEGISLATIVA DO SENADO FEDERAL - SF",
-   "fase": null,
-   "acordao": null,
-   "processo": "021.035/2025-3",
-   "assunto": "Conformidade Fiscal das Renúncias de Receitas Tributárias 2025",
-   "natureza": "Relatório de Acompanhamento",
-   "orgaos": [
-    "MPO"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-08-05T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Aviso 0710/2026-TCU/Seproc via CONECTA TCU por CLEITON ALVES CAMARGO em nome de PRESIDENTE DO SENADO FEDERAL - SECRETARIA LEGISLATIVA DO SENADO FEDERAL - SF",
-   "fase": null,
-   "acordao": null,
-   "processo": "024.754/2024-2",
-   "assunto": "Acompanhamento da aplicação pelo BNDES  dos recursos decorrentes de operações de crédito externo com o New Development Bank e Banco Interamericano de Desenvolvimento-BID.",
-   "natureza": "Representação",
-   "orgaos": [
-    "MPO"
    ],
    "estado": "Aberto"
   }

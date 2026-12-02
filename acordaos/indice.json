@@ -88,6 +88,26 @@
    "baixado_em": "2026-09-29"
   },
   {
+   "processo": "005.405/2026-2",
+   "acordao": "1442/2026",
+   "colegiado": "Plenário",
+   "data_sessao": "10/06/2026",
+   "relator": "BENJAMIN ZYMLER",
+   "titulo": "ACÓRDÃO 1442/2026 ATA 21/2026 - PLENÁRIO",
+   "chave": "ACORDAO-COMPLETO-2767896",
+   "arquivo": "00540520262/2026-1442-PL.md",
+   "secoes": {
+    "SUMARIO": 77,
+    "ACORDAO": 628,
+    "VOTO": 51524,
+    "DECLARACAOVOTO": 214541,
+    "RELATORIO": 319126
+   },
+   "sha1": "9694fd4abad1",
+   "referencia": true,
+   "baixado_em": "2026-12-02"
+  },
+  {
    "processo": "005.678/2025-0",
    "acordao": "1120/2026",
    "colegiado": "Plenário",
@@ -326,6 +346,22 @@
    "baixado_em": "2026-09-29"
   },
   {
+   "processo": "009.003/2026-6",
+   "acordao": "5097/2026",
+   "colegiado": "Segunda Câmara",
+   "data_sessao": "06/10/2026",
+   "relator": "JHONATAN DE JESUS",
+   "titulo": "ACÓRDÃO DE RELAÇÃO 5097/2026 ATA 34/2026 - SEGUNDA CÂMARA",
+   "chave": "ACORDAO-COMPLETO-2781474",
+   "arquivo": "00900320266/2026-5097-2C.md",
+   "secoes": {
+    "ACORDAO": 3352
+   },
+   "sha1": "6de8c4f16ceb",
+   "referencia": true,
+   "baixado_em": "2026-12-02"
+  },
+  {
    "processo": "010.183/2026-4",
    "acordao": "2772/2026",
    "colegiado": "Plenário",
@@ -342,6 +378,24 @@
    },
    "sha1": "805f86fb2d8b",
    "baixado_em": "2026-10-08"
+  },
+  {
+   "processo": "010.856/2025-0",
+   "acordao": "1122/2026",
+   "colegiado": "Plenário",
+   "data_sessao": "06/05/2026",
+   "relator": "WALTON ALENCAR RODRIGUES",
+   "titulo": "ACÓRDÃO 1122/2026 ATA 15/2026 - PLENÁRIO",
+   "chave": "ACORDAO-COMPLETO-2751318",
+   "arquivo": "01085620250/2026-1122-PL.md",
+   "secoes": {
+    "SUMARIO": 418,
+    "ACORDAO": 5296,
+    "VOTO": 35557,
+    "RELATORIO": 173490
+   },
+   "sha1": "7fb41e14e521",
+   "baixado_em": "2026-12-02"
   },
   {
    "processo": "011.319/2026-7",
@@ -394,6 +448,22 @@
    },
    "sha1": "7bc4cf8c9177",
    "baixado_em": "2026-09-29"
+  },
+  {
+   "processo": "012.456/2026-8",
+   "acordao": "4222/2026",
+   "colegiado": "Primeira Câmara",
+   "data_sessao": "04/08/2026",
+   "relator": "WALTON ALENCAR RODRIGUES",
+   "titulo": "ACÓRDÃO DE RELAÇÃO 4222/2026 ATA 25/2026 - PRIMEIRA CÂMARA",
+   "chave": "ACORDAO-COMPLETO-2775900",
+   "arquivo": "01245620268/2026-4222-1C.md",
+   "secoes": {
+    "ACORDAO": 3727
+   },
+   "sha1": "b7553e663e76",
+   "referencia": true,
+   "baixado_em": "2026-12-02"
   },
   {
    "processo": "012.513/2026-1",
@@ -557,6 +627,25 @@
    },
    "sha1": "08c32def0857",
    "baixado_em": "2026-09-29"
+  },
+  {
+   "processo": "015.123/2025-1",
+   "acordao": "941/2026",
+   "colegiado": "Plenário",
+   "data_sessao": "15/04/2026",
+   "relator": "BENJAMIN ZYMLER",
+   "titulo": "ACÓRDÃO 941/2026 ATA 12/2026 - PLENÁRIO",
+   "chave": "ACORDAO-COMPLETO-2756869",
+   "arquivo": "01512320251/2026-0941-PL.md",
+   "secoes": {
+    "SUMARIO": 511,
+    "ACORDAO": 4670,
+    "VOTO": 53553,
+    "RELATORIO": 82538
+   },
+   "sha1": "9ee37fffaada",
+   "referencia": true,
+   "baixado_em": "2026-12-02"
   },
   {
    "processo": "015.321/2025-8",
@@ -1003,6 +1092,25 @@
    "baixado_em": "2026-09-29"
   },
   {
+   "processo": "021.644/2025-0",
+   "acordao": "1065/2026",
+   "colegiado": "Plenário",
+   "data_sessao": "29/04/2026",
+   "relator": "BENJAMIN ZYMLER",
+   "titulo": "ACÓRDÃO 1065/2026 ATA 14/2026 - PLENÁRIO",
+   "chave": "ACORDAO-COMPLETO-2760951",
+   "arquivo": "02164420250/2026-1065-PL.md",
+   "secoes": {
+    "SUMARIO": 383,
+    "ACORDAO": 1839,
+    "VOTO": 20920,
+    "RELATORIO": 69888
+   },
+   "sha1": "7321c943b3c8",
+   "referencia": true,
+   "baixado_em": "2026-12-02"
+  },
+  {
    "processo": "021.989/2024-9",
    "acordao": "2517/2025",
    "colegiado": "Plenário",
@@ -1075,6 +1183,24 @@
    },
    "sha1": "2f2fa6445230",
    "baixado_em": "2026-11-30"
+  },
+  {
+   "processo": "022.852/2025-5",
+   "acordao": "1066/2026",
+   "colegiado": "Plenário",
+   "data_sessao": "29/04/2026",
+   "relator": "BENJAMIN ZYMLER",
+   "titulo": "ACÓRDÃO 1066/2026 ATA 14/2026 - PLENÁRIO",
+   "chave": "ACORDAO-COMPLETO-2764274",
+   "arquivo": "02285220255/2026-1066-PL.md",
+   "secoes": {
+    "SUMARIO": 749,
+    "ACORDAO": 3801,
+    "VOTO": 33864,
+    "RELATORIO": 126476
+   },
+   "sha1": "7e260e7e86bf",
+   "baixado_em": "2026-12-02"
   },
   {
    "processo": "023.368/2025-0",
@@ -1337,6 +1463,25 @@
    "baixado_em": "2026-09-30"
   },
   {
+   "processo": "038.365/2019-7",
+   "acordao": "2527/2022",
+   "colegiado": "Plenário",
+   "data_sessao": "23/11/2022",
+   "relator": "BRUNO DANTAS",
+   "titulo": "ACÓRDÃO 2527/2022 ATA 44/2022 - PLENÁRIO",
+   "chave": "ACORDAO-COMPLETO-2514254",
+   "arquivo": "03836520197/2022-2527-PL.md",
+   "secoes": {
+    "SUMARIO": 802,
+    "ACORDAO": 7778,
+    "VOTO": 23185,
+    "RELATORIO": 310227,
+    "ACORDAOSRELACIONADOS": 174
+   },
+   "sha1": "eba2e2683445",
+   "baixado_em": "2026-12-02"
+  },
+  {
    "processo": "041.252/2021-7",
    "acordao": "740/2026",
    "colegiado": "Plenário",
@@ -1454,7 +1599,7 @@
   "022.280/2024-3": "2026-12-02",
   "022.479/2025-2": "2026-10-12",
   "022.756/2025-6": "2026-11-30",
-  "022.852/2025-5": "2026-11-30",
+  "022.852/2025-5": "2026-12-02",
   "024.216/2025-9": "2026-12-02",
   "024.312/2024-0": "2026-11-30",
   "024.381/2025-0": "2026-11-30",
@@ -1485,8 +1630,11 @@
   "023.919/2026-4": "2026-12-02",
   "014.569/2026-4": "2026-12-02",
   "022.422/2026-9": "2026-12-02",
-  "025.418/2026-2": "2026-12-02"
+  "025.418/2026-2": "2026-12-02",
+  "026.843/2026-9": "2026-12-02",
+  "038.365/2019-7": "2026-12-02",
+  "010.856/2025-0": "2026-12-02"
  },
- "atualizado_em": "2026-12-02T06:37:18+00:00",
+ "atualizado_em": "2026-12-02T14:32:00+00:00",
  "erros_ultima_execucao": []
 }
