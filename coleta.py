@@ -124,9 +124,10 @@ PESQUISA_DETALHE = "https://pesquisa.apps.tcu.gov.br/rest/publico/base/processo/
 # Processos que devem entrar SEMPRE, buscados um a um pelo número — independem
 # de o filtro de unidade os capturar. É a rede de segurança para os que somem.
 #
-# A lista fica num arquivo TEXTO separado (processos-acompanhados.txt), que pode
-# ser editado direto pelo GitHub sem tocar no código. A lista abaixo é só o
-# fallback, usado se o arquivo não existir.
+# A lista fica num arquivo TEXTO separado ("Processos acompanhados.txt", na raiz;
+# o nome antigo processos-acompanhados.txt também é aceito), que pode ser editado
+# direto pelo GitHub sem tocar no código. A lista abaixo é só o fallback, usado
+# se o arquivo não existir.
 _GARANTIDOS_FALLBACK = [
     "022.756/2025-6", "005.405/2026-2", "022.852/2025-5", "017.106/2025-7",
     "025.632/2024-8", "005.104/2023-8", "007.158/2026-2", "011.685/2026-3",
@@ -147,7 +148,10 @@ _ORGAOS_MANUAIS_FALLBACK = {
 RX_NUM_PROCESSO = re.compile(r"\d{3}\.\d{3}/\d{4}-\d")
 
 
-def carregar_garantidos(caminho: str = "processos-acompanhados.txt") -> tuple[list[str], dict[str, list[str]]]:
+NOMES_ACOMPANHADOS = ("Processos acompanhados.txt", "processos-acompanhados.txt")
+
+
+def carregar_garantidos(caminho: str | None = None) -> tuple[list[str], dict[str, list[str]]]:
     """
     Lê a lista de processos acompanhados. Cada linha pode ser:
       - só o número:            017.191/2026-2
@@ -165,12 +169,15 @@ def carregar_garantidos(caminho: str = "processos-acompanhados.txt") -> tuple[li
     """
     import os
     aqui = os.path.dirname(os.path.abspath(__file__))
-    candidatos_caminho = [
-        caminho,                                     # relativo ao diretório atual
-        os.path.join(aqui, caminho),                 # ao lado do coleta.py
-        os.path.join(aqui, "..", caminho),           # um nível acima
-        os.path.join(os.getcwd(), caminho),          # diretório de trabalho
-    ]
+    nomes = (caminho,) if caminho else NOMES_ACOMPANHADOS
+    candidatos_caminho = []
+    for nome in nomes:
+        candidatos_caminho += [
+            nome,                                    # relativo ao diretório atual
+            os.path.join(aqui, nome),                # ao lado do coleta.py
+            os.path.join(aqui, "..", nome),          # um nível acima
+            os.path.join(os.getcwd(), nome),         # diretório de trabalho
+        ]
     validos = set(UNIDADES.keys())
     for cam in candidatos_caminho:
         try:
@@ -200,8 +207,8 @@ def carregar_garantidos(caminho: str = "processos-acompanhados.txt") -> tuple[li
         except OSError:
             continue
     log.warning("Acompanhados: ARQUIVO NÃO ENCONTRADO em nenhum caminho testado "
-                "(%s) — usando lista embutida (%d processos, SEM órgãos manuais). "
-                "Coloque processos-acompanhados.txt na raiz do repositório.",
+                "(%s) — usando lista embutida (%d processos, só os órgãos manuais embutidos). "
+                "Coloque 'Processos acompanhados.txt' na raiz do repositório.",
                 ", ".join(candidatos_caminho), len(_GARANTIDOS_FALLBACK))
     return _GARANTIDOS_FALLBACK, _ORGAOS_MANUAIS_FALLBACK
 
