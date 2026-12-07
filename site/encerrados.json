@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-04T17:51:15.586262+00:00",
- "total": 704,
+ "gerado_em": "2026-12-07T22:34:19.453636+00:00",
+ "total": 703,
  "processos": [
   {
    "numero": "014.569/2026-4",
@@ -13592,30 +13592,6 @@
    "data_encerramento": "",
    "motivo_encerramento": "",
    "n_movimentacoes": 4
-  },
-  {
-   "numero": "015.940/2017-9",
-   "id": "01594020179",
-   "assunto": "Fiscalização de Orientação Centralizada (FOC) - Renúncia de Receita",
-   "natureza": "Relatório de Auditoria",
-   "relator": "José Mucio Monteiro",
-   "unidade_tecnica": null,
-   "orgaos": [
-    "SOF"
-   ],
-   "orgaos_unidade": [],
-   "orgaos_interessado": [
-    "SOF"
-   ],
-   "vinculo": "interessado",
-   "estado": "Encerrado",
-   "acordao": "2431/2018",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1594020179",
-   "data_primeiro_andamento": "2018-10-26",
-   "data_ultimo_andamento": "2020-11-18",
-   "data_encerramento": "",
-   "motivo_encerramento": "",
-   "n_movimentacoes": 2
   },
   {
    "numero": "016.088/2026-3",
