@@ -1,7 +1,59 @@
 {
- "gerado_em": "2026-12-07T22:34:19.453636+00:00",
- "total": 703,
+ "gerado_em": "2026-12-08T21:21:22.660639+00:00",
+ "total": 706,
  "processos": [
+  {
+   "numero": "015.329/2026-7",
+   "id": "01532920267",
+   "assunto": "Representação referente ao ato de gestão com Uasg 170500 (Objeto: Utilização de recursos oriundos da suspensão das parcelas da dívida do Estado do Rio Grande do Sul com a União no Programa de Subsídio de Juros para Investimentos em Grandes Empreendimentos Voltados ao Turismo no Estado do Rio Grande do Sul (PROGRANTUR).)",
+   "natureza": "Representação",
+   "relator": "Walton Alencar Rodrigues",
+   "unidade_tecnica": null,
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "orgaos_unidade": [
+    "MPO",
+    "SOF"
+   ],
+   "orgaos_interessado": [],
+   "vinculo": "unidade",
+   "estado": "Encerrado",
+   "acordao": "5806/2026",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1532920267",
+   "data_primeiro_andamento": "2026-11-06",
+   "data_ultimo_andamento": "2026-12-07",
+   "data_encerramento": "2026-12-07",
+   "motivo_encerramento": "Cumprimento de objetivo",
+   "n_movimentacoes": 4
+  },
+  {
+   "numero": "021.183/2026-0",
+   "id": "02118320260",
+   "assunto": "Representação referente ao ato de gestão (Objeto: Proibição de exploração, oferta, intermediação e publicidade de apostas de quota fixa no Brasil, incluindo jogos online e cassinos virtuais, conforme cronograma estabelecido em medida provisória.)",
+   "natureza": "Representação",
+   "relator": "Benjamin Zymler",
+   "unidade_tecnica": null,
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "orgaos_unidade": [
+    "MPO",
+    "SOF"
+   ],
+   "orgaos_interessado": [],
+   "vinculo": "unidade",
+   "estado": "Encerrado",
+   "acordao": "2865/2026",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2118320260",
+   "data_primeiro_andamento": "2026-10-21",
+   "data_ultimo_andamento": "2026-12-07",
+   "data_encerramento": "2026-12-07",
+   "motivo_encerramento": "Cumprimento de objetivo",
+   "n_movimentacoes": 4
+  },
   {
    "numero": "014.569/2026-4",
    "id": "01456920264",
@@ -13088,6 +13140,32 @@
    "data_encerramento": "",
    "motivo_encerramento": "",
    "n_movimentacoes": 2
+  },
+  {
+   "numero": "014.852/2026-8",
+   "id": "01485220268",
+   "assunto": "Representação referente ao ato de gestão (Objeto: Mudança no formato de divulgação dos riscos fiscais judiciais no Projeto de Lei de Diretrizes Orçamentárias (PLDO) de 2027.)",
+   "natureza": "Representação",
+   "relator": "Walton Alencar Rodrigues",
+   "unidade_tecnica": null,
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "orgaos_unidade": [
+    "MPO",
+    "SOF"
+   ],
+   "orgaos_interessado": [],
+   "vinculo": "unidade",
+   "estado": "Encerrado",
+   "acordao": "4955/2026",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1485220268",
+   "data_primeiro_andamento": "2026-09-10",
+   "data_ultimo_andamento": "2026-12-07",
+   "data_encerramento": "",
+   "motivo_encerramento": "",
+   "n_movimentacoes": 4
   },
   {
    "numero": "014.858/2002-2",
