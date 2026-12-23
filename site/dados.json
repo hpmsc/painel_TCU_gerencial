@@ -1,16 +1,16 @@
 {
  "versao": 2,
- "gerado_em": "2026-12-22T16:44:14.037221+00:00",
- "gerado_em_br": "22/12/2026 às 16:44",
+ "gerado_em": "2026-12-23T16:29:49.023789+00:00",
+ "gerado_em_br": "23/12/2026 às 16:29",
  "ancora_btcu": 23240,
  "tem_estado": true,
  "avisos": [],
  "totais": {
-  "processos": 77,
-  "movimentacoes": 231,
-  "abertos": 77,
-  "encerrados_ocultos": 589,
-  "so_interesse": 38
+  "processos": 79,
+  "movimentacoes": 235,
+  "abertos": 79,
+  "encerrados_ocultos": 710,
+  "so_interesse": 40
  },
  "garantidos": [
   "025.632/2024-8",
@@ -30,44 +30,30 @@
   "022.852/2025-5",
   "011.526/2022-0"
  ],
- "novos_processos": [],
+ "novos_processos": [
+  {
+   "processo": "009.760/2026-1",
+   "orgaos": [
+    "MPO",
+    "SE"
+   ],
+   "assunto": "Avaliação do financiamento do RGPS",
+   "natureza": "Relatório de Auditoria",
+   "relator": "Benjamin Zymler",
+   "estado": "Aberto"
+  },
+  {
+   "processo": "041.252/2021-7",
+   "orgaos": [
+    "SOF"
+   ],
+   "assunto": "Monitoramento de determinações/recomendações constantes nos subitens 9.2 a 9.6 do Acórdão 1896/2021-TCU-Plenário, proferido no TC 031.532/2020-9, que cuidou de Auditoria de Natureza Operacional, tendo por objeto averiguar a adequabilidade dos componentes de governança do Fundo Setorial do Audiovisual (FSA), o qual constitui a principal política pública de fomento ao setor audiovisual brasileiro",
+   "natureza": "Monitoramento",
+   "relator": "Marcos Bemquerer",
+   "estado": "Aberto"
+  }
+ ],
  "andamentos_novos": [
-  {
-   "processo": "016.950/2026-7",
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
-   "data": "2026-12-22T00:00:00+00:00",
-   "descricao": "Documento Elementos comprobatórios/Evidências (3º Relatório Quadrimestral de Prestação de Contas ) juntado ao processo por AudSaúde",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "016.950/2026-7",
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
-   "data": "2026-12-22T00:00:00+00:00",
-   "descricao": "Documento Elementos comprobatórios/Evidências (2º Relatório Quadrimestral de Prestação de Contas) juntado ao processo por AudSaúde",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "016.950/2026-7",
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
-   "data": "2026-12-21T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Ofício 48967/2026-TCU/Seproc.",
-   "acordao": null,
-   "novo_no_radar": false
-  },
   {
    "processo": "025.418/2026-2",
    "orgaos": [
@@ -75,10 +61,57 @@
     "SE"
    ],
    "assunto": "Representação referente ao ato de gestão (Objeto: Destinação de recursos do superávit financeiro do Fundo de Defesa da Economia Cafeeira (Funcafé) ao Fundo Nacional sobre Mudança do Clima e ao Ministério da Fazenda, para financiamento de projetos climáticos e do Programa Move Brasil.)",
-   "data": "2026-12-21T00:00:00+00:00",
-   "descricao": "Registrada resposta de comunicação do Ofício 47798/2026-TCU/Seproc.",
+   "data": "2026-12-23T00:00:00+00:00",
+   "descricao": "Registrada resposta de comunicação do Ofício 47800/2026-TCU/Seproc.",
    "acordao": null,
    "novo_no_radar": false
+  },
+  {
+   "processo": "022.422/2026-9",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "022.422/2026-9 - Denúncia",
+   "data": "2026-12-22T00:00:00+00:00",
+   "descricao": "Registrada ausência de ciência de comunicação do Ofício 47045/2026-TCU/Seproc.",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "016.950/2026-7",
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
+   "data": "2026-12-22T00:00:00+00:00",
+   "descricao": "Registrada ausência de ciência de comunicação do Ofício 39319/2026-TCU/Seproc.",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "016.950/2026-7",
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
+   "data": "2026-12-22T00:00:00+00:00",
+   "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
+   "acordao": null,
+   "novo_no_radar": false
+  },
+  {
+   "processo": "009.760/2026-1",
+   "orgaos": [
+    "MPO",
+    "SE"
+   ],
+   "assunto": "Avaliação do financiamento do RGPS",
+   "data": "2026-12-22T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 49785/2026-TCU/Seproc via CONECTA TCU por RAISSA MORAIS CRUZEIRO em nome de Secretaria-Executiva do Ministério do Planejamento e Orçamento",
+   "acordao": null,
+   "novo_no_radar": true
   }
  ],
  "tem_baseline": true,
@@ -86,9 +119,9 @@
   {
    "orgao": "MPO",
    "nome": "Ministério do Planejamento e Orçamento",
-   "total": 72,
+   "total": 73,
    "como_unidade": 36,
-   "como_interessado": 36
+   "como_interessado": 37
   },
   {
    "orgao": "AECI",
@@ -100,16 +133,16 @@
   {
    "orgao": "SE",
    "nome": "Secretaria-Executiva do MPO",
-   "total": 29,
+   "total": 30,
    "como_unidade": 0,
-   "como_interessado": 29
+   "como_interessado": 30
   },
   {
    "orgao": "SOF",
    "nome": "Secretaria de Orçamento Federal",
-   "total": 44,
+   "total": 46,
    "como_unidade": 35,
-   "como_interessado": 9
+   "como_interessado": 11
   },
   {
    "orgao": "SEPLAN",
@@ -139,13 +172,13 @@
   },
   {
    "tipo": "Relatório de Auditoria",
-   "total": 14,
-   "abertos": 14
+   "total": 15,
+   "abertos": 15
   },
   {
    "tipo": "Monitoramento",
-   "total": 6,
-   "abertos": 6
+   "total": 7,
+   "abertos": 7
   },
   {
    "tipo": "Solicitação do Congresso Nacional",
@@ -210,7 +243,7 @@
   },
   {
    "relator": "Benjamin Zymler",
-   "total": 16
+   "total": 17
   },
   {
    "relator": "Jhonatan de Jesus",
@@ -238,7 +271,7 @@
   },
   {
    "relator": "Marcos Bemquerer",
-   "total": 1
+   "total": 2
   },
   {
    "relator": "Augusto Sherman",
@@ -267,6 +300,10 @@
    "total": 2
   },
   {
+   "unidade": "AudBenefícios",
+   "total": 1
+  },
+  {
    "unidade": "AudDefesa",
    "total": 1
   },
@@ -289,12 +326,20 @@
   {
    "unidade": "AudUrbana",
    "total": 1
+  },
+  {
+   "unidade": "AudEducação",
+   "total": 1
   }
  ],
  "por_representante": [
   {
    "representante": "Lucas Furtado",
-   "total": 7
+   "total": 8
+  },
+  {
+   "representante": "Marinus Marsico",
+   "total": 5
   },
   {
    "representante": "Rodrigo Lima",
@@ -302,10 +347,6 @@
   },
   {
    "representante": "Paulo Bugarin",
-   "total": 4
-  },
-  {
-   "representante": "Marinus Marsico",
    "total": 4
   },
   {
@@ -330,6 +371,15 @@
   }
  ],
  "ranking_mes": [
+  {
+   "processo": "022.422/2026-9",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "022.422/2026-9 - Denúncia",
+   "relator": "Benjamin Zymler",
+   "movimentacoes_mes": 4
+  },
   {
    "processo": "018.918/2026-3",
    "orgaos": [
@@ -376,15 +426,6 @@
    "movimentacoes_mes": 4
   },
   {
-   "processo": "022.422/2026-9",
-   "orgaos": [
-    "MPO"
-   ],
-   "assunto": "022.422/2026-9 - Denúncia",
-   "relator": "Benjamin Zymler",
-   "movimentacoes_mes": 4
-  },
-  {
    "processo": "016.950/2026-7",
    "orgaos": [
     "MPO",
@@ -395,6 +436,16 @@
    "movimentacoes_mes": 3
   },
   {
+   "processo": "009.760/2026-1",
+   "orgaos": [
+    "MPO",
+    "SE"
+   ],
+   "assunto": "Avaliação do financiamento do RGPS",
+   "relator": "Benjamin Zymler",
+   "movimentacoes_mes": 3
+  },
+  {
    "processo": "005.775/2026-4",
    "orgaos": [
     "MPO"
@@ -402,19 +453,113 @@
    "assunto": "Auditoria Coordenada no Sistema Único de Assistência Social (SUAS)",
    "relator": "Jhonatan de Jesus",
    "movimentacoes_mes": 3
-  },
-  {
-   "processo": "027.036/2026-0",
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "assunto": "Acompanhamento da gestão fiscal da União no 3º quadrimestre de 2026",
-   "relator": "Antonio Anastasia",
-   "movimentacoes_mes": 3
   }
  ],
  "processos": [
+  {
+   "numero": "025.418/2026-2",
+   "id": "02541820262",
+   "codigo": "81462313",
+   "estado": "Aberto",
+   "relator": "Antonio Anastasia",
+   "assunto": "Representação referente ao ato de gestão (Objeto: Destinação de recursos do superávit financeiro do Fundo de Defesa da Economia Cafeeira (Funcafé) ao Fundo Nacional sobre Mudança do Clima e ao Ministério da Fazenda, para financiamento de projetos climáticos e do Programa Move Brasil.)",
+   "natureza": "Representação",
+   "unidade_tecnica": "AudSustentabilidade",
+   "representante_mp": "Sergio Caribé",
+   "unidades": [
+    "STN - Secretaria do Tesouro Nacional"
+   ],
+   "interessados": [],
+   "orgaos": [
+    "MPO",
+    "SE"
+   ],
+   "orgaos_unidade": [],
+   "orgaos_interessado": [
+    "MPO",
+    "SE"
+   ],
+   "vinculo": "interessado",
+   "acordao": null,
+   "movimentacoes": [
+    {
+     "data": "2026-12-23T00:00:00+00:00",
+     "descricao": "Registrada resposta de comunicação do Ofício 47800/2026-TCU/Seproc.",
+     "fase": null,
+     "acordao": null
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-12-23T00:00:00+00:00",
+    "descricao": "Registrada resposta de comunicação do Ofício 47800/2026-TCU/Seproc.",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Registrada resposta de comunicação do Ofício 47800/2026-TCU/Seproc.",
+   "atualizado_em": "2026-12-23T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2541820262",
+   "garantido": false
+  },
+  {
+   "numero": "022.422/2026-9",
+   "id": "02242220269",
+   "codigo": "81313595",
+   "estado": "Aberto",
+   "relator": "Benjamin Zymler",
+   "assunto": "022.422/2026-9 - Denúncia",
+   "natureza": "Denúncia",
+   "unidade_tecnica": "AudFiscal",
+   "representante_mp": "Lucas Furtado",
+   "unidades": [
+    "SE/MF - Secretaria Executiva do Ministério da Fazenda (extinta)"
+   ],
+   "interessados": [],
+   "orgaos": [
+    "MPO"
+   ],
+   "orgaos_unidade": [],
+   "orgaos_interessado": [
+    "MPO"
+   ],
+   "vinculo": "interessado",
+   "acordao": "3175/2026",
+   "movimentacoes": [
+    {
+     "data": "2026-12-22T00:00:00+00:00",
+     "descricao": "Registrada ausência de ciência de comunicação do Ofício 47045/2026-TCU/Seproc.",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-03T00:00:00+00:00",
+     "descricao": "Documento Extrato de publicação no Diário Eletrônico do TCU juntado ao processo por AudFiscal",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-11-30T00:00:00+00:00",
+     "descricao": "Confidencialidade do processo alterada de Sigiloso para Público  por Seproc",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-11-25T00:00:00+00:00",
+     "descricao": "Acórdão 3175/2026 — Plenário",
+     "fase": "Julgado",
+     "acordao": "3175/2026"
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-12-22T00:00:00+00:00",
+    "descricao": "Registrada ausência de ciência de comunicação do Ofício 47045/2026-TCU/Seproc.",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Registrada ausência de ciência de comunicação do Ofício 47045/2026-TCU/Seproc.",
+   "atualizado_em": "2026-12-22T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2242220269",
+   "garantido": false
+  },
   {
    "numero": "016.950/2026-7",
    "id": "01695020267",
@@ -457,48 +602,53 @@
    "movimentacoes": [
     {
      "data": "2026-12-22T00:00:00+00:00",
-     "descricao": "Documento Elementos comprobatórios/Evidências (3º Relatório Quadrimestral de Prestação de Contas ) juntado ao processo por AudSaúde",
+     "descricao": "Registrada ausência de ciência de comunicação do Ofício 39319/2026-TCU/Seproc.",
      "fase": null,
      "acordao": null
     },
     {
      "data": "2026-12-22T00:00:00+00:00",
-     "descricao": "Documento Elementos comprobatórios/Evidências (2º Relatório Quadrimestral de Prestação de Contas) juntado ao processo por AudSaúde",
+     "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
      "fase": null,
      "acordao": null
     },
     {
-     "data": "2026-12-21T00:00:00+00:00",
-     "descricao": "Registrada ciência de comunicação do Ofício 48967/2026-TCU/Seproc.",
+     "data": "2026-12-22T00:00:00+00:00",
+     "descricao": "Documento Elementos comprobatórios/Evidências (3º Relatório Quadrimestral de Prestação de Contas ) juntado ao processo por AudSaúde",
      "fase": null,
      "acordao": null
     }
    ],
    "ultima_movimentacao": {
     "data": "2026-12-22T00:00:00+00:00",
-    "descricao": "Documento Elementos comprobatórios/Evidências (3º Relatório Quadrimestral de Prestação de Contas ) juntado ao processo por AudSaúde",
+    "descricao": "Registrada ausência de ciência de comunicação do Ofício 39319/2026-TCU/Seproc.",
     "fase": null,
     "acordao": null
    },
-   "fase_atual": "Documento Elementos comprobatórios/Evidências (3º Relatório Quadrimestral de Pre",
+   "fase_atual": "Registrada ausência de ciência de comunicação do Ofício 39319/2026-TCU/Seproc.",
    "atualizado_em": "2026-12-22T00:00:00+00:00",
    "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1695020267",
    "garantido": false
   },
   {
-   "numero": "025.418/2026-2",
-   "id": "02541820262",
-   "codigo": "81462313",
+   "numero": "009.760/2026-1",
+   "id": "00976020261",
+   "codigo": "80269824",
    "estado": "Aberto",
-   "relator": "Antonio Anastasia",
-   "assunto": "Representação referente ao ato de gestão (Objeto: Destinação de recursos do superávit financeiro do Fundo de Defesa da Economia Cafeeira (Funcafé) ao Fundo Nacional sobre Mudança do Clima e ao Ministério da Fazenda, para financiamento de projetos climáticos e do Programa Move Brasil.)",
-   "natureza": "Representação",
-   "unidade_tecnica": "AudSustentabilidade",
-   "representante_mp": "Sergio Caribé",
-   "unidades": [
-    "STN - Secretaria do Tesouro Nacional"
+   "relator": "Benjamin Zymler",
+   "assunto": "Avaliação do financiamento do RGPS",
+   "natureza": "Relatório de Auditoria",
+   "unidade_tecnica": "AudBenefícios",
+   "representante_mp": "Marinus Marsico",
+   "unidades": [],
+   "interessados": [
+    "Secretaria Especial da Receita Federal do Brasil",
+    "Secretaria do Tesouro Nacional",
+    "Assessoria Especial de Controle Interno do Ministério da Previdência Social",
+    "Secretaria-Executiva do Ministério da Previdência Social",
+    "Assessoria Especial de Controle Interno do Ministério da Fazenda",
+    "Secretaria-Executiva do Ministério da Fazenda"
    ],
-   "interessados": [],
    "orgaos": [
     "MPO",
     "SE"
@@ -512,27 +662,33 @@
    "acordao": null,
    "movimentacoes": [
     {
-     "data": "2026-12-21T00:00:00+00:00",
-     "descricao": "Registrada resposta de comunicação do Ofício 47798/2026-TCU/Seproc.",
+     "data": "2026-12-22T00:00:00+00:00",
+     "descricao": "Registrada ciência de comunicação do Ofício 49785/2026-TCU/Seproc via CONECTA TCU por RAISSA MORAIS CRUZEIRO em nome de Secretaria-Executiva do Ministério do Planejamento e Orçamento",
      "fase": null,
      "acordao": null
     },
     {
-     "data": "2026-12-17T00:00:00+00:00",
-     "descricao": "Registrada resposta de comunicação do Ofício 47801/2026-TCU/Seproc.",
+     "data": "2026-12-18T00:00:00+00:00",
+     "descricao": "Registrada ciência de comunicação do Ofício 49784/2026-TCU/Seproc via CONECTA TCU por PEDRO MITSUO SILVA OKAWACHI em nome de Secretaria-Executiva do Ministério da Fazenda",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-18T00:00:00+00:00",
+     "descricao": "Registrada ciência de comunicação do Ofício 49783/2026-TCU/Seproc via CONECTA TCU por IRIS PEREIRA DE SOUZA em nome de Secretaria-Executiva do Ministério da Previdência Social",
      "fase": null,
      "acordao": null
     }
    ],
    "ultima_movimentacao": {
-    "data": "2026-12-21T00:00:00+00:00",
-    "descricao": "Registrada resposta de comunicação do Ofício 47798/2026-TCU/Seproc.",
+    "data": "2026-12-22T00:00:00+00:00",
+    "descricao": "Registrada ciência de comunicação do Ofício 49785/2026-TCU/Seproc via CONECTA TCU por RAISSA MORAIS CRUZEIRO em nome de Secretaria-Executiva do Ministério do Planejamento e Orçamento",
     "fase": null,
     "acordao": null
    },
-   "fase_atual": "Registrada resposta de comunicação do Ofício 47798/2026-TCU/Seproc.",
-   "atualizado_em": "2026-12-21T00:00:00+00:00",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2541820262",
+   "fase_atual": "Registrada ciência de comunicação do Ofício 49785/2026-TCU/Seproc via CONECTA TC",
+   "atualizado_em": "2026-12-22T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=976020261",
    "garantido": false
   },
   {
@@ -1887,66 +2043,6 @@
    "fase_atual": "Documento Despacho de expediente (Pedido de Prorrogação MPOR) juntado ao process",
    "atualizado_em": "2026-12-03T00:00:00+00:00",
    "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2157520266",
-   "garantido": false
-  },
-  {
-   "numero": "022.422/2026-9",
-   "id": "02242220269",
-   "codigo": "81313595",
-   "estado": "Aberto",
-   "relator": "Benjamin Zymler",
-   "assunto": "022.422/2026-9 - Denúncia",
-   "natureza": "Denúncia",
-   "unidade_tecnica": "AudFiscal",
-   "representante_mp": "Lucas Furtado",
-   "unidades": [
-    "SE/MF - Secretaria Executiva do Ministério da Fazenda (extinta)"
-   ],
-   "interessados": [],
-   "orgaos": [
-    "MPO"
-   ],
-   "orgaos_unidade": [],
-   "orgaos_interessado": [
-    "MPO"
-   ],
-   "vinculo": "interessado",
-   "acordao": "3175/2026",
-   "movimentacoes": [
-    {
-     "data": "2026-12-03T00:00:00+00:00",
-     "descricao": "Documento Extrato de publicação no Diário Eletrônico do TCU juntado ao processo por AudFiscal",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-30T00:00:00+00:00",
-     "descricao": "Confidencialidade do processo alterada de Sigiloso para Público  por Seproc",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-26T00:00:00+00:00",
-     "descricao": "Juntada comunicação Ofício 47045/2026 por unidade Seproc em virtude de expedição",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-11-25T00:00:00+00:00",
-     "descricao": "Acórdão 3175/2026 — Plenário",
-     "fase": "Julgado",
-     "acordao": "3175/2026"
-    }
-   ],
-   "ultima_movimentacao": {
-    "data": "2026-12-03T00:00:00+00:00",
-    "descricao": "Documento Extrato de publicação no Diário Eletrônico do TCU juntado ao processo por AudFiscal",
-    "fase": null,
-    "acordao": null
-   },
-   "fase_atual": "Documento Extrato de publicação no Diário Eletrônico do TCU juntado ao processo ",
-   "atualizado_em": "2026-12-03T00:00:00+00:00",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2242220269",
    "garantido": false
   },
   {
@@ -4255,6 +4351,56 @@
    "garantido": false
   },
   {
+   "numero": "041.252/2021-7",
+   "id": "04125220217",
+   "codigo": "69349908",
+   "estado": "Aberto",
+   "relator": "Marcos Bemquerer",
+   "assunto": "Monitoramento de determinações/recomendações constantes nos subitens 9.2 a 9.6 do Acórdão 1896/2021-TCU-Plenário, proferido no TC 031.532/2020-9, que cuidou de Auditoria de Natureza Operacional, tendo por objeto averiguar a adequabilidade dos componentes de governança do Fundo Setorial do Audiovisual (FSA), o qual constitui a principal política pública de fomento ao setor audiovisual brasileiro",
+   "natureza": "Monitoramento",
+   "unidade_tecnica": "AudEducação",
+   "representante_mp": "Lucas Furtado",
+   "unidades": [
+    "Ancine - Agência Nacional do Cinema"
+   ],
+   "interessados": [
+    "Secretaria-Executiva do Ministério da Cultura"
+   ],
+   "orgaos": [
+    "SOF"
+   ],
+   "orgaos_unidade": [],
+   "orgaos_interessado": [
+    "SOF"
+   ],
+   "vinculo": "interessado",
+   "acordao": "740/2026",
+   "movimentacoes": [
+    {
+     "data": "2026-07-18T00:00:00+00:00",
+     "descricao": "Confidencialidade do processo alterada de Restrito para Público  por AudEducação",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-04-30T00:00:00+00:00",
+     "descricao": "Documento Resposta de determinação juntado ao processo por AudEducação",
+     "fase": null,
+     "acordao": null
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-07-18T00:00:00+00:00",
+    "descricao": "Confidencialidade do processo alterada de Restrito para Público  por AudEducação",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Confidencialidade do processo alterada de Restrito para Público  por AudEducação",
+   "atualizado_em": "2026-07-18T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=4125220217",
+   "garantido": false
+  },
+  {
    "numero": "031.460/2022-4",
    "id": "03146020224",
    "codigo": "72642030",
@@ -4331,12 +4477,14 @@
    "interessados": [],
    "orgaos": [
     "MPO",
-    "SE"
+    "SE",
+    "SOF"
    ],
    "orgaos_unidade": [],
    "orgaos_interessado": [
     "MPO",
-    "SE"
+    "SE",
+    "SOF"
    ],
    "vinculo": "interessado",
    "acordao": "573/2026",
@@ -4982,6 +5130,61 @@
  ],
  "movimentacoes": [
   {
+   "data": "2026-12-23T00:00:00+00:00",
+   "descricao": "Registrada resposta de comunicação do Ofício 47800/2026-TCU/Seproc.",
+   "fase": null,
+   "acordao": null,
+   "processo": "025.418/2026-2",
+   "assunto": "Representação referente ao ato de gestão (Objeto: Destinação de recursos do superávit financeiro do Fundo de Defesa da Economia Cafeeira (Funcafé) ao Fundo Nacional sobre Mudança do Clima e ao Ministério da Fazenda, para financiamento de projetos climáticos e do Programa Move Brasil.)",
+   "natureza": "Representação",
+   "orgaos": [
+    "MPO",
+    "SE"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-22T00:00:00+00:00",
+   "descricao": "Registrada ausência de ciência de comunicação do Ofício 47045/2026-TCU/Seproc.",
+   "fase": null,
+   "acordao": null,
+   "processo": "022.422/2026-9",
+   "assunto": "022.422/2026-9 - Denúncia",
+   "natureza": "Denúncia",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-22T00:00:00+00:00",
+   "descricao": "Registrada ausência de ciência de comunicação do Ofício 39319/2026-TCU/Seproc.",
+   "fase": null,
+   "acordao": null,
+   "processo": "016.950/2026-7",
+   "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
+   "natureza": "Relatório de Auditoria",
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-22T00:00:00+00:00",
+   "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
+   "fase": null,
+   "acordao": null,
+   "processo": "016.950/2026-7",
+   "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
+   "natureza": "Relatório de Auditoria",
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "estado": "Aberto"
+  },
+  {
    "data": "2026-12-22T00:00:00+00:00",
    "descricao": "Documento Elementos comprobatórios/Evidências (3º Relatório Quadrimestral de Prestação de Contas ) juntado ao processo por AudSaúde",
    "fase": null,
@@ -4997,40 +5200,12 @@
   },
   {
    "data": "2026-12-22T00:00:00+00:00",
-   "descricao": "Documento Elementos comprobatórios/Evidências (2º Relatório Quadrimestral de Prestação de Contas) juntado ao processo por AudSaúde",
+   "descricao": "Registrada ciência de comunicação do Ofício 49785/2026-TCU/Seproc via CONECTA TCU por RAISSA MORAIS CRUZEIRO em nome de Secretaria-Executiva do Ministério do Planejamento e Orçamento",
    "fase": null,
    "acordao": null,
-   "processo": "016.950/2026-7",
-   "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
+   "processo": "009.760/2026-1",
+   "assunto": "Avaliação do financiamento do RGPS",
    "natureza": "Relatório de Auditoria",
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-12-21T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Ofício 48967/2026-TCU/Seproc.",
-   "fase": null,
-   "acordao": null,
-   "processo": "016.950/2026-7",
-   "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
-   "natureza": "Relatório de Auditoria",
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-12-21T00:00:00+00:00",
-   "descricao": "Registrada resposta de comunicação do Ofício 47798/2026-TCU/Seproc.",
-   "fase": null,
-   "acordao": null,
-   "processo": "025.418/2026-2",
-   "assunto": "Representação referente ao ato de gestão (Objeto: Destinação de recursos do superávit financeiro do Fundo de Defesa da Economia Cafeeira (Funcafé) ao Fundo Nacional sobre Mudança do Clima e ao Ministério da Fazenda, para financiamento de projetos climáticos e do Programa Move Brasil.)",
-   "natureza": "Representação",
    "orgaos": [
     "MPO",
     "SE"
@@ -5060,6 +5235,34 @@
    "natureza": "Relatório de Auditoria",
    "orgaos": [
     "MPO"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-18T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 49784/2026-TCU/Seproc via CONECTA TCU por PEDRO MITSUO SILVA OKAWACHI em nome de Secretaria-Executiva do Ministério da Fazenda",
+   "fase": null,
+   "acordao": null,
+   "processo": "009.760/2026-1",
+   "assunto": "Avaliação do financiamento do RGPS",
+   "natureza": "Relatório de Auditoria",
+   "orgaos": [
+    "MPO",
+    "SE"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-18T00:00:00+00:00",
+   "descricao": "Registrada ciência de comunicação do Ofício 49783/2026-TCU/Seproc via CONECTA TCU por IRIS PEREIRA DE SOUZA em nome de Secretaria-Executiva do Ministério da Previdência Social",
+   "fase": null,
+   "acordao": null,
+   "processo": "009.760/2026-1",
+   "assunto": "Avaliação do financiamento do RGPS",
+   "natureza": "Relatório de Auditoria",
+   "orgaos": [
+    "MPO",
+    "SE"
    ],
    "estado": "Aberto"
   },
@@ -5179,20 +5382,6 @@
     "MPO",
     "SE",
     "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-12-17T00:00:00+00:00",
-   "descricao": "Registrada resposta de comunicação do Ofício 47801/2026-TCU/Seproc.",
-   "fase": null,
-   "acordao": null,
-   "processo": "025.418/2026-2",
-   "assunto": "Representação referente ao ato de gestão (Objeto: Destinação de recursos do superávit financeiro do Fundo de Defesa da Economia Cafeeira (Funcafé) ao Fundo Nacional sobre Mudança do Clima e ao Ministério da Fazenda, para financiamento de projetos climáticos e do Programa Move Brasil.)",
-   "natureza": "Representação",
-   "orgaos": [
-    "MPO",
-    "SE"
    ],
    "estado": "Aberto"
   },
@@ -5731,6 +5920,19 @@
   },
   {
    "data": "2026-12-03T00:00:00+00:00",
+   "descricao": "Documento Extrato de publicação no Diário Eletrônico do TCU juntado ao processo por AudFiscal",
+   "fase": null,
+   "acordao": null,
+   "processo": "022.422/2026-9",
+   "assunto": "022.422/2026-9 - Denúncia",
+   "natureza": "Denúncia",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-03T00:00:00+00:00",
    "descricao": "Acórdão 3309/2026 — Plenário",
    "fase": "Julgado",
    "acordao": "3309/2026",
@@ -5859,19 +6061,6 @@
    "orgaos": [
     "MPO",
     "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-12-03T00:00:00+00:00",
-   "descricao": "Documento Extrato de publicação no Diário Eletrônico do TCU juntado ao processo por AudFiscal",
-   "fase": null,
-   "acordao": null,
-   "processo": "022.422/2026-9",
-   "assunto": "022.422/2026-9 - Denúncia",
-   "natureza": "Denúncia",
-   "orgaos": [
-    "MPO"
    ],
    "estado": "Aberto"
   },
@@ -6044,10 +6233,10 @@
    "estado": "Aberto"
   },
   {
-   "data": "2026-11-26T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47045/2026 por unidade Seproc em virtude de expedição",
-   "fase": null,
-   "acordao": null,
+   "data": "2026-11-25T00:00:00+00:00",
+   "descricao": "Acórdão 3175/2026 — Plenário",
+   "fase": "Julgado",
+   "acordao": "3175/2026",
    "processo": "022.422/2026-9",
    "assunto": "022.422/2026-9 - Denúncia",
    "natureza": "Denúncia",
@@ -6069,19 +6258,6 @@
     "MPO",
     "SE",
     "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-11-25T00:00:00+00:00",
-   "descricao": "Acórdão 3175/2026 — Plenário",
-   "fase": "Julgado",
-   "acordao": "3175/2026",
-   "processo": "022.422/2026-9",
-   "assunto": "022.422/2026-9 - Denúncia",
-   "natureza": "Denúncia",
-   "orgaos": [
-    "MPO"
    ],
    "estado": "Aberto"
   },
@@ -7593,6 +7769,19 @@
    "estado": "Aberto"
   },
   {
+   "data": "2026-07-18T00:00:00+00:00",
+   "descricao": "Confidencialidade do processo alterada de Restrito para Público  por AudEducação",
+   "fase": null,
+   "acordao": null,
+   "processo": "041.252/2021-7",
+   "assunto": "Monitoramento de determinações/recomendações constantes nos subitens 9.2 a 9.6 do Acórdão 1896/2021-TCU-Plenário, proferido no TC 031.532/2020-9, que cuidou de Auditoria de Natureza Operacional, tendo por objeto averiguar a adequabilidade dos componentes de governança do Fundo Setorial do Audiovisual (FSA), o qual constitui a principal política pública de fomento ao setor audiovisual brasileiro",
+   "natureza": "Monitoramento",
+   "orgaos": [
+    "SOF"
+   ],
+   "estado": "Aberto"
+  },
+  {
    "data": "2026-07-09T00:00:00+00:00",
    "descricao": "Acórdão 1803/2026 — Plenário",
    "fase": "Julgado",
@@ -7629,7 +7818,8 @@
    "natureza": "Representação",
    "orgaos": [
     "MPO",
-    "SE"
+    "SE",
+    "SOF"
    ],
    "estado": "Aberto"
   },
@@ -7749,50 +7939,6 @@
    "orgaos": [
     "MPO",
     "SE",
-    "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-05-26T00:00:00+00:00",
-   "descricao": "Documento Termo de distribuição juntado ao processo automaticamente pelo sistema",
-   "fase": null,
-   "acordao": null,
-   "processo": "022.852/2025-5",
-   "assunto": "Fiscalização para elaboração do Capítulo 3 que compõe o Relatório e Parecer prévio sobre as contas do presidente de 2025",
-   "natureza": "Relatório de Auditoria",
-   "orgaos": [
-    "MPO",
-    "SE",
-    "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-05-21T00:00:00+00:00",
-   "descricao": "Designado o Ministro Relator MIN-OJC para os recursos 021.989/2024-9/R001 por AudFiscal (por Atribuição)",
-   "fase": null,
-   "acordao": null,
-   "processo": "021.989/2024-9",
-   "assunto": "Representação de autoria do Senador Ciro Nogueira acerca de possível irregularidade concernente ao descumprimento das regras da Lei Complementar 101/2000 (Lei de Responsabilidade Fiscal  LRF) quando da edição da Medida\r\nProvisória 1.255, de 26/8/2024 (MP 1.255/2024), que autorizou a concessão de quotas diferenciadas de depreciação acelerada para navios-tanque novos produzidos no Brasil destinados ao ativo imobilizado e empregados exclusivamente em atividade de cabotagem de petróleo e seus derivados",
-   "natureza": "Representação",
-   "orgaos": [
-    "MPO",
-    "SE",
-    "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-05-20T00:00:00+00:00",
-   "descricao": "Documento Termo de distribuição juntado ao processo automaticamente pelo sistema",
-   "fase": null,
-   "acordao": null,
-   "processo": "031.343/2022-8",
-   "assunto": "Ofício nº 247/2022/CFFC-P, de 14/12/2022, encaminha o Requerimento 138/2022-CFFC, por meio do qual é solicitado ao TCU o envio de informações e conclusões \"dos relatórios técnicos que compõem a instrução dos processos TC 044.337/2021-3, TC 012.649/2021-0, TC 014.379/2021-0 e TC 027.688/2022- 4\".",
-   "natureza": "Solicitação do Congresso Nacional",
-   "orgaos": [
-    "MPO",
     "SOF"
    ],
    "estado": "Aberto"
