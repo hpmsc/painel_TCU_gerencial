@@ -1,15 +1,15 @@
 {
  "versao": 2,
- "gerado_em": "2026-12-24T16:20:43.251182+00:00",
- "gerado_em_br": "24/12/2026 às 16:20",
+ "gerado_em": "2026-12-25T16:19:10.228832+00:00",
+ "gerado_em_br": "25/12/2026 às 16:19",
  "ancora_btcu": 23240,
  "tem_estado": true,
  "avisos": [],
  "totais": {
   "processos": 79,
-  "movimentacoes": 235,
+  "movimentacoes": 234,
   "abertos": 79,
-  "encerrados_ocultos": 710,
+  "encerrados_ocultos": 885,
   "so_interesse": 40
  },
  "garantidos": [
@@ -40,19 +40,7 @@
    ],
    "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
    "data": "2026-12-24T00:00:00+00:00",
-   "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "016.950/2026-7",
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
-   "data": "2026-12-23T00:00:00+00:00",
-   "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
+   "descricao": "Processo enviado de Seproc para AudSaúde/D-Ceis. (Diretoria de Fiscalização do Complexo Econômico-Industrial da Saúde)",
    "acordao": null,
    "novo_no_radar": false
   }
@@ -373,16 +361,6 @@
    "movimentacoes_mes": 4
   },
   {
-   "processo": "016.950/2026-7",
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
-   "relator": "Rodrigo Pacheco",
-   "movimentacoes_mes": 3
-  },
-  {
    "processo": "009.760/2026-1",
    "orgaos": [
     "MPO",
@@ -399,6 +377,16 @@
    ],
    "assunto": "Auditoria Coordenada no Sistema Único de Assistência Social (SUAS)",
    "relator": "Jhonatan de Jesus",
+   "movimentacoes_mes": 3
+  },
+  {
+   "processo": "027.036/2026-0",
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "assunto": "Acompanhamento da gestão fiscal da União no 3º quadrimestre de 2026",
+   "relator": "Antonio Anastasia",
    "movimentacoes_mes": 3
   }
  ],
@@ -445,30 +433,24 @@
    "movimentacoes": [
     {
      "data": "2026-12-24T00:00:00+00:00",
-     "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
+     "descricao": "Processo enviado de Seproc para AudSaúde/D-Ceis. (Diretoria de Fiscalização do Complexo Econômico-Industrial da Saúde)",
      "fase": null,
      "acordao": null
     },
     {
-     "data": "2026-12-23T00:00:00+00:00",
+     "data": "2026-12-24T00:00:00+00:00",
      "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-12-22T00:00:00+00:00",
-     "descricao": "Registrada ausência de ciência de comunicação do Ofício 39319/2026-TCU/Seproc.",
      "fase": null,
      "acordao": null
     }
    ],
    "ultima_movimentacao": {
     "data": "2026-12-24T00:00:00+00:00",
-    "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
+    "descricao": "Processo enviado de Seproc para AudSaúde/D-Ceis. (Diretoria de Fiscalização do Complexo Econômico-Industrial da Saúde)",
     "fase": null,
     "acordao": null
    },
-   "fase_atual": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
+   "fase_atual": "Processo enviado de Seproc para AudSaúde/D-Ceis. (Diretoria de Fiscalização do C",
    "atualizado_em": "2026-12-24T00:00:00+00:00",
    "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1695020267",
    "garantido": false
@@ -5078,7 +5060,7 @@
  "movimentacoes": [
   {
    "data": "2026-12-24T00:00:00+00:00",
-   "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
+   "descricao": "Processo enviado de Seproc para AudSaúde/D-Ceis. (Diretoria de Fiscalização do Complexo Econômico-Industrial da Saúde)",
    "fase": null,
    "acordao": null,
    "processo": "016.950/2026-7",
@@ -5091,7 +5073,7 @@
    "estado": "Aberto"
   },
   {
-   "data": "2026-12-23T00:00:00+00:00",
+   "data": "2026-12-24T00:00:00+00:00",
    "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
    "fase": null,
    "acordao": null,
@@ -5115,20 +5097,6 @@
    "orgaos": [
     "MPO",
     "SE"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-12-22T00:00:00+00:00",
-   "descricao": "Registrada ausência de ciência de comunicação do Ofício 39319/2026-TCU/Seproc.",
-   "fase": null,
-   "acordao": null,
-   "processo": "016.950/2026-7",
-   "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
-   "natureza": "Relatório de Auditoria",
-   "orgaos": [
-    "MPO",
-    "SOF"
    ],
    "estado": "Aberto"
   },
@@ -7878,6 +7846,21 @@
   {
    "data": "2026-05-26T00:00:00+00:00",
    "descricao": "Membro do MPTCU CRISTINA MACHADO designado para os recursos 022.852/2025-5/R001 automaticamente pelo sistema",
+   "fase": null,
+   "acordao": null,
+   "processo": "022.852/2025-5",
+   "assunto": "Fiscalização para elaboração do Capítulo 3 que compõe o Relatório e Parecer prévio sobre as contas do presidente de 2025",
+   "natureza": "Relatório de Auditoria",
+   "orgaos": [
+    "MPO",
+    "SE",
+    "SOF"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-05-26T00:00:00+00:00",
+   "descricao": "Documento Termo de distribuição juntado ao processo automaticamente pelo sistema",
    "fase": null,
    "acordao": null,
    "processo": "022.852/2025-5",
