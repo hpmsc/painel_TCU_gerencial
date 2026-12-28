@@ -1,7 +1,7 @@
 {
  "versao": 2,
- "gerado_em": "2026-12-25T16:19:10.228832+00:00",
- "gerado_em_br": "25/12/2026 às 16:19",
+ "gerado_em": "2026-12-28T19:56:24.147244+00:00",
+ "gerado_em_br": "28/12/2026 às 19:56",
  "ancora_btcu": 23240,
  "tem_estado": true,
  "avisos": [],
@@ -9,14 +9,14 @@
   "processos": 79,
   "movimentacoes": 234,
   "abertos": 79,
-  "encerrados_ocultos": 885,
+  "encerrados_ocultos": 710,
   "so_interesse": 40
  },
  "garantidos": [
+  "024.216/2025-9",
   "025.632/2024-8",
   "007.158/2026-2",
   "005.104/2023-8",
-  "024.216/2025-9",
   "008.723/2023-0",
   "017.183/2026-0",
   "011.685/2026-3",
@@ -33,14 +33,13 @@
  "novos_processos": [],
  "andamentos_novos": [
   {
-   "processo": "016.950/2026-7",
+   "processo": "024.216/2025-9",
    "orgaos": [
-    "MPO",
-    "SOF"
+    "MPO"
    ],
-   "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
-   "data": "2026-12-24T00:00:00+00:00",
-   "descricao": "Processo enviado de Seproc para AudSaúde/D-Ceis. (Diretoria de Fiscalização do Complexo Econômico-Industrial da Saúde)",
+   "assunto": "Representação referente ao ato de gestão (Objeto: Meios utilizados pela União para execução de programas/projetos públicos com recursos que não transitam diretamente pelo orçamento, avaliando impactos e conformidade com a legislação fiscal, orçamentária e financeira.)",
+   "data": "2026-12-28T00:00:00+00:00",
+   "descricao": "Registrada resposta de comunicação do Ofício 47319/2026-TCU/Seproc.",
    "acordao": null,
    "novo_no_radar": false
   }
@@ -307,15 +306,6 @@
  ],
  "ranking_mes": [
   {
-   "processo": "022.422/2026-9",
-   "orgaos": [
-    "MPO"
-   ],
-   "assunto": "022.422/2026-9 - Denúncia",
-   "relator": "Benjamin Zymler",
-   "movimentacoes_mes": 4
-  },
-  {
    "processo": "018.918/2026-3",
    "orgaos": [
     "MPO",
@@ -351,14 +341,22 @@
    "movimentacoes_mes": 4
   },
   {
-   "processo": "015.520/2025-0",
+   "processo": "024.216/2025-9",
    "orgaos": [
-    "MPO",
-    "SE"
+    "MPO"
    ],
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
+   "assunto": "Representação referente ao ato de gestão (Objeto: Meios utilizados pela União para execução de programas/projetos públicos com recursos que não transitam diretamente pelo orçamento, avaliando impactos e conformidade com a legislação fiscal, orçamentária e financeira.)",
+   "relator": "Rodrigo Pacheco",
+   "movimentacoes_mes": 3
+  },
+  {
+   "processo": "022.422/2026-9",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "022.422/2026-9 - Denúncia",
    "relator": "Benjamin Zymler",
-   "movimentacoes_mes": 4
+   "movimentacoes_mes": 3
   },
   {
    "processo": "009.760/2026-1",
@@ -391,6 +389,62 @@
   }
  ],
  "processos": [
+  {
+   "numero": "024.216/2025-9",
+   "id": "02421620259",
+   "codigo": "79419863",
+   "estado": "Aberto",
+   "relator": "Rodrigo Pacheco",
+   "assunto": "Representação referente ao ato de gestão (Objeto: Meios utilizados pela União para execução de programas/projetos públicos com recursos que não transitam diretamente pelo orçamento, avaliando impactos e conformidade com a legislação fiscal, orçamentária e financeira.)",
+   "natureza": "Representação",
+   "unidade_tecnica": "AudFiscal",
+   "representante_mp": "Marinus Marsico",
+   "unidades": [
+    "AGU - Advocacia-Geral da União",
+    "BNDES - Banco Nacional de Desenvolvimento Econômico e Social",
+    "CC/PR - Casa Civil da Presidência da República"
+   ],
+   "interessados": [],
+   "orgaos": [
+    "MPO"
+   ],
+   "orgaos_unidade": [],
+   "orgaos_interessado": [
+    "MPO"
+   ],
+   "vinculo": "interessado",
+   "acordao": null,
+   "movimentacoes": [
+    {
+     "data": "2026-12-28T00:00:00+00:00",
+     "descricao": "Registrada resposta de comunicação do Ofício 47319/2026-TCU/Seproc.",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-16T00:00:00+00:00",
+     "descricao": "Documento Despacho de expediente (Despacho autoriza prorrogação de prazo) juntado ao processo por AudFiscal",
+     "fase": null,
+     "acordao": null
+    },
+    {
+     "data": "2026-12-15T00:00:00+00:00",
+     "descricao": "Documento Despacho de expediente (despacho de expediente) juntado ao processo por Seproc",
+     "fase": null,
+     "acordao": null
+    }
+   ],
+   "ultima_movimentacao": {
+    "data": "2026-12-28T00:00:00+00:00",
+    "descricao": "Registrada resposta de comunicação do Ofício 47319/2026-TCU/Seproc.",
+    "fase": null,
+    "acordao": null
+   },
+   "fase_atual": "Registrada resposta de comunicação do Ofício 47319/2026-TCU/Seproc.",
+   "atualizado_em": "2026-12-28T00:00:00+00:00",
+   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2421620259",
+   "garantido": true
+  },
   {
    "numero": "016.950/2026-7",
    "id": "01695020267",
@@ -1276,62 +1330,6 @@
    "atualizado_em": "2026-12-16T00:00:00+00:00",
    "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=567820250",
    "garantido": false
-  },
-  {
-   "numero": "024.216/2025-9",
-   "id": "02421620259",
-   "codigo": "79419863",
-   "estado": "Aberto",
-   "relator": "Rodrigo Pacheco",
-   "assunto": "Representação referente ao ato de gestão (Objeto: Meios utilizados pela União para execução de programas/projetos públicos com recursos que não transitam diretamente pelo orçamento, avaliando impactos e conformidade com a legislação fiscal, orçamentária e financeira.)",
-   "natureza": "Representação",
-   "unidade_tecnica": "AudFiscal",
-   "representante_mp": "Marinus Marsico",
-   "unidades": [
-    "AGU - Advocacia-Geral da União",
-    "BNDES - Banco Nacional de Desenvolvimento Econômico e Social",
-    "CC/PR - Casa Civil da Presidência da República"
-   ],
-   "interessados": [],
-   "orgaos": [
-    "MPO"
-   ],
-   "orgaos_unidade": [],
-   "orgaos_interessado": [
-    "MPO"
-   ],
-   "vinculo": "interessado",
-   "acordao": null,
-   "movimentacoes": [
-    {
-     "data": "2026-12-16T00:00:00+00:00",
-     "descricao": "Documento Despacho de expediente (Despacho autoriza prorrogação de prazo) juntado ao processo por AudFiscal",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-12-15T00:00:00+00:00",
-     "descricao": "Documento Despacho de expediente (despacho de expediente) juntado ao processo por Seproc",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-12-15T00:00:00+00:00",
-     "descricao": "Documento Pedido de prorrogação de prazo juntado ao processo por Seproc",
-     "fase": null,
-     "acordao": null
-    }
-   ],
-   "ultima_movimentacao": {
-    "data": "2026-12-16T00:00:00+00:00",
-    "descricao": "Documento Despacho de expediente (Despacho autoriza prorrogação de prazo) juntado ao processo por AudFiscal",
-    "fase": null,
-    "acordao": null
-   },
-   "fase_atual": "Documento Despacho de expediente (Despacho autoriza prorrogação de prazo) juntad",
-   "atualizado_em": "2026-12-16T00:00:00+00:00",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=2421620259",
-   "garantido": true
   },
   {
    "numero": "015.939/2025-1",
@@ -5010,54 +5008,22 @@
    ],
    "estado": "Aberto",
    "evento": "acordao"
-  },
-  {
-   "data": "2026-11-26T00:00:00+00:00",
-   "descricao": "Acórdão 3174/2026 — Plenário",
-   "fase": "Julgado",
-   "acordao": "3174/2026",
-   "processo": "005.678/2025-0",
-   "assunto": "Auditoria Operacional da Sustentabilidade da Saúde Suplementar (ANS)",
-   "natureza": "Relatório de Auditoria",
-   "orgaos": [
-    "AECI",
-    "MPO",
-    "SOF"
-   ],
-   "estado": "Aberto",
-   "evento": "acordao"
-  },
-  {
-   "data": "2026-11-26T00:00:00+00:00",
-   "descricao": "Acórdão 3210/2026 — Plenário",
-   "fase": "Julgado",
-   "acordao": "3210/2026",
-   "processo": "015.520/2025-0",
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "natureza": "Acompanhamento",
-   "orgaos": [
-    "MPO",
-    "SE"
-   ],
-   "estado": "Aberto",
-   "evento": "acordao"
-  },
-  {
-   "data": "2026-11-25T00:00:00+00:00",
-   "descricao": "Acórdão 3175/2026 — Plenário",
-   "fase": "Julgado",
-   "acordao": "3175/2026",
-   "processo": "022.422/2026-9",
-   "assunto": "022.422/2026-9 - Denúncia",
-   "natureza": "Denúncia",
-   "orgaos": [
-    "MPO"
-   ],
-   "estado": "Aberto",
-   "evento": "acordao"
   }
  ],
  "movimentacoes": [
+  {
+   "data": "2026-12-28T00:00:00+00:00",
+   "descricao": "Registrada resposta de comunicação do Ofício 47319/2026-TCU/Seproc.",
+   "fase": null,
+   "acordao": null,
+   "processo": "024.216/2025-9",
+   "assunto": "Representação referente ao ato de gestão (Objeto: Meios utilizados pela União para execução de programas/projetos públicos com recursos que não transitam diretamente pelo orçamento, avaliando impactos e conformidade com a legislação fiscal, orçamentária e financeira.)",
+   "natureza": "Representação",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
   {
    "data": "2026-12-24T00:00:00+00:00",
    "descricao": "Processo enviado de Seproc para AudSaúde/D-Ceis. (Diretoria de Fiscalização do Complexo Econômico-Industrial da Saúde)",
@@ -5348,6 +5314,19 @@
   },
   {
    "data": "2026-12-16T00:00:00+00:00",
+   "descricao": "Documento Despacho de expediente (Despacho autoriza prorrogação de prazo) juntado ao processo por AudFiscal",
+   "fase": null,
+   "acordao": null,
+   "processo": "024.216/2025-9",
+   "assunto": "Representação referente ao ato de gestão (Objeto: Meios utilizados pela União para execução de programas/projetos públicos com recursos que não transitam diretamente pelo orçamento, avaliando impactos e conformidade com a legislação fiscal, orçamentária e financeira.)",
+   "natureza": "Representação",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-16T00:00:00+00:00",
    "descricao": "Registrada ciência de comunicação do Ofício 49563/2026-TCU/Seproc via CONECTA TCU por PEDRO MITSUO SILVA OKAWACHI em nome de Secretaria de Política Econômica",
    "fase": null,
    "acordao": null,
@@ -5425,25 +5404,25 @@
   },
   {
    "data": "2026-12-16T00:00:00+00:00",
-   "descricao": "Documento Despacho de expediente (Despacho autoriza prorrogação de prazo) juntado ao processo por AudFiscal",
-   "fase": null,
-   "acordao": null,
-   "processo": "024.216/2025-9",
-   "assunto": "Representação referente ao ato de gestão (Objeto: Meios utilizados pela União para execução de programas/projetos públicos com recursos que não transitam diretamente pelo orçamento, avaliando impactos e conformidade com a legislação fiscal, orçamentária e financeira.)",
-   "natureza": "Representação",
-   "orgaos": [
-    "MPO"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-12-16T00:00:00+00:00",
    "descricao": "Registrada resposta de comunicação do Ofício 45537/2026-TCU/Seproc.",
    "fase": null,
    "acordao": null,
    "processo": "015.939/2025-1",
    "assunto": "Monitoramento das determinações feitas ao MT e à  ANTT por meio do Acórdão  522/2025-Plenário (006.626/2024-6) relacionadas com a RMS.\r\nContrato com prazo de vigência próximo ao fim.",
    "natureza": "Monitoramento",
+   "orgaos": [
+    "MPO"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-12-15T00:00:00+00:00",
+   "descricao": "Documento Despacho de expediente (despacho de expediente) juntado ao processo por Seproc",
+   "fase": null,
+   "acordao": null,
+   "processo": "024.216/2025-9",
+   "assunto": "Representação referente ao ato de gestão (Objeto: Meios utilizados pela União para execução de programas/projetos públicos com recursos que não transitam diretamente pelo orçamento, avaliando impactos e conformidade com a legislação fiscal, orçamentária e financeira.)",
+   "natureza": "Representação",
    "orgaos": [
     "MPO"
    ],
@@ -5538,32 +5517,6 @@
    "orgaos": [
     "MPO",
     "SOF"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-12-15T00:00:00+00:00",
-   "descricao": "Documento Despacho de expediente (despacho de expediente) juntado ao processo por Seproc",
-   "fase": null,
-   "acordao": null,
-   "processo": "024.216/2025-9",
-   "assunto": "Representação referente ao ato de gestão (Objeto: Meios utilizados pela União para execução de programas/projetos públicos com recursos que não transitam diretamente pelo orçamento, avaliando impactos e conformidade com a legislação fiscal, orçamentária e financeira.)",
-   "natureza": "Representação",
-   "orgaos": [
-    "MPO"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-12-15T00:00:00+00:00",
-   "descricao": "Documento Pedido de prorrogação de prazo juntado ao processo por Seproc",
-   "fase": null,
-   "acordao": null,
-   "processo": "024.216/2025-9",
-   "assunto": "Representação referente ao ato de gestão (Objeto: Meios utilizados pela União para execução de programas/projetos públicos com recursos que não transitam diretamente pelo orçamento, avaliando impactos e conformidade com a legislação fiscal, orçamentária e financeira.)",
-   "natureza": "Representação",
-   "orgaos": [
-    "MPO"
    ],
    "estado": "Aberto"
   },
