@@ -1785,6 +1785,8 @@
   "001.524/2016-0": "2026-12-12",
   "009.760/2026-1": "2026-12-28"
  },
- "atualizado_em": "2026-12-28T19:58:25+00:00",
- "erros_ultima_execucao": []
+ "atualizado_em": "2026-12-29T16:52:49+00:00",
+ "erros_ultima_execucao": [
+  "024.216/2025-9: 499 Client Error: Unknown Code for url: https://pesquisa.apps.tcu.gov.br/rest/publico/base/acordao-completo/documento?termo=%22024.216%2F2025-9%22&ordenacao=DTRELEVANCIA+desc&quantidade=20&inicio=0"
+ ]
 }
