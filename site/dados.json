@@ -1,16 +1,16 @@
 {
  "versao": 2,
- "gerado_em": "2026-12-31T17:09:47.694090+00:00",
- "gerado_em_br": "31/12/2026 às 17:09",
+ "gerado_em": "2027-01-01T17:25:11.985967+00:00",
+ "gerado_em_br": "01/01/2027 às 17:25",
  "ancora_btcu": 23240,
  "tem_estado": true,
  "avisos": [],
  "totais": {
-  "processos": 79,
-  "movimentacoes": 230,
-  "abertos": 79,
-  "encerrados_ocultos": 884,
-  "so_interesse": 40
+  "processos": 78,
+  "movimentacoes": 227,
+  "abertos": 78,
+  "encerrados_ocultos": 709,
+  "so_interesse": 39
  },
  "garantidos": [
   "025.632/2024-8",
@@ -31,40 +31,15 @@
   "011.526/2022-0"
  ],
  "novos_processos": [],
- "andamentos_novos": [
-  {
-   "processo": "015.520/2025-0",
-   "orgaos": [
-    "MPO",
-    "SE"
-   ],
-   "assunto": "Acompanhamento preventivo para evitar abandono de obras",
-   "data": "2026-12-31T00:00:00+00:00",
-   "descricao": "Registrada resposta de comunicação do Ofício 47361/2026-TCU/Seproc.",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "024.770/2025-6",
-   "orgaos": [
-    "MPO",
-    "SE"
-   ],
-   "assunto": "Monitoramento das deliberações endereçadas ao IBGE, MMA e ao MPO no Acórdão 1708/2025-Plenário no âmbito do Processo 020.665/2023-7 - Auditoria operacional em contas econômicas ambientais",
-   "data": "2026-12-30T00:00:00+00:00",
-   "descricao": "Documento Resposta de determinação juntado ao processo por AudSustentabilidade",
-   "acordao": null,
-   "novo_no_radar": false
-  }
- ],
+ "andamentos_novos": [],
  "tem_baseline": true,
  "por_orgao": [
   {
    "orgao": "MPO",
    "nome": "Ministério do Planejamento e Orçamento",
-   "total": 73,
+   "total": 72,
    "como_unidade": 36,
-   "como_interessado": 37
+   "como_interessado": 36
   },
   {
    "orgao": "AECI",
@@ -76,9 +51,9 @@
   {
    "orgao": "SE",
    "nome": "Secretaria-Executiva do MPO",
-   "total": 30,
+   "total": 29,
    "como_unidade": 0,
-   "como_interessado": 30
+   "como_interessado": 29
   },
   {
    "orgao": "SOF",
@@ -130,8 +105,8 @@
   },
   {
    "tipo": "Acompanhamento",
-   "total": 4,
-   "abertos": 4
+   "total": 3,
+   "abertos": 3
   },
   {
    "tipo": "Denúncia",
@@ -193,12 +168,12 @@
    "total": 9
   },
   {
-   "relator": "Jorge Oliveira",
+   "relator": "Jhonatan de Jesus",
    "total": 9
   },
   {
-   "relator": "Jhonatan de Jesus",
-   "total": 9
+   "relator": "Jorge Oliveira",
+   "total": 8
   },
   {
    "relator": "Rodrigo Pacheco",
@@ -371,16 +346,6 @@
    "movimentacoes_mes": 3
   },
   {
-   "processo": "044.559/2021-6",
-   "orgaos": [
-    "MPO",
-    "SE"
-   ],
-   "assunto": "PNCP - Acompanhamento instaurado, nos termos do Acórdão 2.852/2021-TCU-Plenário, visando à avaliação concomitante das ações relacionadas ao desenvolvimento e à implantação das funcionalidades previstas, na Lei 14.133/2021, para integrar o Portal Nacional de Contratações Públicas - PNCP",
-   "relator": "Jorge Oliveira",
-   "movimentacoes_mes": 3
-  },
-  {
    "processo": "024.216/2025-9",
    "orgaos": [
     "MPO"
@@ -397,6 +362,15 @@
    ],
    "assunto": "Avaliação do financiamento do RGPS",
    "relator": "Benjamin Zymler",
+   "movimentacoes_mes": 3
+  },
+  {
+   "processo": "005.775/2026-4",
+   "orgaos": [
+    "MPO"
+   ],
+   "assunto": "Auditoria Coordenada no Sistema Único de Assistência Social (SUAS)",
+   "relator": "Jhonatan de Jesus",
    "movimentacoes_mes": 3
   }
  ],
@@ -747,62 +721,6 @@
    "atualizado_em": "2026-12-29T00:00:00+00:00",
    "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=872320230",
    "garantido": true
-  },
-  {
-   "numero": "044.559/2021-6",
-   "id": "04455920216",
-   "codigo": "69798318",
-   "estado": "Aberto",
-   "relator": "Jorge Oliveira",
-   "assunto": "PNCP - Acompanhamento instaurado, nos termos do Acórdão 2.852/2021-TCU-Plenário, visando à avaliação concomitante das ações relacionadas ao desenvolvimento e à implantação das funcionalidades previstas, na Lei 14.133/2021, para integrar o Portal Nacional de Contratações Públicas - PNCP",
-   "natureza": "Acompanhamento",
-   "unidade_tecnica": null,
-   "representante_mp": null,
-   "unidades": [
-    "SEGES - Secretaria de Gestão e Inovação"
-   ],
-   "interessados": [],
-   "orgaos": [
-    "MPO",
-    "SE"
-   ],
-   "orgaos_unidade": [],
-   "orgaos_interessado": [
-    "MPO",
-    "SE"
-   ],
-   "vinculo": "interessado",
-   "acordao": null,
-   "movimentacoes": [
-    {
-     "data": "2026-12-29T00:00:00+00:00",
-     "descricao": "Juntada comunicação Ofício 47406/2026 por unidade Seproc em virtude de expedição",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-12-29T00:00:00+00:00",
-     "descricao": "Juntada comunicação Ofício 47436/2026 por unidade Seproc em virtude de expedição",
-     "fase": null,
-     "acordao": null
-    },
-    {
-     "data": "2026-12-07T00:00:00+00:00",
-     "descricao": "Registrada ciência de comunicação do Ofício 47404/2026-TCU/Seproc via CONECTA TCU por RAISSA MORAIS CRUZEIRO em nome de Secretaria-Executiva do Ministério do Planejamento e Orçamento",
-     "fase": null,
-     "acordao": null
-    }
-   ],
-   "ultima_movimentacao": {
-    "data": "2026-12-29T00:00:00+00:00",
-    "descricao": "Juntada comunicação Ofício 47406/2026 por unidade Seproc em virtude de expedição",
-    "fase": null,
-    "acordao": null
-   },
-   "fase_atual": "Juntada comunicação Ofício 47406/2026 por unidade Seproc em virtude de expedição",
-   "atualizado_em": "2026-12-29T00:00:00+00:00",
-   "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=4455920216",
-   "garantido": false
   },
   {
    "numero": "024.216/2025-9",
@@ -5113,34 +5031,6 @@
    "estado": "Aberto"
   },
   {
-   "data": "2026-12-29T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47406/2026 por unidade Seproc em virtude de expedição",
-   "fase": null,
-   "acordao": null,
-   "processo": "044.559/2021-6",
-   "assunto": "PNCP - Acompanhamento instaurado, nos termos do Acórdão 2.852/2021-TCU-Plenário, visando à avaliação concomitante das ações relacionadas ao desenvolvimento e à implantação das funcionalidades previstas, na Lei 14.133/2021, para integrar o Portal Nacional de Contratações Públicas - PNCP",
-   "natureza": "Acompanhamento",
-   "orgaos": [
-    "MPO",
-    "SE"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-12-29T00:00:00+00:00",
-   "descricao": "Juntada comunicação Ofício 47436/2026 por unidade Seproc em virtude de expedição",
-   "fase": null,
-   "acordao": null,
-   "processo": "044.559/2021-6",
-   "assunto": "PNCP - Acompanhamento instaurado, nos termos do Acórdão 2.852/2021-TCU-Plenário, visando à avaliação concomitante das ações relacionadas ao desenvolvimento e à implantação das funcionalidades previstas, na Lei 14.133/2021, para integrar o Portal Nacional de Contratações Públicas - PNCP",
-   "natureza": "Acompanhamento",
-   "orgaos": [
-    "MPO",
-    "SE"
-   ],
-   "estado": "Aberto"
-  },
-  {
    "data": "2026-12-28T00:00:00+00:00",
    "descricao": "Registrada resposta de comunicação do Ofício 47319/2026-TCU/Seproc.",
    "fase": null,
@@ -5749,20 +5639,6 @@
    "processo": "008.723/2023-0",
    "assunto": "Exame do impacto do mecanismo de mitigação de riscos com o emprego de contas vinculadas em desestatizações, em cumprimento ao item 9.5.3 do Acórdão 752/2023-TCU-Plenário.",
    "natureza": "Representação",
-   "orgaos": [
-    "MPO",
-    "SE"
-   ],
-   "estado": "Aberto"
-  },
-  {
-   "data": "2026-12-07T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Ofício 47404/2026-TCU/Seproc via CONECTA TCU por RAISSA MORAIS CRUZEIRO em nome de Secretaria-Executiva do Ministério do Planejamento e Orçamento",
-   "fase": null,
-   "acordao": null,
-   "processo": "044.559/2021-6",
-   "assunto": "PNCP - Acompanhamento instaurado, nos termos do Acórdão 2.852/2021-TCU-Plenário, visando à avaliação concomitante das ações relacionadas ao desenvolvimento e à implantação das funcionalidades previstas, na Lei 14.133/2021, para integrar o Portal Nacional de Contratações Públicas - PNCP",
-   "natureza": "Acompanhamento",
    "orgaos": [
     "MPO",
     "SE"
@@ -7809,6 +7685,42 @@
     "MPO",
     "SOF"
    ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-05-20T00:00:00+00:00",
+   "descricao": "Relatoria alterada de MIN-AC para MIN-OJC por AudFiscal (por Atribuição)",
+   "fase": null,
+   "acordao": null,
+   "processo": "031.460/2022-4",
+   "assunto": "Of.P.250/22-CTASP/DECOM/CD, de 16/12/2022, encaminha o Requerimento 130/2022, por meio do qual é solicitado ao TCU cópia dos \"relatórios técnicos que compõem a instrução dos processos TC 044.337/2021-3, TC 012.649/2021-0, TC 014.379/2021-0 e TC 027.688/2022-4\".",
+   "natureza": "Solicitação do Congresso Nacional",
+   "orgaos": [
+    "MPO",
+    "SOF"
+   ],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-05-20T00:00:00+00:00",
+   "descricao": "Documento Termo de distribuição juntado ao processo automaticamente pelo sistema",
+   "fase": null,
+   "acordao": null,
+   "processo": "011.526/2022-0",
+   "assunto": "CONS - Nos termos do art. 1°, XVII, da Lei n° 8.443, de 1992,\r\nconfeccionados em face de preocupações e dúvidas desta Pasta em razão da divergência de entendimentos entre a CGU e os demais órgãos do Governo sobre qual tratamento deve ser dado à aplicação dos depósitos especiais do FAT.",
+   "natureza": "Consulta",
+   "orgaos": [],
+   "estado": "Aberto"
+  },
+  {
+   "data": "2026-05-20T00:00:00+00:00",
+   "descricao": "Relatoria alterada de MIN-AC para MIN-OJC por AudFiscal (por Atribuição)",
+   "fase": null,
+   "acordao": null,
+   "processo": "011.526/2022-0",
+   "assunto": "CONS - Nos termos do art. 1°, XVII, da Lei n° 8.443, de 1992,\r\nconfeccionados em face de preocupações e dúvidas desta Pasta em razão da divergência de entendimentos entre a CGU e os demais órgãos do Governo sobre qual tratamento deve ser dado à aplicação dos depósitos especiais do FAT.",
+   "natureza": "Consulta",
+   "orgaos": [],
    "estado": "Aberto"
   }
  ]
